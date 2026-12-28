@@ -1,0 +1,10511 @@
+{
+ "year": 2020,
+ "credit": "Adapted seasonal extracts from F1DB, CC BY 4.0",
+ "source": "https://github.com/f1db/f1db/releases/tag/v2026.23.0",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "races": [
+  {
+   "id": 1019,
+   "Round": 1,
+   "Race": "Austrian Grand Prix",
+   "Circuit": "Red Bull Ring",
+   "Date": "2020-07-05",
+   "UTC": null,
+   "Laps": 71,
+   "Km": "306.452",
+   "Metres": 4318
+  },
+  {
+   "id": 1020,
+   "Round": 2,
+   "Race": "Styrian Grand Prix",
+   "Circuit": "Red Bull Ring",
+   "Date": "2020-07-12",
+   "UTC": null,
+   "Laps": 71,
+   "Km": "306.452",
+   "Metres": 4318
+  },
+  {
+   "id": 1021,
+   "Round": 3,
+   "Race": "Hungarian Grand Prix",
+   "Circuit": "Hungaroring",
+   "Date": "2020-07-19",
+   "UTC": null,
+   "Laps": 70,
+   "Km": "306.630",
+   "Metres": 4381
+  },
+  {
+   "id": 1022,
+   "Round": 4,
+   "Race": "British Grand Prix",
+   "Circuit": "Silverstone Circuit",
+   "Date": "2020-08-02",
+   "UTC": null,
+   "Laps": 52,
+   "Km": "306.198",
+   "Metres": 5891
+  },
+  {
+   "id": 1023,
+   "Round": 5,
+   "Race": "70th Anniversary Grand Prix",
+   "Circuit": "Silverstone Circuit",
+   "Date": "2020-08-09",
+   "UTC": null,
+   "Laps": 52,
+   "Km": "306.198",
+   "Metres": 5891
+  },
+  {
+   "id": 1024,
+   "Round": 6,
+   "Race": "Spanish Grand Prix",
+   "Circuit": "Circuit de Barcelona-Catalunya",
+   "Date": "2020-08-16",
+   "UTC": null,
+   "Laps": 66,
+   "Km": "307.104",
+   "Metres": 4655
+  },
+  {
+   "id": 1025,
+   "Round": 7,
+   "Race": "Belgian Grand Prix",
+   "Circuit": "Circuit de Spa-Francorchamps",
+   "Date": "2020-08-30",
+   "UTC": null,
+   "Laps": 44,
+   "Km": "308.052",
+   "Metres": 7004
+  },
+  {
+   "id": 1026,
+   "Round": 8,
+   "Race": "Italian Grand Prix",
+   "Circuit": "Autodromo Nazionale Monza",
+   "Date": "2020-09-06",
+   "UTC": null,
+   "Laps": 53,
+   "Km": "306.720",
+   "Metres": 5793
+  },
+  {
+   "id": 1027,
+   "Round": 9,
+   "Race": "Tuscan Grand Prix",
+   "Circuit": "Autodromo Internazionale del Mugello",
+   "Date": "2020-09-13",
+   "UTC": null,
+   "Laps": 59,
+   "Km": "309.455",
+   "Metres": 5245
+  },
+  {
+   "id": 1028,
+   "Round": 10,
+   "Race": "Russian Grand Prix",
+   "Circuit": "Sirius Autodrom",
+   "Date": "2020-09-27",
+   "UTC": null,
+   "Laps": 53,
+   "Km": "309.745",
+   "Metres": 5848
+  },
+  {
+   "id": 1029,
+   "Round": 11,
+   "Race": "Eifel Grand Prix",
+   "Circuit": "Nürburgring",
+   "Date": "2020-10-11",
+   "UTC": null,
+   "Laps": 60,
+   "Km": "308.623",
+   "Metres": 5148
+  },
+  {
+   "id": 1030,
+   "Round": 12,
+   "Race": "Portuguese Grand Prix",
+   "Circuit": "Algarve International Circuit",
+   "Date": "2020-10-25",
+   "UTC": null,
+   "Laps": 66,
+   "Km": "306.826",
+   "Metres": 4653
+  },
+  {
+   "id": 1031,
+   "Round": 13,
+   "Race": "Emilia Romagna Grand Prix",
+   "Circuit": "Autodromo Internazionale Enzo e Dino Ferrari",
+   "Date": "2020-11-01",
+   "UTC": null,
+   "Laps": 63,
+   "Km": "309.050",
+   "Metres": 4909
+  },
+  {
+   "id": 1032,
+   "Round": 14,
+   "Race": "Turkish Grand Prix",
+   "Circuit": "TOSFED İstanbul Park",
+   "Date": "2020-11-15",
+   "UTC": null,
+   "Laps": 58,
+   "Km": "309.396",
+   "Metres": 5338
+  },
+  {
+   "id": 1033,
+   "Round": 15,
+   "Race": "Bahrain Grand Prix",
+   "Circuit": "Bahrain International Circuit",
+   "Date": "2020-11-29",
+   "UTC": null,
+   "Laps": 57,
+   "Km": "308.238",
+   "Metres": 5412
+  },
+  {
+   "id": 1034,
+   "Round": 16,
+   "Race": "Sakhir Grand Prix",
+   "Circuit": "Bahrain International Circuit",
+   "Date": "2020-12-06",
+   "UTC": null,
+   "Laps": 87,
+   "Km": "307.995",
+   "Metres": 3543
+  },
+  {
+   "id": 1035,
+   "Round": 17,
+   "Race": "Abu Dhabi Grand Prix",
+   "Circuit": "Yas Marina Circuit",
+   "Date": "2020-12-13",
+   "UTC": null,
+   "Laps": 55,
+   "Km": "305.355",
+   "Metres": 5554
+  }
+ ],
+ "circuits": [
+  {
+   "Circuit": "Red Bull Ring",
+   "Location": "Spielberg",
+   "Country": "Austria",
+   "Metres": 4318,
+   "Turns": 10
+  },
+  {
+   "Circuit": "Hungaroring",
+   "Location": "Budapest",
+   "Country": "Hungary",
+   "Metres": 4381,
+   "Turns": 14
+  },
+  {
+   "Circuit": "Silverstone Circuit",
+   "Location": "Silverstone",
+   "Country": "United Kingdom",
+   "Metres": 5891,
+   "Turns": 18
+  },
+  {
+   "Circuit": "Circuit de Barcelona-Catalunya",
+   "Location": "Montmeló",
+   "Country": "Spain",
+   "Metres": 4655,
+   "Turns": 16
+  },
+  {
+   "Circuit": "Circuit de Spa-Francorchamps",
+   "Location": "Spa",
+   "Country": "Belgium",
+   "Metres": 7004,
+   "Turns": 19
+  },
+  {
+   "Circuit": "Autodromo Nazionale Monza",
+   "Location": "Monza",
+   "Country": "Italy",
+   "Metres": 5793,
+   "Turns": 11
+  },
+  {
+   "Circuit": "Autodromo Internazionale del Mugello",
+   "Location": "Scarperia e San Piero",
+   "Country": "Italy",
+   "Metres": 5245,
+   "Turns": 15
+  },
+  {
+   "Circuit": "Sirius Autodrom",
+   "Location": "Sirius",
+   "Country": "Russia",
+   "Metres": 5848,
+   "Turns": 18
+  },
+  {
+   "Circuit": "Nürburgring",
+   "Location": "Nürburg",
+   "Country": "Germany",
+   "Metres": 5148,
+   "Turns": 15
+  },
+  {
+   "Circuit": "Algarve International Circuit",
+   "Location": "Portimão",
+   "Country": "Portugal",
+   "Metres": 4653,
+   "Turns": 15
+  },
+  {
+   "Circuit": "Autodromo Internazionale Enzo e Dino Ferrari",
+   "Location": "Imola",
+   "Country": "Italy",
+   "Metres": 4909,
+   "Turns": 19
+  },
+  {
+   "Circuit": "TOSFED İstanbul Park",
+   "Location": "Istanbul",
+   "Country": "Turkey",
+   "Metres": 5338,
+   "Turns": 14
+  },
+  {
+   "Circuit": "Bahrain International Circuit",
+   "Location": "Sakhir",
+   "Country": "Bahrain",
+   "Metres": 5412,
+   "Turns": 15
+  },
+  {
+   "Circuit": "Bahrain International Circuit",
+   "Location": "Sakhir",
+   "Country": "Bahrain",
+   "Metres": 3543,
+   "Turns": 11
+  },
+  {
+   "Circuit": "Yas Marina Circuit",
+   "Location": "Abu Dhabi",
+   "Country": "United Arab Emirates",
+   "Metres": 5554,
+   "Turns": 21
+  }
+ ],
+ "entries": [
+  {
+   "race": 1019,
+   "Round": 1,
+   "Race": "Austrian Grand Prix",
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Number": 77,
+   "Grid": 1,
+   "Result": 1,
+   "Laps": 71,
+   "Points": 25,
+   "Time": "1:30:55.739",
+   "Penalty": null
+  },
+  {
+   "race": 1019,
+   "Round": 1,
+   "Race": "Austrian Grand Prix",
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Number": 16,
+   "Grid": 7,
+   "Result": 2,
+   "Laps": 71,
+   "Points": 18,
+   "Time": "1:30:58.439",
+   "Penalty": null
+  },
+  {
+   "race": 1019,
+   "Round": 1,
+   "Race": "Austrian Grand Prix",
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Number": 4,
+   "Grid": 3,
+   "Result": 3,
+   "Laps": 71,
+   "Points": 16,
+   "Time": "1:31:01.230",
+   "Penalty": null
+  },
+  {
+   "race": 1019,
+   "Round": 1,
+   "Race": "Austrian Grand Prix",
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Number": 44,
+   "Grid": 5,
+   "Result": 4,
+   "Laps": 71,
+   "Points": 12,
+   "Time": "1:31:01.428",
+   "Penalty": 5.0
+  },
+  {
+   "race": 1019,
+   "Round": 1,
+   "Race": "Austrian Grand Prix",
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Number": 55,
+   "Grid": 8,
+   "Result": 5,
+   "Laps": 71,
+   "Points": 10,
+   "Time": "1:31:04.642",
+   "Penalty": null
+  },
+  {
+   "race": 1019,
+   "Round": 1,
+   "Race": "Austrian Grand Prix",
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Number": 11,
+   "Grid": 6,
+   "Result": 6,
+   "Laps": 71,
+   "Points": 8,
+   "Time": "1:31:10.831",
+   "Penalty": 5.0
+  },
+  {
+   "race": 1019,
+   "Round": 1,
+   "Race": "Austrian Grand Prix",
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Number": 10,
+   "Grid": 12,
+   "Result": 7,
+   "Laps": 71,
+   "Points": 6,
+   "Time": "1:31:12.421",
+   "Penalty": null
+  },
+  {
+   "race": 1019,
+   "Round": 1,
+   "Race": "Austrian Grand Prix",
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Number": 31,
+   "Grid": 14,
+   "Result": 8,
+   "Laps": 71,
+   "Points": 4,
+   "Time": "1:31:13.195",
+   "Penalty": null
+  },
+  {
+   "race": 1019,
+   "Round": 1,
+   "Race": "Austrian Grand Prix",
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Number": 99,
+   "Grid": 18,
+   "Result": 9,
+   "Laps": 71,
+   "Points": 2,
+   "Time": "1:31:16.885",
+   "Penalty": null
+  },
+  {
+   "race": 1019,
+   "Round": 1,
+   "Race": "Austrian Grand Prix",
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Number": 5,
+   "Grid": 11,
+   "Result": 10,
+   "Laps": 71,
+   "Points": 1,
+   "Time": "1:31:20.284",
+   "Penalty": null
+  },
+  {
+   "race": 1019,
+   "Round": 1,
+   "Race": "Austrian Grand Prix",
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Number": 6,
+   "Grid": 20,
+   "Result": 11,
+   "Laps": 71,
+   "Points": 0,
+   "Time": "1:31:27.389",
+   "Penalty": null
+  },
+  {
+   "race": 1019,
+   "Round": 1,
+   "Race": "Austrian Grand Prix",
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Number": 26,
+   "Grid": 13,
+   "Result": 12,
+   "Laps": 69,
+   "Points": 0,
+   "Time": "Suspension",
+   "Penalty": null
+  },
+  {
+   "race": 1019,
+   "Round": 1,
+   "Race": "Austrian Grand Prix",
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Number": 23,
+   "Grid": 4,
+   "Result": 13,
+   "Laps": 67,
+   "Points": 0,
+   "Time": "Electronics",
+   "Penalty": null
+  },
+  {
+   "race": 1019,
+   "Round": 1,
+   "Race": "Austrian Grand Prix",
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Number": 7,
+   "Grid": 19,
+   "Result": "DNF",
+   "Laps": 53,
+   "Points": 0,
+   "Time": "Wheel",
+   "Penalty": null
+  },
+  {
+   "race": 1019,
+   "Round": 1,
+   "Race": "Austrian Grand Prix",
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Number": 63,
+   "Grid": 17,
+   "Result": "DNF",
+   "Laps": 49,
+   "Points": 0,
+   "Time": "Fuel pressure",
+   "Penalty": null
+  },
+  {
+   "race": 1019,
+   "Round": 1,
+   "Race": "Austrian Grand Prix",
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Number": 8,
+   "Grid": 15,
+   "Result": "DNF",
+   "Laps": 49,
+   "Points": 0,
+   "Time": "Brakes",
+   "Penalty": null
+  },
+  {
+   "race": 1019,
+   "Round": 1,
+   "Race": "Austrian Grand Prix",
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Number": 20,
+   "Grid": 16,
+   "Result": "DNF",
+   "Laps": 24,
+   "Points": 0,
+   "Time": "Brakes",
+   "Penalty": null
+  },
+  {
+   "race": 1019,
+   "Round": 1,
+   "Race": "Austrian Grand Prix",
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Number": 18,
+   "Grid": 9,
+   "Result": "DNF",
+   "Laps": 20,
+   "Points": 0,
+   "Time": "Engine",
+   "Penalty": null
+  },
+  {
+   "race": 1019,
+   "Round": 1,
+   "Race": "Austrian Grand Prix",
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Number": 3,
+   "Grid": 10,
+   "Result": "DNF",
+   "Laps": 17,
+   "Points": 0,
+   "Time": "Overheating",
+   "Penalty": null
+  },
+  {
+   "race": 1019,
+   "Round": 1,
+   "Race": "Austrian Grand Prix",
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Number": 33,
+   "Grid": 2,
+   "Result": "DNF",
+   "Laps": 11,
+   "Points": 0,
+   "Time": "Electronics",
+   "Penalty": null
+  },
+  {
+   "race": 1020,
+   "Round": 2,
+   "Race": "Styrian Grand Prix",
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Number": 44,
+   "Grid": 1,
+   "Result": 1,
+   "Laps": 71,
+   "Points": 25,
+   "Time": "1:22:50.683",
+   "Penalty": null
+  },
+  {
+   "race": 1020,
+   "Round": 2,
+   "Race": "Styrian Grand Prix",
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Number": 77,
+   "Grid": 4,
+   "Result": 2,
+   "Laps": 71,
+   "Points": 18,
+   "Time": "1:23:04.402",
+   "Penalty": null
+  },
+  {
+   "race": 1020,
+   "Round": 2,
+   "Race": "Styrian Grand Prix",
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Number": 33,
+   "Grid": 2,
+   "Result": 3,
+   "Laps": 71,
+   "Points": 15,
+   "Time": "1:23:24.381",
+   "Penalty": null
+  },
+  {
+   "race": 1020,
+   "Round": 2,
+   "Race": "Styrian Grand Prix",
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Number": 23,
+   "Grid": 6,
+   "Result": 4,
+   "Laps": 71,
+   "Points": 12,
+   "Time": "1:23:35.083",
+   "Penalty": null
+  },
+  {
+   "race": 1020,
+   "Round": 2,
+   "Race": "Styrian Grand Prix",
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Number": 4,
+   "Grid": 9,
+   "Result": 5,
+   "Laps": 71,
+   "Points": 10,
+   "Time": "1:23:52.153",
+   "Penalty": null
+  },
+  {
+   "race": 1020,
+   "Round": 2,
+   "Race": "Styrian Grand Prix",
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Number": 11,
+   "Grid": 17,
+   "Result": 6,
+   "Laps": 71,
+   "Points": 8,
+   "Time": "1:23:53.070",
+   "Penalty": null
+  },
+  {
+   "race": 1020,
+   "Round": 2,
+   "Race": "Styrian Grand Prix",
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Number": 18,
+   "Grid": 13,
+   "Result": 7,
+   "Laps": 71,
+   "Points": 6,
+   "Time": "1:23:53.136",
+   "Penalty": null
+  },
+  {
+   "race": 1020,
+   "Round": 2,
+   "Race": "Styrian Grand Prix",
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Number": 3,
+   "Grid": 8,
+   "Result": 8,
+   "Laps": 71,
+   "Points": 4,
+   "Time": "1:23:53.274",
+   "Penalty": null
+  },
+  {
+   "race": 1020,
+   "Round": 2,
+   "Race": "Styrian Grand Prix",
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Number": 55,
+   "Grid": 3,
+   "Result": 9,
+   "Laps": 70,
+   "Points": 3,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1020,
+   "Round": 2,
+   "Race": "Styrian Grand Prix",
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Number": 26,
+   "Grid": 14,
+   "Result": 10,
+   "Laps": 70,
+   "Points": 1,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1020,
+   "Round": 2,
+   "Race": "Styrian Grand Prix",
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Number": 7,
+   "Grid": 16,
+   "Result": 11,
+   "Laps": 70,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1020,
+   "Round": 2,
+   "Race": "Styrian Grand Prix",
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Number": 20,
+   "Grid": 15,
+   "Result": 12,
+   "Laps": 70,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1020,
+   "Round": 2,
+   "Race": "Styrian Grand Prix",
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Number": 8,
+   "Grid": "PL",
+   "Result": 13,
+   "Laps": 70,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1020,
+   "Round": 2,
+   "Race": "Styrian Grand Prix",
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Number": 99,
+   "Grid": 19,
+   "Result": 14,
+   "Laps": 70,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1020,
+   "Round": 2,
+   "Race": "Styrian Grand Prix",
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Number": 10,
+   "Grid": 7,
+   "Result": 15,
+   "Laps": 70,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1020,
+   "Round": 2,
+   "Race": "Styrian Grand Prix",
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Number": 63,
+   "Grid": 12,
+   "Result": 16,
+   "Laps": 69,
+   "Points": 0,
+   "Time": "+2 laps",
+   "Penalty": null
+  },
+  {
+   "race": 1020,
+   "Round": 2,
+   "Race": "Styrian Grand Prix",
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Number": 6,
+   "Grid": 18,
+   "Result": 17,
+   "Laps": 69,
+   "Points": 0,
+   "Time": "+2 laps",
+   "Penalty": null
+  },
+  {
+   "race": 1020,
+   "Round": 2,
+   "Race": "Styrian Grand Prix",
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Number": 31,
+   "Grid": 5,
+   "Result": "DNF",
+   "Laps": 25,
+   "Points": 0,
+   "Time": "Overheating",
+   "Penalty": null
+  },
+  {
+   "race": 1020,
+   "Round": 2,
+   "Race": "Styrian Grand Prix",
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Number": 16,
+   "Grid": 11,
+   "Result": "DNF",
+   "Laps": 4,
+   "Points": 0,
+   "Time": "Collision damage",
+   "Penalty": null
+  },
+  {
+   "race": 1020,
+   "Round": 2,
+   "Race": "Styrian Grand Prix",
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Number": 5,
+   "Grid": 10,
+   "Result": "DNF",
+   "Laps": 1,
+   "Points": 0,
+   "Time": "Collision damage",
+   "Penalty": null
+  },
+  {
+   "race": 1021,
+   "Round": 3,
+   "Race": "Hungarian Grand Prix",
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Number": 44,
+   "Grid": 1,
+   "Result": 1,
+   "Laps": 70,
+   "Points": 26,
+   "Time": "1:36:12.473",
+   "Penalty": null
+  },
+  {
+   "race": 1021,
+   "Round": 3,
+   "Race": "Hungarian Grand Prix",
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Number": 33,
+   "Grid": 7,
+   "Result": 2,
+   "Laps": 70,
+   "Points": 18,
+   "Time": "1:36:21.175",
+   "Penalty": null
+  },
+  {
+   "race": 1021,
+   "Round": 3,
+   "Race": "Hungarian Grand Prix",
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Number": 77,
+   "Grid": 2,
+   "Result": 3,
+   "Laps": 70,
+   "Points": 15,
+   "Time": "1:36:21.925",
+   "Penalty": null
+  },
+  {
+   "race": 1021,
+   "Round": 3,
+   "Race": "Hungarian Grand Prix",
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Number": 18,
+   "Grid": 3,
+   "Result": 4,
+   "Laps": 70,
+   "Points": 12,
+   "Time": "1:37:10.052",
+   "Penalty": null
+  },
+  {
+   "race": 1021,
+   "Round": 3,
+   "Race": "Hungarian Grand Prix",
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Number": 23,
+   "Grid": 13,
+   "Result": 5,
+   "Laps": 70,
+   "Points": 10,
+   "Time": "1:37:30.789",
+   "Penalty": null
+  },
+  {
+   "race": 1021,
+   "Round": 3,
+   "Race": "Hungarian Grand Prix",
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Number": 5,
+   "Grid": 5,
+   "Result": 6,
+   "Laps": 69,
+   "Points": 8,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1021,
+   "Round": 3,
+   "Race": "Hungarian Grand Prix",
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Number": 11,
+   "Grid": 4,
+   "Result": 7,
+   "Laps": 69,
+   "Points": 6,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1021,
+   "Round": 3,
+   "Race": "Hungarian Grand Prix",
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Number": 3,
+   "Grid": 11,
+   "Result": 8,
+   "Laps": 69,
+   "Points": 4,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1021,
+   "Round": 3,
+   "Race": "Hungarian Grand Prix",
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Number": 55,
+   "Grid": 9,
+   "Result": 9,
+   "Laps": 69,
+   "Points": 2,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1021,
+   "Round": 3,
+   "Race": "Hungarian Grand Prix",
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Number": 20,
+   "Grid": "PL",
+   "Result": 10,
+   "Laps": 69,
+   "Points": 1,
+   "Time": "+1 lap",
+   "Penalty": 10.0
+  },
+  {
+   "race": 1021,
+   "Round": 3,
+   "Race": "Hungarian Grand Prix",
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Number": 16,
+   "Grid": 6,
+   "Result": 11,
+   "Laps": 69,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1021,
+   "Round": 3,
+   "Race": "Hungarian Grand Prix",
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Number": 26,
+   "Grid": 17,
+   "Result": 12,
+   "Laps": 69,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1021,
+   "Round": 3,
+   "Race": "Hungarian Grand Prix",
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Number": 4,
+   "Grid": 8,
+   "Result": 13,
+   "Laps": 69,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1021,
+   "Round": 3,
+   "Race": "Hungarian Grand Prix",
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Number": 31,
+   "Grid": 14,
+   "Result": 14,
+   "Laps": 69,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1021,
+   "Round": 3,
+   "Race": "Hungarian Grand Prix",
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Number": 7,
+   "Grid": 20,
+   "Result": 15,
+   "Laps": 69,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1021,
+   "Round": 3,
+   "Race": "Hungarian Grand Prix",
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Number": 8,
+   "Grid": "PL",
+   "Result": 16,
+   "Laps": 69,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": 10.0
+  },
+  {
+   "race": 1021,
+   "Round": 3,
+   "Race": "Hungarian Grand Prix",
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Number": 99,
+   "Grid": 19,
+   "Result": 17,
+   "Laps": 69,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1021,
+   "Round": 3,
+   "Race": "Hungarian Grand Prix",
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Number": 63,
+   "Grid": 12,
+   "Result": 18,
+   "Laps": 69,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1021,
+   "Round": 3,
+   "Race": "Hungarian Grand Prix",
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Number": 6,
+   "Grid": 15,
+   "Result": 19,
+   "Laps": 65,
+   "Points": 0,
+   "Time": "+5 laps",
+   "Penalty": null
+  },
+  {
+   "race": 1021,
+   "Round": 3,
+   "Race": "Hungarian Grand Prix",
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Number": 10,
+   "Grid": 10,
+   "Result": "DNF",
+   "Laps": 15,
+   "Points": 0,
+   "Time": "Gearbox",
+   "Penalty": null
+  },
+  {
+   "race": 1022,
+   "Round": 4,
+   "Race": "British Grand Prix",
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Number": 44,
+   "Grid": 1,
+   "Result": 1,
+   "Laps": 52,
+   "Points": 25,
+   "Time": "1:28:01.283",
+   "Penalty": null
+  },
+  {
+   "race": 1022,
+   "Round": 4,
+   "Race": "British Grand Prix",
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Number": 33,
+   "Grid": 3,
+   "Result": 2,
+   "Laps": 52,
+   "Points": 19,
+   "Time": "1:28:07.139",
+   "Penalty": null
+  },
+  {
+   "race": 1022,
+   "Round": 4,
+   "Race": "British Grand Prix",
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Number": 16,
+   "Grid": 4,
+   "Result": 3,
+   "Laps": 52,
+   "Points": 15,
+   "Time": "1:28:19.757",
+   "Penalty": null
+  },
+  {
+   "race": 1022,
+   "Round": 4,
+   "Race": "British Grand Prix",
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Number": 3,
+   "Grid": 8,
+   "Result": 4,
+   "Laps": 52,
+   "Points": 12,
+   "Time": "1:28:20.933",
+   "Penalty": null
+  },
+  {
+   "race": 1022,
+   "Round": 4,
+   "Race": "British Grand Prix",
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Number": 4,
+   "Grid": 5,
+   "Result": 5,
+   "Laps": 52,
+   "Points": 10,
+   "Time": "1:28:23.560",
+   "Penalty": null
+  },
+  {
+   "race": 1022,
+   "Round": 4,
+   "Race": "British Grand Prix",
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Number": 31,
+   "Grid": 9,
+   "Result": 6,
+   "Laps": 52,
+   "Points": 8,
+   "Time": "1:28:28.220",
+   "Penalty": null
+  },
+  {
+   "race": 1022,
+   "Round": 4,
+   "Race": "British Grand Prix",
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Number": 10,
+   "Grid": 11,
+   "Result": 7,
+   "Laps": 52,
+   "Points": 6,
+   "Time": "1:28:32.471",
+   "Penalty": null
+  },
+  {
+   "race": 1022,
+   "Round": 4,
+   "Race": "British Grand Prix",
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Number": 23,
+   "Grid": 12,
+   "Result": 8,
+   "Laps": 52,
+   "Points": 4,
+   "Time": "1:28:33.953",
+   "Penalty": null
+  },
+  {
+   "race": 1022,
+   "Round": 4,
+   "Race": "British Grand Prix",
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Number": 18,
+   "Grid": 6,
+   "Result": 9,
+   "Laps": 52,
+   "Points": 2,
+   "Time": "1:28:38.594",
+   "Penalty": null
+  },
+  {
+   "race": 1022,
+   "Round": 4,
+   "Race": "British Grand Prix",
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Number": 5,
+   "Grid": 10,
+   "Result": 10,
+   "Laps": 52,
+   "Points": 1,
+   "Time": "1:28:43.140",
+   "Penalty": null
+  },
+  {
+   "race": 1022,
+   "Round": 4,
+   "Race": "British Grand Prix",
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Number": 77,
+   "Grid": 2,
+   "Result": 11,
+   "Laps": 52,
+   "Points": 0,
+   "Time": "1:28:43.450",
+   "Penalty": null
+  },
+  {
+   "race": 1022,
+   "Round": 4,
+   "Race": "British Grand Prix",
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Number": 63,
+   "Grid": 20,
+   "Result": 12,
+   "Laps": 52,
+   "Points": 0,
+   "Time": "1:28:53.287",
+   "Penalty": null
+  },
+  {
+   "race": 1022,
+   "Round": 4,
+   "Race": "British Grand Prix",
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Number": 55,
+   "Grid": 7,
+   "Result": 13,
+   "Laps": 52,
+   "Points": 0,
+   "Time": "1:28:54.653",
+   "Penalty": null
+  },
+  {
+   "race": 1022,
+   "Round": 4,
+   "Race": "British Grand Prix",
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Number": 99,
+   "Grid": 15,
+   "Result": 14,
+   "Laps": 52,
+   "Points": 0,
+   "Time": "1:28:55.488",
+   "Penalty": 5.0
+  },
+  {
+   "race": 1022,
+   "Round": 4,
+   "Race": "British Grand Prix",
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Number": 6,
+   "Grid": 18,
+   "Result": 15,
+   "Laps": 52,
+   "Points": 0,
+   "Time": "1:28:55.832",
+   "Penalty": null
+  },
+  {
+   "race": 1022,
+   "Round": 4,
+   "Race": "British Grand Prix",
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Number": 8,
+   "Grid": 17,
+   "Result": 16,
+   "Laps": 52,
+   "Points": 0,
+   "Time": "1:28:56.333",
+   "Penalty": null
+  },
+  {
+   "race": 1022,
+   "Round": 4,
+   "Race": "British Grand Prix",
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Number": 7,
+   "Grid": 16,
+   "Result": 17,
+   "Laps": 51,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1022,
+   "Round": 4,
+   "Race": "British Grand Prix",
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Number": 26,
+   "Grid": 19,
+   "Result": "DNF",
+   "Laps": 11,
+   "Points": 0,
+   "Time": "Puncture",
+   "Penalty": null
+  },
+  {
+   "race": 1022,
+   "Round": 4,
+   "Race": "British Grand Prix",
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Number": 20,
+   "Grid": 14,
+   "Result": "DNF",
+   "Laps": 1,
+   "Points": 0,
+   "Time": "Collision",
+   "Penalty": null
+  },
+  {
+   "race": 1022,
+   "Round": 4,
+   "Race": "British Grand Prix",
+   "Driver": "Nico Hülkenberg",
+   "Team": "Racing Point",
+   "Number": 27,
+   "Grid": 13,
+   "Result": "DNS",
+   "Laps": null,
+   "Points": 0,
+   "Time": "Clutch",
+   "Penalty": null
+  },
+  {
+   "race": 1023,
+   "Round": 5,
+   "Race": "70th Anniversary Grand Prix",
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Number": 33,
+   "Grid": 4,
+   "Result": 1,
+   "Laps": 52,
+   "Points": 25,
+   "Time": "1:19:41.993",
+   "Penalty": null
+  },
+  {
+   "race": 1023,
+   "Round": 5,
+   "Race": "70th Anniversary Grand Prix",
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Number": 44,
+   "Grid": 2,
+   "Result": 2,
+   "Laps": 52,
+   "Points": 19,
+   "Time": "1:19:53.319",
+   "Penalty": null
+  },
+  {
+   "race": 1023,
+   "Round": 5,
+   "Race": "70th Anniversary Grand Prix",
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Number": 77,
+   "Grid": 1,
+   "Result": 3,
+   "Laps": 52,
+   "Points": 15,
+   "Time": "1:20:01.224",
+   "Penalty": null
+  },
+  {
+   "race": 1023,
+   "Round": 5,
+   "Race": "70th Anniversary Grand Prix",
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Number": 16,
+   "Grid": 8,
+   "Result": 4,
+   "Laps": 52,
+   "Points": 12,
+   "Time": "1:20:11.282",
+   "Penalty": null
+  },
+  {
+   "race": 1023,
+   "Round": 5,
+   "Race": "70th Anniversary Grand Prix",
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Number": 23,
+   "Grid": 9,
+   "Result": 5,
+   "Laps": 52,
+   "Points": 10,
+   "Time": "1:20:21.139",
+   "Penalty": null
+  },
+  {
+   "race": 1023,
+   "Round": 5,
+   "Race": "70th Anniversary Grand Prix",
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Number": 18,
+   "Grid": 6,
+   "Result": 6,
+   "Laps": 52,
+   "Points": 8,
+   "Time": "1:20:24.531",
+   "Penalty": null
+  },
+  {
+   "race": 1023,
+   "Round": 5,
+   "Race": "70th Anniversary Grand Prix",
+   "Driver": "Nico Hülkenberg",
+   "Team": "Racing Point",
+   "Number": 27,
+   "Grid": 3,
+   "Result": 7,
+   "Laps": 52,
+   "Points": 6,
+   "Time": "1:20:37.944",
+   "Penalty": null
+  },
+  {
+   "race": 1023,
+   "Round": 5,
+   "Race": "70th Anniversary Grand Prix",
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Number": 31,
+   "Grid": 14,
+   "Result": 8,
+   "Laps": 52,
+   "Points": 4,
+   "Time": "1:20:46.766",
+   "Penalty": null
+  },
+  {
+   "race": 1023,
+   "Round": 5,
+   "Race": "70th Anniversary Grand Prix",
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Number": 4,
+   "Grid": 10,
+   "Result": 9,
+   "Laps": 52,
+   "Points": 2,
+   "Time": "1:20:47.537",
+   "Penalty": null
+  },
+  {
+   "race": 1023,
+   "Round": 5,
+   "Race": "70th Anniversary Grand Prix",
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Number": 26,
+   "Grid": 16,
+   "Result": 10,
+   "Laps": 52,
+   "Points": 1,
+   "Time": "1:20:51.662",
+   "Penalty": null
+  },
+  {
+   "race": 1023,
+   "Round": 5,
+   "Race": "70th Anniversary Grand Prix",
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Number": 10,
+   "Grid": 7,
+   "Result": 11,
+   "Laps": 52,
+   "Points": 0,
+   "Time": "1:20:52.635",
+   "Penalty": null
+  },
+  {
+   "race": 1023,
+   "Round": 5,
+   "Race": "70th Anniversary Grand Prix",
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Number": 5,
+   "Grid": 11,
+   "Result": 12,
+   "Laps": 52,
+   "Points": 0,
+   "Time": "1:20:55.363",
+   "Penalty": null
+  },
+  {
+   "race": 1023,
+   "Round": 5,
+   "Race": "70th Anniversary Grand Prix",
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Number": 55,
+   "Grid": 12,
+   "Result": 13,
+   "Laps": 52,
+   "Points": 0,
+   "Time": "1:20:56.063",
+   "Penalty": null
+  },
+  {
+   "race": 1023,
+   "Round": 5,
+   "Race": "70th Anniversary Grand Prix",
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Number": 3,
+   "Grid": 5,
+   "Result": 14,
+   "Laps": 51,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1023,
+   "Round": 5,
+   "Race": "70th Anniversary Grand Prix",
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Number": 7,
+   "Grid": 20,
+   "Result": 15,
+   "Laps": 51,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1023,
+   "Round": 5,
+   "Race": "70th Anniversary Grand Prix",
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Number": 8,
+   "Grid": 13,
+   "Result": 16,
+   "Laps": 51,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1023,
+   "Round": 5,
+   "Race": "70th Anniversary Grand Prix",
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Number": 99,
+   "Grid": 19,
+   "Result": 17,
+   "Laps": 51,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1023,
+   "Round": 5,
+   "Race": "70th Anniversary Grand Prix",
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Number": 63,
+   "Grid": 15,
+   "Result": 18,
+   "Laps": 51,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1023,
+   "Round": 5,
+   "Race": "70th Anniversary Grand Prix",
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Number": 6,
+   "Grid": 18,
+   "Result": 19,
+   "Laps": 51,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1023,
+   "Round": 5,
+   "Race": "70th Anniversary Grand Prix",
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Number": 20,
+   "Grid": 17,
+   "Result": "DNF",
+   "Laps": 43,
+   "Points": 0,
+   "Time": "Tyre shortage",
+   "Penalty": 5.0
+  },
+  {
+   "race": 1024,
+   "Round": 6,
+   "Race": "Spanish Grand Prix",
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Number": 44,
+   "Grid": 1,
+   "Result": 1,
+   "Laps": 66,
+   "Points": 25,
+   "Time": "1:31:45.279",
+   "Penalty": null
+  },
+  {
+   "race": 1024,
+   "Round": 6,
+   "Race": "Spanish Grand Prix",
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Number": 33,
+   "Grid": 3,
+   "Result": 2,
+   "Laps": 66,
+   "Points": 18,
+   "Time": "1:32:09.456",
+   "Penalty": null
+  },
+  {
+   "race": 1024,
+   "Round": 6,
+   "Race": "Spanish Grand Prix",
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Number": 77,
+   "Grid": 2,
+   "Result": 3,
+   "Laps": 66,
+   "Points": 16,
+   "Time": "1:32:30.031",
+   "Penalty": null
+  },
+  {
+   "race": 1024,
+   "Round": 6,
+   "Race": "Spanish Grand Prix",
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Number": 18,
+   "Grid": 5,
+   "Result": 4,
+   "Laps": 65,
+   "Points": 12,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1024,
+   "Round": 6,
+   "Race": "Spanish Grand Prix",
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Number": 11,
+   "Grid": 4,
+   "Result": 5,
+   "Laps": 65,
+   "Points": 10,
+   "Time": "+1 lap",
+   "Penalty": 5.0
+  },
+  {
+   "race": 1024,
+   "Round": 6,
+   "Race": "Spanish Grand Prix",
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Number": 55,
+   "Grid": 7,
+   "Result": 6,
+   "Laps": 65,
+   "Points": 8,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1024,
+   "Round": 6,
+   "Race": "Spanish Grand Prix",
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Number": 5,
+   "Grid": 11,
+   "Result": 7,
+   "Laps": 65,
+   "Points": 6,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1024,
+   "Round": 6,
+   "Race": "Spanish Grand Prix",
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Number": 23,
+   "Grid": 6,
+   "Result": 8,
+   "Laps": 65,
+   "Points": 4,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1024,
+   "Round": 6,
+   "Race": "Spanish Grand Prix",
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Number": 10,
+   "Grid": 10,
+   "Result": 9,
+   "Laps": 65,
+   "Points": 2,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1024,
+   "Round": 6,
+   "Race": "Spanish Grand Prix",
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Number": 4,
+   "Grid": 8,
+   "Result": 10,
+   "Laps": 65,
+   "Points": 1,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1024,
+   "Round": 6,
+   "Race": "Spanish Grand Prix",
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Number": 3,
+   "Grid": 13,
+   "Result": 11,
+   "Laps": 65,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1024,
+   "Round": 6,
+   "Race": "Spanish Grand Prix",
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Number": 26,
+   "Grid": 12,
+   "Result": 12,
+   "Laps": 65,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": 5.0
+  },
+  {
+   "race": 1024,
+   "Round": 6,
+   "Race": "Spanish Grand Prix",
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Number": 31,
+   "Grid": 15,
+   "Result": 13,
+   "Laps": 65,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1024,
+   "Round": 6,
+   "Race": "Spanish Grand Prix",
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Number": 7,
+   "Grid": 14,
+   "Result": 14,
+   "Laps": 65,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1024,
+   "Round": 6,
+   "Race": "Spanish Grand Prix",
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Number": 20,
+   "Grid": 16,
+   "Result": 15,
+   "Laps": 65,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1024,
+   "Round": 6,
+   "Race": "Spanish Grand Prix",
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Number": 99,
+   "Grid": 20,
+   "Result": 16,
+   "Laps": 65,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1024,
+   "Round": 6,
+   "Race": "Spanish Grand Prix",
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Number": 63,
+   "Grid": 18,
+   "Result": 17,
+   "Laps": 65,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1024,
+   "Round": 6,
+   "Race": "Spanish Grand Prix",
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Number": 6,
+   "Grid": 19,
+   "Result": 18,
+   "Laps": 64,
+   "Points": 0,
+   "Time": "+2 laps",
+   "Penalty": null
+  },
+  {
+   "race": 1024,
+   "Round": 6,
+   "Race": "Spanish Grand Prix",
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Number": 8,
+   "Grid": 17,
+   "Result": 19,
+   "Laps": 64,
+   "Points": 0,
+   "Time": "+2 laps",
+   "Penalty": null
+  },
+  {
+   "race": 1024,
+   "Round": 6,
+   "Race": "Spanish Grand Prix",
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Number": 16,
+   "Grid": 9,
+   "Result": "DNF",
+   "Laps": 38,
+   "Points": 0,
+   "Time": "Electrical",
+   "Penalty": null
+  },
+  {
+   "race": 1025,
+   "Round": 7,
+   "Race": "Belgian Grand Prix",
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Number": 44,
+   "Grid": 1,
+   "Result": 1,
+   "Laps": 44,
+   "Points": 25,
+   "Time": "1:24:08.761",
+   "Penalty": null
+  },
+  {
+   "race": 1025,
+   "Round": 7,
+   "Race": "Belgian Grand Prix",
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Number": 77,
+   "Grid": 2,
+   "Result": 2,
+   "Laps": 44,
+   "Points": 18,
+   "Time": "1:24:17.209",
+   "Penalty": null
+  },
+  {
+   "race": 1025,
+   "Round": 7,
+   "Race": "Belgian Grand Prix",
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Number": 33,
+   "Grid": 3,
+   "Result": 3,
+   "Laps": 44,
+   "Points": 15,
+   "Time": "1:24:24.216",
+   "Penalty": null
+  },
+  {
+   "race": 1025,
+   "Round": 7,
+   "Race": "Belgian Grand Prix",
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Number": 3,
+   "Grid": 4,
+   "Result": 4,
+   "Laps": 44,
+   "Points": 13,
+   "Time": "1:24:27.638",
+   "Penalty": null
+  },
+  {
+   "race": 1025,
+   "Round": 7,
+   "Race": "Belgian Grand Prix",
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Number": 31,
+   "Grid": 6,
+   "Result": 5,
+   "Laps": 44,
+   "Points": 10,
+   "Time": "1:24:49.411",
+   "Penalty": null
+  },
+  {
+   "race": 1025,
+   "Round": 7,
+   "Race": "Belgian Grand Prix",
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Number": 23,
+   "Grid": 5,
+   "Result": 6,
+   "Laps": 44,
+   "Points": 8,
+   "Time": "1:24:51.473",
+   "Penalty": null
+  },
+  {
+   "race": 1025,
+   "Round": 7,
+   "Race": "Belgian Grand Prix",
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Number": 4,
+   "Grid": 10,
+   "Result": 7,
+   "Laps": 44,
+   "Points": 6,
+   "Time": "1:24:52.535",
+   "Penalty": null
+  },
+  {
+   "race": 1025,
+   "Round": 7,
+   "Race": "Belgian Grand Prix",
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Number": 10,
+   "Grid": 12,
+   "Result": 8,
+   "Laps": 44,
+   "Points": 4,
+   "Time": "1:24:56.132",
+   "Penalty": null
+  },
+  {
+   "race": 1025,
+   "Round": 7,
+   "Race": "Belgian Grand Prix",
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Number": 18,
+   "Grid": 9,
+   "Result": 9,
+   "Laps": 44,
+   "Points": 2,
+   "Time": "1:25:01.364",
+   "Penalty": null
+  },
+  {
+   "race": 1025,
+   "Round": 7,
+   "Race": "Belgian Grand Prix",
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Number": 11,
+   "Grid": 8,
+   "Result": 10,
+   "Laps": 44,
+   "Points": 1,
+   "Time": "1:25:01.940",
+   "Penalty": null
+  },
+  {
+   "race": 1025,
+   "Round": 7,
+   "Race": "Belgian Grand Prix",
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Number": 26,
+   "Grid": 11,
+   "Result": 11,
+   "Laps": 44,
+   "Points": 0,
+   "Time": "1:25:18.961",
+   "Penalty": null
+  },
+  {
+   "race": 1025,
+   "Round": 7,
+   "Race": "Belgian Grand Prix",
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Number": 7,
+   "Grid": 16,
+   "Result": 12,
+   "Laps": 44,
+   "Points": 0,
+   "Time": "1:25:20.265",
+   "Penalty": null
+  },
+  {
+   "race": 1025,
+   "Round": 7,
+   "Race": "Belgian Grand Prix",
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Number": 5,
+   "Grid": 14,
+   "Result": 13,
+   "Laps": 44,
+   "Points": 0,
+   "Time": "1:25:21.655",
+   "Penalty": null
+  },
+  {
+   "race": 1025,
+   "Round": 7,
+   "Race": "Belgian Grand Prix",
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Number": 16,
+   "Grid": 13,
+   "Result": 14,
+   "Laps": 44,
+   "Points": 0,
+   "Time": "1:25:23.681",
+   "Penalty": null
+  },
+  {
+   "race": 1025,
+   "Round": 7,
+   "Race": "Belgian Grand Prix",
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Number": 8,
+   "Grid": 17,
+   "Result": 15,
+   "Laps": 44,
+   "Points": 0,
+   "Time": "1:25:25.554",
+   "Penalty": null
+  },
+  {
+   "race": 1025,
+   "Round": 7,
+   "Race": "Belgian Grand Prix",
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Number": 6,
+   "Grid": 19,
+   "Result": 16,
+   "Laps": 44,
+   "Points": 0,
+   "Time": "1:25:26.556",
+   "Penalty": null
+  },
+  {
+   "race": 1025,
+   "Round": 7,
+   "Race": "Belgian Grand Prix",
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Number": 20,
+   "Grid": 20,
+   "Result": 17,
+   "Laps": 44,
+   "Points": 0,
+   "Time": "1:25:34.301",
+   "Penalty": null
+  },
+  {
+   "race": 1025,
+   "Round": 7,
+   "Race": "Belgian Grand Prix",
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Number": 99,
+   "Grid": 18,
+   "Result": "DNF",
+   "Laps": 9,
+   "Points": 0,
+   "Time": "Accident",
+   "Penalty": null
+  },
+  {
+   "race": 1025,
+   "Round": 7,
+   "Race": "Belgian Grand Prix",
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Number": 63,
+   "Grid": 15,
+   "Result": "DNF",
+   "Laps": 9,
+   "Points": 0,
+   "Time": "Collision",
+   "Penalty": null
+  },
+  {
+   "race": 1025,
+   "Round": 7,
+   "Race": "Belgian Grand Prix",
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Number": 55,
+   "Grid": "—",
+   "Result": "DNS",
+   "Laps": null,
+   "Points": 0,
+   "Time": "Power unit",
+   "Penalty": null
+  },
+  {
+   "race": 1026,
+   "Round": 8,
+   "Race": "Italian Grand Prix",
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Number": 10,
+   "Grid": 10,
+   "Result": 1,
+   "Laps": 53,
+   "Points": 25,
+   "Time": "1:47:06.056",
+   "Penalty": null
+  },
+  {
+   "race": 1026,
+   "Round": 8,
+   "Race": "Italian Grand Prix",
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Number": 55,
+   "Grid": 3,
+   "Result": 2,
+   "Laps": 53,
+   "Points": 18,
+   "Time": "1:47:06.471",
+   "Penalty": null
+  },
+  {
+   "race": 1026,
+   "Round": 8,
+   "Race": "Italian Grand Prix",
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Number": 18,
+   "Grid": 8,
+   "Result": 3,
+   "Laps": 53,
+   "Points": 15,
+   "Time": "1:47:09.414",
+   "Penalty": null
+  },
+  {
+   "race": 1026,
+   "Round": 8,
+   "Race": "Italian Grand Prix",
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Number": 4,
+   "Grid": 6,
+   "Result": 4,
+   "Laps": 53,
+   "Points": 12,
+   "Time": "1:47:12.056",
+   "Penalty": null
+  },
+  {
+   "race": 1026,
+   "Round": 8,
+   "Race": "Italian Grand Prix",
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Number": 77,
+   "Grid": 2,
+   "Result": 5,
+   "Laps": 53,
+   "Points": 10,
+   "Time": "1:47:13.164",
+   "Penalty": null
+  },
+  {
+   "race": 1026,
+   "Round": 8,
+   "Race": "Italian Grand Prix",
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Number": 3,
+   "Grid": 7,
+   "Result": 6,
+   "Laps": 53,
+   "Points": 8,
+   "Time": "1:47:14.447",
+   "Penalty": null
+  },
+  {
+   "race": 1026,
+   "Round": 8,
+   "Race": "Italian Grand Prix",
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Number": 44,
+   "Grid": 1,
+   "Result": 7,
+   "Laps": 53,
+   "Points": 7,
+   "Time": "1:47:23.301",
+   "Penalty": null
+  },
+  {
+   "race": 1026,
+   "Round": 8,
+   "Race": "Italian Grand Prix",
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Number": 31,
+   "Grid": 12,
+   "Result": 8,
+   "Laps": 53,
+   "Points": 4,
+   "Time": "1:47:24.747",
+   "Penalty": null
+  },
+  {
+   "race": 1026,
+   "Round": 8,
+   "Race": "Italian Grand Prix",
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Number": 26,
+   "Grid": 11,
+   "Result": 9,
+   "Laps": 53,
+   "Points": 2,
+   "Time": "1:47:28.264",
+   "Penalty": null
+  },
+  {
+   "race": 1026,
+   "Round": 8,
+   "Race": "Italian Grand Prix",
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Number": 11,
+   "Grid": 4,
+   "Result": 10,
+   "Laps": 53,
+   "Points": 1,
+   "Time": "1:47:29.280",
+   "Penalty": null
+  },
+  {
+   "race": 1026,
+   "Round": 8,
+   "Race": "Italian Grand Prix",
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Number": 6,
+   "Grid": 20,
+   "Result": 11,
+   "Laps": 53,
+   "Points": 0,
+   "Time": "1:47:38.932",
+   "Penalty": null
+  },
+  {
+   "race": 1026,
+   "Round": 8,
+   "Race": "Italian Grand Prix",
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Number": 8,
+   "Grid": 16,
+   "Result": 12,
+   "Laps": 53,
+   "Points": 0,
+   "Time": "1:47:41.220",
+   "Penalty": null
+  },
+  {
+   "race": 1026,
+   "Round": 8,
+   "Race": "Italian Grand Prix",
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Number": 7,
+   "Grid": 14,
+   "Result": 13,
+   "Laps": 53,
+   "Points": 0,
+   "Time": "1:47:42.368",
+   "Penalty": null
+  },
+  {
+   "race": 1026,
+   "Round": 8,
+   "Race": "Italian Grand Prix",
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Number": 63,
+   "Grid": 19,
+   "Result": 14,
+   "Laps": 53,
+   "Points": 0,
+   "Time": "1:47:42.649",
+   "Penalty": null
+  },
+  {
+   "race": 1026,
+   "Round": 8,
+   "Race": "Italian Grand Prix",
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Number": 23,
+   "Grid": 9,
+   "Result": 15,
+   "Laps": 53,
+   "Points": 0,
+   "Time": "1:47:43.589",
+   "Penalty": null
+  },
+  {
+   "race": 1026,
+   "Round": 8,
+   "Race": "Italian Grand Prix",
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Number": 99,
+   "Grid": 18,
+   "Result": 16,
+   "Laps": 53,
+   "Points": 0,
+   "Time": "1:48:01.255",
+   "Penalty": null
+  },
+  {
+   "race": 1026,
+   "Round": 8,
+   "Race": "Italian Grand Prix",
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Number": 33,
+   "Grid": 5,
+   "Result": "DNF",
+   "Laps": 30,
+   "Points": 0,
+   "Time": "Power unit",
+   "Penalty": null
+  },
+  {
+   "race": 1026,
+   "Round": 8,
+   "Race": "Italian Grand Prix",
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Number": 16,
+   "Grid": 13,
+   "Result": "DNF",
+   "Laps": 23,
+   "Points": 0,
+   "Time": "Accident",
+   "Penalty": null
+  },
+  {
+   "race": 1026,
+   "Round": 8,
+   "Race": "Italian Grand Prix",
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Number": 20,
+   "Grid": 15,
+   "Result": "DNF",
+   "Laps": 17,
+   "Points": 0,
+   "Time": "Power unit",
+   "Penalty": null
+  },
+  {
+   "race": 1026,
+   "Round": 8,
+   "Race": "Italian Grand Prix",
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Number": 5,
+   "Grid": 17,
+   "Result": "DNF",
+   "Laps": 6,
+   "Points": 0,
+   "Time": "Brakes",
+   "Penalty": null
+  },
+  {
+   "race": 1027,
+   "Round": 9,
+   "Race": "Tuscan Grand Prix",
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Number": 44,
+   "Grid": 1,
+   "Result": 1,
+   "Laps": 59,
+   "Points": 26,
+   "Time": "2:19:35.060",
+   "Penalty": null
+  },
+  {
+   "race": 1027,
+   "Round": 9,
+   "Race": "Tuscan Grand Prix",
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Number": 77,
+   "Grid": 2,
+   "Result": 2,
+   "Laps": 59,
+   "Points": 18,
+   "Time": "2:19:39.940",
+   "Penalty": null
+  },
+  {
+   "race": 1027,
+   "Round": 9,
+   "Race": "Tuscan Grand Prix",
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Number": 23,
+   "Grid": 4,
+   "Result": 3,
+   "Laps": 59,
+   "Points": 15,
+   "Time": "2:19:43.124",
+   "Penalty": null
+  },
+  {
+   "race": 1027,
+   "Round": 9,
+   "Race": "Tuscan Grand Prix",
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Number": 3,
+   "Grid": 8,
+   "Result": 4,
+   "Laps": 59,
+   "Points": 12,
+   "Time": "2:19:45.477",
+   "Penalty": null
+  },
+  {
+   "race": 1027,
+   "Round": 9,
+   "Race": "Tuscan Grand Prix",
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Number": 11,
+   "Grid": 7,
+   "Result": 5,
+   "Laps": 59,
+   "Points": 10,
+   "Time": "2:19:50.710",
+   "Penalty": null
+  },
+  {
+   "race": 1027,
+   "Round": 9,
+   "Race": "Tuscan Grand Prix",
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Number": 4,
+   "Grid": 11,
+   "Result": 6,
+   "Laps": 59,
+   "Points": 8,
+   "Time": "2:19:53.943",
+   "Penalty": null
+  },
+  {
+   "race": 1027,
+   "Round": 9,
+   "Race": "Tuscan Grand Prix",
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Number": 26,
+   "Grid": 12,
+   "Result": 7,
+   "Laps": 59,
+   "Points": 6,
+   "Time": "2:19:56.816",
+   "Penalty": null
+  },
+  {
+   "race": 1027,
+   "Round": 9,
+   "Race": "Tuscan Grand Prix",
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Number": 16,
+   "Grid": 5,
+   "Result": 8,
+   "Laps": 59,
+   "Points": 4,
+   "Time": "2:20:03.405",
+   "Penalty": null
+  },
+  {
+   "race": 1027,
+   "Round": 9,
+   "Race": "Tuscan Grand Prix",
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Number": 7,
+   "Grid": 13,
+   "Result": 9,
+   "Laps": 59,
+   "Points": 2,
+   "Time": "2:20:04.830",
+   "Penalty": 5.0
+  },
+  {
+   "race": 1027,
+   "Round": 9,
+   "Race": "Tuscan Grand Prix",
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Number": 5,
+   "Grid": 14,
+   "Result": 10,
+   "Laps": 59,
+   "Points": 1,
+   "Time": "2:20:05.043",
+   "Penalty": null
+  },
+  {
+   "race": 1027,
+   "Round": 9,
+   "Race": "Tuscan Grand Prix",
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Number": 63,
+   "Grid": 18,
+   "Result": 11,
+   "Laps": 59,
+   "Points": 0,
+   "Time": "2:20:07.464",
+   "Penalty": null
+  },
+  {
+   "race": 1027,
+   "Round": 9,
+   "Race": "Tuscan Grand Prix",
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Number": 8,
+   "Grid": 15,
+   "Result": 12,
+   "Laps": 59,
+   "Points": 0,
+   "Time": "2:20:17.096",
+   "Penalty": null
+  },
+  {
+   "race": 1027,
+   "Round": 9,
+   "Race": "Tuscan Grand Prix",
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Number": 18,
+   "Grid": 6,
+   "Result": "DNF",
+   "Laps": 42,
+   "Points": 0,
+   "Time": "Accident",
+   "Penalty": null
+  },
+  {
+   "race": 1027,
+   "Round": 9,
+   "Race": "Tuscan Grand Prix",
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Number": 31,
+   "Grid": 10,
+   "Result": "DNF",
+   "Laps": 7,
+   "Points": 0,
+   "Time": "Brakes",
+   "Penalty": null
+  },
+  {
+   "race": 1027,
+   "Round": 9,
+   "Race": "Tuscan Grand Prix",
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Number": 6,
+   "Grid": 19,
+   "Result": "DNF",
+   "Laps": 6,
+   "Points": 0,
+   "Time": "Collision damage",
+   "Penalty": null
+  },
+  {
+   "race": 1027,
+   "Round": 9,
+   "Race": "Tuscan Grand Prix",
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Number": 20,
+   "Grid": 20,
+   "Result": "DNF",
+   "Laps": 5,
+   "Points": 0,
+   "Time": "Collision",
+   "Penalty": null
+  },
+  {
+   "race": 1027,
+   "Round": 9,
+   "Race": "Tuscan Grand Prix",
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Number": 99,
+   "Grid": 17,
+   "Result": "DNF",
+   "Laps": 5,
+   "Points": 0,
+   "Time": "Collision",
+   "Penalty": null
+  },
+  {
+   "race": 1027,
+   "Round": 9,
+   "Race": "Tuscan Grand Prix",
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Number": 55,
+   "Grid": 9,
+   "Result": "DNF",
+   "Laps": 5,
+   "Points": 0,
+   "Time": "Collision",
+   "Penalty": null
+  },
+  {
+   "race": 1027,
+   "Round": 9,
+   "Race": "Tuscan Grand Prix",
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Number": 33,
+   "Grid": 3,
+   "Result": "DNF",
+   "Laps": 0,
+   "Points": 0,
+   "Time": "Collision",
+   "Penalty": null
+  },
+  {
+   "race": 1027,
+   "Round": 9,
+   "Race": "Tuscan Grand Prix",
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Number": 10,
+   "Grid": 16,
+   "Result": "DNF",
+   "Laps": 0,
+   "Points": 0,
+   "Time": "Collision",
+   "Penalty": null
+  },
+  {
+   "race": 1028,
+   "Round": 10,
+   "Race": "Russian Grand Prix",
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Number": 77,
+   "Grid": 3,
+   "Result": 1,
+   "Laps": 53,
+   "Points": 26,
+   "Time": "1:34:00.364",
+   "Penalty": null
+  },
+  {
+   "race": 1028,
+   "Round": 10,
+   "Race": "Russian Grand Prix",
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Number": 33,
+   "Grid": 2,
+   "Result": 2,
+   "Laps": 53,
+   "Points": 18,
+   "Time": "1:34:08.093",
+   "Penalty": null
+  },
+  {
+   "race": 1028,
+   "Round": 10,
+   "Race": "Russian Grand Prix",
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Number": 44,
+   "Grid": 1,
+   "Result": 3,
+   "Laps": 53,
+   "Points": 15,
+   "Time": "1:34:23.093",
+   "Penalty": null
+  },
+  {
+   "race": 1028,
+   "Round": 10,
+   "Race": "Russian Grand Prix",
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Number": 11,
+   "Grid": 4,
+   "Result": 4,
+   "Laps": 53,
+   "Points": 12,
+   "Time": "1:34:30.922",
+   "Penalty": null
+  },
+  {
+   "race": 1028,
+   "Round": 10,
+   "Race": "Russian Grand Prix",
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Number": 3,
+   "Grid": 5,
+   "Result": 5,
+   "Laps": 53,
+   "Points": 10,
+   "Time": "1:34:52.429",
+   "Penalty": 5.0
+  },
+  {
+   "race": 1028,
+   "Round": 10,
+   "Race": "Russian Grand Prix",
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Number": 16,
+   "Grid": 10,
+   "Result": 6,
+   "Laps": 53,
+   "Points": 8,
+   "Time": "1:35:02.550",
+   "Penalty": null
+  },
+  {
+   "race": 1028,
+   "Round": 10,
+   "Race": "Russian Grand Prix",
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Number": 31,
+   "Grid": 7,
+   "Result": 7,
+   "Laps": 53,
+   "Points": 6,
+   "Time": "1:35:08.370",
+   "Penalty": null
+  },
+  {
+   "race": 1028,
+   "Round": 10,
+   "Race": "Russian Grand Prix",
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Number": 26,
+   "Grid": 11,
+   "Result": 8,
+   "Laps": 53,
+   "Points": 4,
+   "Time": "1:35:09.104",
+   "Penalty": null
+  },
+  {
+   "race": 1028,
+   "Round": 10,
+   "Race": "Russian Grand Prix",
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Number": 10,
+   "Grid": 9,
+   "Result": 9,
+   "Laps": 53,
+   "Points": 2,
+   "Time": "1:35:30.130",
+   "Penalty": null
+  },
+  {
+   "race": 1028,
+   "Round": 10,
+   "Race": "Russian Grand Prix",
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Number": 23,
+   "Grid": 15,
+   "Result": 10,
+   "Laps": 53,
+   "Points": 1,
+   "Time": "1:35:38.224",
+   "Penalty": 5.0
+  },
+  {
+   "race": 1028,
+   "Round": 10,
+   "Race": "Russian Grand Prix",
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Number": 99,
+   "Grid": 17,
+   "Result": 11,
+   "Laps": 52,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1028,
+   "Round": 10,
+   "Race": "Russian Grand Prix",
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Number": 20,
+   "Grid": 18,
+   "Result": 12,
+   "Laps": 52,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1028,
+   "Round": 10,
+   "Race": "Russian Grand Prix",
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Number": 5,
+   "Grid": 14,
+   "Result": 13,
+   "Laps": 52,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1028,
+   "Round": 10,
+   "Race": "Russian Grand Prix",
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Number": 7,
+   "Grid": 19,
+   "Result": 14,
+   "Laps": 52,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1028,
+   "Round": 10,
+   "Race": "Russian Grand Prix",
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Number": 4,
+   "Grid": 8,
+   "Result": 15,
+   "Laps": 52,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1028,
+   "Round": 10,
+   "Race": "Russian Grand Prix",
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Number": 6,
+   "Grid": 20,
+   "Result": 16,
+   "Laps": 52,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1028,
+   "Round": 10,
+   "Race": "Russian Grand Prix",
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Number": 8,
+   "Grid": 16,
+   "Result": 17,
+   "Laps": 52,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1028,
+   "Round": 10,
+   "Race": "Russian Grand Prix",
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Number": 63,
+   "Grid": 13,
+   "Result": 18,
+   "Laps": 52,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1028,
+   "Round": 10,
+   "Race": "Russian Grand Prix",
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Number": 55,
+   "Grid": 6,
+   "Result": "DNF",
+   "Laps": 0,
+   "Points": 0,
+   "Time": "Accident",
+   "Penalty": null
+  },
+  {
+   "race": 1028,
+   "Round": 10,
+   "Race": "Russian Grand Prix",
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Number": 18,
+   "Grid": 12,
+   "Result": "DNF",
+   "Laps": 0,
+   "Points": 0,
+   "Time": "Collision",
+   "Penalty": null
+  },
+  {
+   "race": 1029,
+   "Round": 11,
+   "Race": "Eifel Grand Prix",
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Number": 44,
+   "Grid": 2,
+   "Result": 1,
+   "Laps": 60,
+   "Points": 25,
+   "Time": "1:35:49.641",
+   "Penalty": null
+  },
+  {
+   "race": 1029,
+   "Round": 11,
+   "Race": "Eifel Grand Prix",
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Number": 33,
+   "Grid": 3,
+   "Result": 2,
+   "Laps": 60,
+   "Points": 19,
+   "Time": "1:35:54.111",
+   "Penalty": null
+  },
+  {
+   "race": 1029,
+   "Round": 11,
+   "Race": "Eifel Grand Prix",
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Number": 3,
+   "Grid": 6,
+   "Result": 3,
+   "Laps": 60,
+   "Points": 15,
+   "Time": "1:36:04.254",
+   "Penalty": null
+  },
+  {
+   "race": 1029,
+   "Round": 11,
+   "Race": "Eifel Grand Prix",
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Number": 11,
+   "Grid": 9,
+   "Result": 4,
+   "Laps": 60,
+   "Points": 12,
+   "Time": "1:36:05.711",
+   "Penalty": null
+  },
+  {
+   "race": 1029,
+   "Round": 11,
+   "Race": "Eifel Grand Prix",
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Number": 55,
+   "Grid": 10,
+   "Result": 5,
+   "Laps": 60,
+   "Points": 10,
+   "Time": "1:36:11.546",
+   "Penalty": null
+  },
+  {
+   "race": 1029,
+   "Round": 11,
+   "Race": "Eifel Grand Prix",
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Number": 10,
+   "Grid": 12,
+   "Result": 6,
+   "Laps": 60,
+   "Points": 8,
+   "Time": "1:36:12.407",
+   "Penalty": null
+  },
+  {
+   "race": 1029,
+   "Round": 11,
+   "Race": "Eifel Grand Prix",
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Number": 16,
+   "Grid": 4,
+   "Result": 7,
+   "Laps": 60,
+   "Points": 6,
+   "Time": "1:36:20.455",
+   "Penalty": null
+  },
+  {
+   "race": 1029,
+   "Round": 11,
+   "Race": "Eifel Grand Prix",
+   "Driver": "Nico Hülkenberg",
+   "Team": "Racing Point",
+   "Number": 27,
+   "Grid": 20,
+   "Result": 8,
+   "Laps": 60,
+   "Points": 4,
+   "Time": "1:36:22.237",
+   "Penalty": null
+  },
+  {
+   "race": 1029,
+   "Round": 11,
+   "Race": "Eifel Grand Prix",
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Number": 8,
+   "Grid": 16,
+   "Result": 9,
+   "Laps": 60,
+   "Points": 2,
+   "Time": "1:36:28.722",
+   "Penalty": null
+  },
+  {
+   "race": 1029,
+   "Round": 11,
+   "Race": "Eifel Grand Prix",
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Number": 99,
+   "Grid": 14,
+   "Result": 10,
+   "Laps": 60,
+   "Points": 1,
+   "Time": "1:36:29.676",
+   "Penalty": null
+  },
+  {
+   "race": 1029,
+   "Round": 11,
+   "Race": "Eifel Grand Prix",
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Number": 5,
+   "Grid": 11,
+   "Result": 11,
+   "Laps": 60,
+   "Points": 0,
+   "Time": "1:36:30.451",
+   "Penalty": null
+  },
+  {
+   "race": 1029,
+   "Round": 11,
+   "Race": "Eifel Grand Prix",
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Number": 7,
+   "Grid": 19,
+   "Result": 12,
+   "Laps": 60,
+   "Points": 0,
+   "Time": "1:36:31.117",
+   "Penalty": null
+  },
+  {
+   "race": 1029,
+   "Round": 11,
+   "Race": "Eifel Grand Prix",
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Number": 20,
+   "Grid": 15,
+   "Result": 13,
+   "Laps": 60,
+   "Points": 0,
+   "Time": "1:36:39.226",
+   "Penalty": null
+  },
+  {
+   "race": 1029,
+   "Round": 11,
+   "Race": "Eifel Grand Prix",
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Number": 6,
+   "Grid": 18,
+   "Result": 14,
+   "Laps": 60,
+   "Points": 0,
+   "Time": "1:36:44.090",
+   "Penalty": null
+  },
+  {
+   "race": 1029,
+   "Round": 11,
+   "Race": "Eifel Grand Prix",
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Number": 26,
+   "Grid": 13,
+   "Result": 15,
+   "Laps": 60,
+   "Points": 0,
+   "Time": "1:36:45.229",
+   "Penalty": null
+  },
+  {
+   "race": 1029,
+   "Round": 11,
+   "Race": "Eifel Grand Prix",
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Number": 4,
+   "Grid": 8,
+   "Result": "DNF",
+   "Laps": 42,
+   "Points": 0,
+   "Time": "Power unit",
+   "Penalty": null
+  },
+  {
+   "race": 1029,
+   "Round": 11,
+   "Race": "Eifel Grand Prix",
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Number": 23,
+   "Grid": 5,
+   "Result": "DNF",
+   "Laps": 23,
+   "Points": 0,
+   "Time": "Radiator",
+   "Penalty": 5.0
+  },
+  {
+   "race": 1029,
+   "Round": 11,
+   "Race": "Eifel Grand Prix",
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Number": 31,
+   "Grid": 7,
+   "Result": "DNF",
+   "Laps": 22,
+   "Points": 0,
+   "Time": "Hydraulics",
+   "Penalty": null
+  },
+  {
+   "race": 1029,
+   "Round": 11,
+   "Race": "Eifel Grand Prix",
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Number": 77,
+   "Grid": 1,
+   "Result": "DNF",
+   "Laps": 18,
+   "Points": 0,
+   "Time": "Power unit",
+   "Penalty": null
+  },
+  {
+   "race": 1029,
+   "Round": 11,
+   "Race": "Eifel Grand Prix",
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Number": 63,
+   "Grid": 17,
+   "Result": "DNF",
+   "Laps": 12,
+   "Points": 0,
+   "Time": "Collision",
+   "Penalty": null
+  },
+  {
+   "race": 1030,
+   "Round": 12,
+   "Race": "Portuguese Grand Prix",
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Number": 44,
+   "Grid": 1,
+   "Result": 1,
+   "Laps": 66,
+   "Points": 26,
+   "Time": "1:29:56.828",
+   "Penalty": null
+  },
+  {
+   "race": 1030,
+   "Round": 12,
+   "Race": "Portuguese Grand Prix",
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Number": 77,
+   "Grid": 2,
+   "Result": 2,
+   "Laps": 66,
+   "Points": 18,
+   "Time": "1:30:22.420",
+   "Penalty": null
+  },
+  {
+   "race": 1030,
+   "Round": 12,
+   "Race": "Portuguese Grand Prix",
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Number": 33,
+   "Grid": 3,
+   "Result": 3,
+   "Laps": 66,
+   "Points": 15,
+   "Time": "1:30:31.336",
+   "Penalty": null
+  },
+  {
+   "race": 1030,
+   "Round": 12,
+   "Race": "Portuguese Grand Prix",
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Number": 16,
+   "Grid": 4,
+   "Result": 4,
+   "Laps": 66,
+   "Points": 12,
+   "Time": "1:31:02.140",
+   "Penalty": null
+  },
+  {
+   "race": 1030,
+   "Round": 12,
+   "Race": "Portuguese Grand Prix",
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Number": 10,
+   "Grid": 9,
+   "Result": 5,
+   "Laps": 65,
+   "Points": 10,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1030,
+   "Round": 12,
+   "Race": "Portuguese Grand Prix",
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Number": 55,
+   "Grid": 7,
+   "Result": 6,
+   "Laps": 65,
+   "Points": 8,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1030,
+   "Round": 12,
+   "Race": "Portuguese Grand Prix",
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Number": 11,
+   "Grid": 5,
+   "Result": 7,
+   "Laps": 65,
+   "Points": 6,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1030,
+   "Round": 12,
+   "Race": "Portuguese Grand Prix",
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Number": 31,
+   "Grid": 11,
+   "Result": 8,
+   "Laps": 65,
+   "Points": 4,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1030,
+   "Round": 12,
+   "Race": "Portuguese Grand Prix",
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Number": 3,
+   "Grid": 10,
+   "Result": 9,
+   "Laps": 65,
+   "Points": 2,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1030,
+   "Round": 12,
+   "Race": "Portuguese Grand Prix",
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Number": 5,
+   "Grid": 15,
+   "Result": 10,
+   "Laps": 65,
+   "Points": 1,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1030,
+   "Round": 12,
+   "Race": "Portuguese Grand Prix",
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Number": 7,
+   "Grid": 16,
+   "Result": 11,
+   "Laps": 65,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1030,
+   "Round": 12,
+   "Race": "Portuguese Grand Prix",
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Number": 23,
+   "Grid": 6,
+   "Result": 12,
+   "Laps": 65,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1030,
+   "Round": 12,
+   "Race": "Portuguese Grand Prix",
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Number": 4,
+   "Grid": 8,
+   "Result": 13,
+   "Laps": 65,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1030,
+   "Round": 12,
+   "Race": "Portuguese Grand Prix",
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Number": 63,
+   "Grid": 14,
+   "Result": 14,
+   "Laps": 65,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1030,
+   "Round": 12,
+   "Race": "Portuguese Grand Prix",
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Number": 99,
+   "Grid": 17,
+   "Result": 15,
+   "Laps": 65,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1030,
+   "Round": 12,
+   "Race": "Portuguese Grand Prix",
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Number": 20,
+   "Grid": 19,
+   "Result": 16,
+   "Laps": 65,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1030,
+   "Round": 12,
+   "Race": "Portuguese Grand Prix",
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Number": 8,
+   "Grid": 18,
+   "Result": 17,
+   "Laps": 65,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": 5.0
+  },
+  {
+   "race": 1030,
+   "Round": 12,
+   "Race": "Portuguese Grand Prix",
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Number": 6,
+   "Grid": 20,
+   "Result": 18,
+   "Laps": 64,
+   "Points": 0,
+   "Time": "+2 laps",
+   "Penalty": null
+  },
+  {
+   "race": 1030,
+   "Round": 12,
+   "Race": "Portuguese Grand Prix",
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Number": 26,
+   "Grid": 13,
+   "Result": 19,
+   "Laps": 64,
+   "Points": 0,
+   "Time": "+2 laps",
+   "Penalty": null
+  },
+  {
+   "race": 1030,
+   "Round": 12,
+   "Race": "Portuguese Grand Prix",
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Number": 18,
+   "Grid": 12,
+   "Result": "DNF",
+   "Laps": 51,
+   "Points": 0,
+   "Time": "Collision damage",
+   "Penalty": null
+  },
+  {
+   "race": 1031,
+   "Round": 13,
+   "Race": "Emilia Romagna Grand Prix",
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Number": 44,
+   "Grid": 2,
+   "Result": 1,
+   "Laps": 63,
+   "Points": 26,
+   "Time": "1:28:32.430",
+   "Penalty": null
+  },
+  {
+   "race": 1031,
+   "Round": 13,
+   "Race": "Emilia Romagna Grand Prix",
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Number": 77,
+   "Grid": 1,
+   "Result": 2,
+   "Laps": 63,
+   "Points": 18,
+   "Time": "1:28:38.213",
+   "Penalty": null
+  },
+  {
+   "race": 1031,
+   "Round": 13,
+   "Race": "Emilia Romagna Grand Prix",
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Number": 3,
+   "Grid": 5,
+   "Result": 3,
+   "Laps": 63,
+   "Points": 15,
+   "Time": "1:28:46.750",
+   "Penalty": null
+  },
+  {
+   "race": 1031,
+   "Round": 13,
+   "Race": "Emilia Romagna Grand Prix",
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Number": 26,
+   "Grid": 8,
+   "Result": 4,
+   "Laps": 63,
+   "Points": 12,
+   "Time": "1:28:47.571",
+   "Penalty": null
+  },
+  {
+   "race": 1031,
+   "Round": 13,
+   "Race": "Emilia Romagna Grand Prix",
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Number": 16,
+   "Grid": 7,
+   "Result": 5,
+   "Laps": 63,
+   "Points": 10,
+   "Time": "1:28:51.541",
+   "Penalty": null
+  },
+  {
+   "race": 1031,
+   "Round": 13,
+   "Race": "Emilia Romagna Grand Prix",
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Number": 11,
+   "Grid": 11,
+   "Result": 6,
+   "Laps": 63,
+   "Points": 8,
+   "Time": "1:28:52.082",
+   "Penalty": null
+  },
+  {
+   "race": 1031,
+   "Round": 13,
+   "Race": "Emilia Romagna Grand Prix",
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Number": 55,
+   "Grid": 10,
+   "Result": 7,
+   "Laps": 63,
+   "Points": 6,
+   "Time": "1:28:52.660",
+   "Penalty": null
+  },
+  {
+   "race": 1031,
+   "Round": 13,
+   "Race": "Emilia Romagna Grand Prix",
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Number": 4,
+   "Grid": 9,
+   "Result": 8,
+   "Laps": 63,
+   "Points": 4,
+   "Time": "1:28:53.561",
+   "Penalty": null
+  },
+  {
+   "race": 1031,
+   "Round": 13,
+   "Race": "Emilia Romagna Grand Prix",
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Number": 7,
+   "Grid": 18,
+   "Result": 9,
+   "Laps": 63,
+   "Points": 2,
+   "Time": "1:28:54.654",
+   "Penalty": null
+  },
+  {
+   "race": 1031,
+   "Round": 13,
+   "Race": "Emilia Romagna Grand Prix",
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Number": 99,
+   "Grid": 20,
+   "Result": 10,
+   "Laps": 63,
+   "Points": 1,
+   "Time": "1:28:58.828",
+   "Penalty": null
+  },
+  {
+   "race": 1031,
+   "Round": 13,
+   "Race": "Emilia Romagna Grand Prix",
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Number": 6,
+   "Grid": 19,
+   "Result": 11,
+   "Laps": 63,
+   "Points": 0,
+   "Time": "1:28:59.565",
+   "Penalty": null
+  },
+  {
+   "race": 1031,
+   "Round": 13,
+   "Race": "Emilia Romagna Grand Prix",
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Number": 5,
+   "Grid": 14,
+   "Result": 12,
+   "Laps": 63,
+   "Points": 0,
+   "Time": "1:29:00.883",
+   "Penalty": null
+  },
+  {
+   "race": 1031,
+   "Round": 13,
+   "Race": "Emilia Romagna Grand Prix",
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Number": 18,
+   "Grid": 15,
+   "Result": 13,
+   "Laps": 63,
+   "Points": 0,
+   "Time": "1:29:01.593",
+   "Penalty": null
+  },
+  {
+   "race": 1031,
+   "Round": 13,
+   "Race": "Emilia Romagna Grand Prix",
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Number": 8,
+   "Grid": 16,
+   "Result": 14,
+   "Laps": 63,
+   "Points": 0,
+   "Time": "1:29:05.365",
+   "Penalty": 5.0
+  },
+  {
+   "race": 1031,
+   "Round": 13,
+   "Race": "Emilia Romagna Grand Prix",
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Number": 23,
+   "Grid": 6,
+   "Result": 15,
+   "Laps": 63,
+   "Points": 0,
+   "Time": "1:29:29.714",
+   "Penalty": null
+  },
+  {
+   "race": 1031,
+   "Round": 13,
+   "Race": "Emilia Romagna Grand Prix",
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Number": 63,
+   "Grid": 13,
+   "Result": "DNF",
+   "Laps": 51,
+   "Points": 0,
+   "Time": "Accident",
+   "Penalty": null
+  },
+  {
+   "race": 1031,
+   "Round": 13,
+   "Race": "Emilia Romagna Grand Prix",
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Number": 33,
+   "Grid": 3,
+   "Result": "DNF",
+   "Laps": 50,
+   "Points": 0,
+   "Time": "Puncture",
+   "Penalty": null
+  },
+  {
+   "race": 1031,
+   "Round": 13,
+   "Race": "Emilia Romagna Grand Prix",
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Number": 20,
+   "Grid": 17,
+   "Result": "DNF",
+   "Laps": 47,
+   "Points": 0,
+   "Time": "Gearbox",
+   "Penalty": null
+  },
+  {
+   "race": 1031,
+   "Round": 13,
+   "Race": "Emilia Romagna Grand Prix",
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Number": 31,
+   "Grid": 12,
+   "Result": "DNF",
+   "Laps": 27,
+   "Points": 0,
+   "Time": "Gearbox",
+   "Penalty": null
+  },
+  {
+   "race": 1031,
+   "Round": 13,
+   "Race": "Emilia Romagna Grand Prix",
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Number": 10,
+   "Grid": 4,
+   "Result": "DNF",
+   "Laps": 8,
+   "Points": 0,
+   "Time": "Coolant leak",
+   "Penalty": null
+  },
+  {
+   "race": 1032,
+   "Round": 14,
+   "Race": "Turkish Grand Prix",
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Number": 44,
+   "Grid": 6,
+   "Result": 1,
+   "Laps": 58,
+   "Points": 25,
+   "Time": "1:42:19.313",
+   "Penalty": null
+  },
+  {
+   "race": 1032,
+   "Round": 14,
+   "Race": "Turkish Grand Prix",
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Number": 11,
+   "Grid": 3,
+   "Result": 2,
+   "Laps": 58,
+   "Points": 18,
+   "Time": "1:42:50.946",
+   "Penalty": null
+  },
+  {
+   "race": 1032,
+   "Round": 14,
+   "Race": "Turkish Grand Prix",
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Number": 5,
+   "Grid": 11,
+   "Result": 3,
+   "Laps": 58,
+   "Points": 15,
+   "Time": "1:42:51.273",
+   "Penalty": null
+  },
+  {
+   "race": 1032,
+   "Round": 14,
+   "Race": "Turkish Grand Prix",
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Number": 16,
+   "Grid": 12,
+   "Result": 4,
+   "Laps": 58,
+   "Points": 12,
+   "Time": "1:42:53.171",
+   "Penalty": null
+  },
+  {
+   "race": 1032,
+   "Round": 14,
+   "Race": "Turkish Grand Prix",
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Number": 55,
+   "Grid": 15,
+   "Result": 5,
+   "Laps": 58,
+   "Points": 10,
+   "Time": "1:42:53.676",
+   "Penalty": null
+  },
+  {
+   "race": 1032,
+   "Round": 14,
+   "Race": "Turkish Grand Prix",
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Number": 33,
+   "Grid": 2,
+   "Result": 6,
+   "Laps": 58,
+   "Points": 8,
+   "Time": "1:43:04.186",
+   "Penalty": null
+  },
+  {
+   "race": 1032,
+   "Round": 14,
+   "Race": "Turkish Grand Prix",
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Number": 23,
+   "Grid": 4,
+   "Result": 7,
+   "Laps": 58,
+   "Points": 6,
+   "Time": "1:43:05.797",
+   "Penalty": null
+  },
+  {
+   "race": 1032,
+   "Round": 14,
+   "Race": "Turkish Grand Prix",
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Number": 4,
+   "Grid": 14,
+   "Result": 8,
+   "Laps": 58,
+   "Points": 5,
+   "Time": "1:43:20.572",
+   "Penalty": null
+  },
+  {
+   "race": 1032,
+   "Round": 14,
+   "Race": "Turkish Grand Prix",
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Number": 18,
+   "Grid": 1,
+   "Result": 9,
+   "Laps": 58,
+   "Points": 2,
+   "Time": "1:43:31.666",
+   "Penalty": null
+  },
+  {
+   "race": 1032,
+   "Round": 14,
+   "Race": "Turkish Grand Prix",
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Number": 3,
+   "Grid": 5,
+   "Result": 10,
+   "Laps": 58,
+   "Points": 1,
+   "Time": "1:43:54.773",
+   "Penalty": null
+  },
+  {
+   "race": 1032,
+   "Round": 14,
+   "Race": "Turkish Grand Prix",
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Number": 31,
+   "Grid": 7,
+   "Result": 11,
+   "Laps": 57,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1032,
+   "Round": 14,
+   "Race": "Turkish Grand Prix",
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Number": 26,
+   "Grid": 16,
+   "Result": 12,
+   "Laps": 57,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1032,
+   "Round": 14,
+   "Race": "Turkish Grand Prix",
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Number": 10,
+   "Grid": 19,
+   "Result": 13,
+   "Laps": 57,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1032,
+   "Round": 14,
+   "Race": "Turkish Grand Prix",
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Number": 77,
+   "Grid": 9,
+   "Result": 14,
+   "Laps": 57,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1032,
+   "Round": 14,
+   "Race": "Turkish Grand Prix",
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Number": 7,
+   "Grid": 8,
+   "Result": 15,
+   "Laps": 57,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1032,
+   "Round": 14,
+   "Race": "Turkish Grand Prix",
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Number": 63,
+   "Grid": "PL",
+   "Result": 16,
+   "Laps": 57,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1032,
+   "Round": 14,
+   "Race": "Turkish Grand Prix",
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Number": 20,
+   "Grid": 13,
+   "Result": 17,
+   "Laps": 55,
+   "Points": 0,
+   "Time": "Withdrew",
+   "Penalty": null
+  },
+  {
+   "race": 1032,
+   "Round": 14,
+   "Race": "Turkish Grand Prix",
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Number": 8,
+   "Grid": 17,
+   "Result": "DNF",
+   "Laps": 49,
+   "Points": 0,
+   "Time": "Collision damage",
+   "Penalty": null
+  },
+  {
+   "race": 1032,
+   "Round": 14,
+   "Race": "Turkish Grand Prix",
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Number": 6,
+   "Grid": "PL",
+   "Result": "DNF",
+   "Laps": 39,
+   "Points": 0,
+   "Time": "Collision damage",
+   "Penalty": null
+  },
+  {
+   "race": 1032,
+   "Round": 14,
+   "Race": "Turkish Grand Prix",
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Number": 99,
+   "Grid": 10,
+   "Result": "DNF",
+   "Laps": 11,
+   "Points": 0,
+   "Time": "Gearbox",
+   "Penalty": null
+  },
+  {
+   "race": 1033,
+   "Round": 15,
+   "Race": "Bahrain Grand Prix",
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Number": 44,
+   "Grid": 1,
+   "Result": 1,
+   "Laps": 57,
+   "Points": 25,
+   "Time": "2:59:47.515",
+   "Penalty": null
+  },
+  {
+   "race": 1033,
+   "Round": 15,
+   "Race": "Bahrain Grand Prix",
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Number": 33,
+   "Grid": 3,
+   "Result": 2,
+   "Laps": 57,
+   "Points": 19,
+   "Time": "2:59:48.769",
+   "Penalty": null
+  },
+  {
+   "race": 1033,
+   "Round": 15,
+   "Race": "Bahrain Grand Prix",
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Number": 23,
+   "Grid": 4,
+   "Result": 3,
+   "Laps": 57,
+   "Points": 15,
+   "Time": "2:59:55.520",
+   "Penalty": null
+  },
+  {
+   "race": 1033,
+   "Round": 15,
+   "Race": "Bahrain Grand Prix",
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Number": 4,
+   "Grid": 9,
+   "Result": 4,
+   "Laps": 57,
+   "Points": 12,
+   "Time": "2:59:58.852",
+   "Penalty": null
+  },
+  {
+   "race": 1033,
+   "Round": 15,
+   "Race": "Bahrain Grand Prix",
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Number": 55,
+   "Grid": 15,
+   "Result": 5,
+   "Laps": 57,
+   "Points": 10,
+   "Time": "2:59:59.302",
+   "Penalty": null
+  },
+  {
+   "race": 1033,
+   "Round": 15,
+   "Race": "Bahrain Grand Prix",
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Number": 10,
+   "Grid": 8,
+   "Result": 6,
+   "Laps": 57,
+   "Points": 8,
+   "Time": "2:59:59.457",
+   "Penalty": null
+  },
+  {
+   "race": 1033,
+   "Round": 15,
+   "Race": "Bahrain Grand Prix",
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Number": 3,
+   "Grid": 6,
+   "Result": 7,
+   "Laps": 57,
+   "Points": 6,
+   "Time": "3:00:6.883",
+   "Penalty": null
+  },
+  {
+   "race": 1033,
+   "Round": 15,
+   "Race": "Bahrain Grand Prix",
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Number": 77,
+   "Grid": 2,
+   "Result": 8,
+   "Laps": 57,
+   "Points": 4,
+   "Time": "3:00:7.195",
+   "Penalty": null
+  },
+  {
+   "race": 1033,
+   "Round": 15,
+   "Race": "Bahrain Grand Prix",
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Number": 31,
+   "Grid": 7,
+   "Result": 9,
+   "Laps": 57,
+   "Points": 2,
+   "Time": "3:00:10.318",
+   "Penalty": null
+  },
+  {
+   "race": 1033,
+   "Round": 15,
+   "Race": "Bahrain Grand Prix",
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Number": 16,
+   "Grid": 12,
+   "Result": 10,
+   "Laps": 56,
+   "Points": 1,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1033,
+   "Round": 15,
+   "Race": "Bahrain Grand Prix",
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Number": 26,
+   "Grid": 10,
+   "Result": 11,
+   "Laps": 56,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1033,
+   "Round": 15,
+   "Race": "Bahrain Grand Prix",
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Number": 63,
+   "Grid": 14,
+   "Result": 12,
+   "Laps": 56,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1033,
+   "Round": 15,
+   "Race": "Bahrain Grand Prix",
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Number": 5,
+   "Grid": 11,
+   "Result": 13,
+   "Laps": 56,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1033,
+   "Round": 15,
+   "Race": "Bahrain Grand Prix",
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Number": 6,
+   "Grid": 20,
+   "Result": 14,
+   "Laps": 56,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1033,
+   "Round": 15,
+   "Race": "Bahrain Grand Prix",
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Number": 7,
+   "Grid": 17,
+   "Result": 15,
+   "Laps": 56,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1033,
+   "Round": 15,
+   "Race": "Bahrain Grand Prix",
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Number": 99,
+   "Grid": 16,
+   "Result": 16,
+   "Laps": 56,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1033,
+   "Round": 15,
+   "Race": "Bahrain Grand Prix",
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Number": 20,
+   "Grid": 18,
+   "Result": 17,
+   "Laps": 56,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1033,
+   "Round": 15,
+   "Race": "Bahrain Grand Prix",
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Number": 11,
+   "Grid": 5,
+   "Result": 18,
+   "Laps": 53,
+   "Points": 0,
+   "Time": "Power unit",
+   "Penalty": null
+  },
+  {
+   "race": 1033,
+   "Round": 15,
+   "Race": "Bahrain Grand Prix",
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Number": 18,
+   "Grid": 13,
+   "Result": "DNF",
+   "Laps": 2,
+   "Points": 0,
+   "Time": "Collision",
+   "Penalty": null
+  },
+  {
+   "race": 1033,
+   "Round": 15,
+   "Race": "Bahrain Grand Prix",
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Number": 8,
+   "Grid": 19,
+   "Result": "DNF",
+   "Laps": 0,
+   "Points": 0,
+   "Time": "Collision",
+   "Penalty": null
+  },
+  {
+   "race": 1034,
+   "Round": 16,
+   "Race": "Sakhir Grand Prix",
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Number": 11,
+   "Grid": 5,
+   "Result": 1,
+   "Laps": 87,
+   "Points": 25,
+   "Time": "1:31:15.114",
+   "Penalty": null
+  },
+  {
+   "race": 1034,
+   "Round": 16,
+   "Race": "Sakhir Grand Prix",
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Number": 31,
+   "Grid": 11,
+   "Result": 2,
+   "Laps": 87,
+   "Points": 18,
+   "Time": "1:31:25.632",
+   "Penalty": null
+  },
+  {
+   "race": 1034,
+   "Round": 16,
+   "Race": "Sakhir Grand Prix",
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Number": 18,
+   "Grid": 10,
+   "Result": 3,
+   "Laps": 87,
+   "Points": 15,
+   "Time": "1:31:26.983",
+   "Penalty": null
+  },
+  {
+   "race": 1034,
+   "Round": 16,
+   "Race": "Sakhir Grand Prix",
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Number": 55,
+   "Grid": 8,
+   "Result": 4,
+   "Laps": 87,
+   "Points": 12,
+   "Time": "1:31:27.694",
+   "Penalty": null
+  },
+  {
+   "race": 1034,
+   "Round": 16,
+   "Race": "Sakhir Grand Prix",
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Number": 3,
+   "Grid": 7,
+   "Result": 5,
+   "Laps": 87,
+   "Points": 10,
+   "Time": "1:31:28.444",
+   "Penalty": null
+  },
+  {
+   "race": 1034,
+   "Round": 16,
+   "Race": "Sakhir Grand Prix",
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Number": 23,
+   "Grid": 12,
+   "Result": 6,
+   "Laps": 87,
+   "Points": 8,
+   "Time": "1:31:28.956",
+   "Penalty": null
+  },
+  {
+   "race": 1034,
+   "Round": 16,
+   "Race": "Sakhir Grand Prix",
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Number": 26,
+   "Grid": 6,
+   "Result": 7,
+   "Laps": 87,
+   "Points": 6,
+   "Time": "1:31:29.648",
+   "Penalty": null
+  },
+  {
+   "race": 1034,
+   "Round": 16,
+   "Race": "Sakhir Grand Prix",
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Number": 77,
+   "Grid": 1,
+   "Result": 8,
+   "Laps": 87,
+   "Points": 4,
+   "Time": "1:31:30.503",
+   "Penalty": null
+  },
+  {
+   "race": 1034,
+   "Round": 16,
+   "Race": "Sakhir Grand Prix",
+   "Driver": "George Russell",
+   "Team": "Mercedes",
+   "Number": 63,
+   "Grid": 2,
+   "Result": 9,
+   "Laps": 87,
+   "Points": 3,
+   "Time": "1:31:33.670",
+   "Penalty": null
+  },
+  {
+   "race": 1034,
+   "Round": 16,
+   "Race": "Sakhir Grand Prix",
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Number": 4,
+   "Grid": 19,
+   "Result": 10,
+   "Laps": 87,
+   "Points": 1,
+   "Time": "1:31:34.655",
+   "Penalty": null
+  },
+  {
+   "race": 1034,
+   "Round": 16,
+   "Race": "Sakhir Grand Prix",
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Number": 10,
+   "Grid": 9,
+   "Result": 11,
+   "Laps": 87,
+   "Points": 0,
+   "Time": "1:31:35.641",
+   "Penalty": null
+  },
+  {
+   "race": 1034,
+   "Round": 16,
+   "Race": "Sakhir Grand Prix",
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Number": 5,
+   "Grid": 13,
+   "Result": 12,
+   "Laps": 87,
+   "Points": 0,
+   "Time": "1:31:37.725",
+   "Penalty": null
+  },
+  {
+   "race": 1034,
+   "Round": 16,
+   "Race": "Sakhir Grand Prix",
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Number": 99,
+   "Grid": 14,
+   "Result": 13,
+   "Laps": 87,
+   "Points": 0,
+   "Time": "1:31:39.225",
+   "Penalty": null
+  },
+  {
+   "race": 1034,
+   "Round": 16,
+   "Race": "Sakhir Grand Prix",
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Number": 7,
+   "Grid": 18,
+   "Result": 14,
+   "Laps": 87,
+   "Points": 0,
+   "Time": "1:31:41.267",
+   "Penalty": null
+  },
+  {
+   "race": 1034,
+   "Round": 16,
+   "Race": "Sakhir Grand Prix",
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Number": 20,
+   "Grid": 15,
+   "Result": 15,
+   "Laps": 87,
+   "Points": 0,
+   "Time": "1:31:47.484",
+   "Penalty": null
+  },
+  {
+   "race": 1034,
+   "Round": 16,
+   "Race": "Sakhir Grand Prix",
+   "Driver": "Jack Aitken",
+   "Team": "Williams",
+   "Number": 89,
+   "Grid": 17,
+   "Result": 16,
+   "Laps": 87,
+   "Points": 0,
+   "Time": "1:31:48.788",
+   "Penalty": null
+  },
+  {
+   "race": 1034,
+   "Round": 16,
+   "Race": "Sakhir Grand Prix",
+   "Driver": "Pietro Fittipaldi",
+   "Team": "Haas",
+   "Number": 51,
+   "Grid": 20,
+   "Result": 17,
+   "Laps": 87,
+   "Points": 0,
+   "Time": "1:31:51.972",
+   "Penalty": null
+  },
+  {
+   "race": 1034,
+   "Round": 16,
+   "Race": "Sakhir Grand Prix",
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Number": 6,
+   "Grid": 16,
+   "Result": "DNF",
+   "Laps": 52,
+   "Points": 0,
+   "Time": "Oil leak",
+   "Penalty": null
+  },
+  {
+   "race": 1034,
+   "Round": 16,
+   "Race": "Sakhir Grand Prix",
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Number": 33,
+   "Grid": 3,
+   "Result": "DNF",
+   "Laps": 0,
+   "Points": 0,
+   "Time": "Collision",
+   "Penalty": null
+  },
+  {
+   "race": 1034,
+   "Round": 16,
+   "Race": "Sakhir Grand Prix",
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Number": 16,
+   "Grid": 4,
+   "Result": "DNF",
+   "Laps": 0,
+   "Points": 0,
+   "Time": "Collision",
+   "Penalty": null
+  },
+  {
+   "race": 1035,
+   "Round": 17,
+   "Race": "Abu Dhabi Grand Prix",
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Number": 33,
+   "Grid": 1,
+   "Result": 1,
+   "Laps": 55,
+   "Points": 25,
+   "Time": "1:36:28.645",
+   "Penalty": null
+  },
+  {
+   "race": 1035,
+   "Round": 17,
+   "Race": "Abu Dhabi Grand Prix",
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Number": 77,
+   "Grid": 2,
+   "Result": 2,
+   "Laps": 55,
+   "Points": 18,
+   "Time": "1:36:44.621",
+   "Penalty": null
+  },
+  {
+   "race": 1035,
+   "Round": 17,
+   "Race": "Abu Dhabi Grand Prix",
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Number": 44,
+   "Grid": 3,
+   "Result": 3,
+   "Laps": 55,
+   "Points": 15,
+   "Time": "1:36:47.060",
+   "Penalty": null
+  },
+  {
+   "race": 1035,
+   "Round": 17,
+   "Race": "Abu Dhabi Grand Prix",
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Number": 23,
+   "Grid": 5,
+   "Result": 4,
+   "Laps": 55,
+   "Points": 12,
+   "Time": "1:36:48.632",
+   "Penalty": null
+  },
+  {
+   "race": 1035,
+   "Round": 17,
+   "Race": "Abu Dhabi Grand Prix",
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Number": 4,
+   "Grid": 4,
+   "Result": 5,
+   "Laps": 55,
+   "Points": 10,
+   "Time": "1:37:29.374",
+   "Penalty": null
+  },
+  {
+   "race": 1035,
+   "Round": 17,
+   "Race": "Abu Dhabi Grand Prix",
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Number": 55,
+   "Grid": 6,
+   "Result": 6,
+   "Laps": 55,
+   "Points": 8,
+   "Time": "1:37:34.307",
+   "Penalty": null
+  },
+  {
+   "race": 1035,
+   "Round": 17,
+   "Race": "Abu Dhabi Grand Prix",
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Number": 3,
+   "Grid": 11,
+   "Result": 7,
+   "Laps": 55,
+   "Points": 7,
+   "Time": "1:37:42.393",
+   "Penalty": null
+  },
+  {
+   "race": 1035,
+   "Round": 17,
+   "Race": "Abu Dhabi Grand Prix",
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Number": 10,
+   "Grid": 9,
+   "Result": 8,
+   "Laps": 55,
+   "Points": 4,
+   "Time": "1:37:58.363",
+   "Penalty": null
+  },
+  {
+   "race": 1035,
+   "Round": 17,
+   "Race": "Abu Dhabi Grand Prix",
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Number": 31,
+   "Grid": 10,
+   "Result": 9,
+   "Laps": 55,
+   "Points": 2,
+   "Time": "1:38:09.714",
+   "Penalty": null
+  },
+  {
+   "race": 1035,
+   "Round": 17,
+   "Race": "Abu Dhabi Grand Prix",
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Number": 18,
+   "Grid": 8,
+   "Result": 10,
+   "Laps": 55,
+   "Points": 1,
+   "Time": "1:38:11.383",
+   "Penalty": null
+  },
+  {
+   "race": 1035,
+   "Round": 17,
+   "Race": "Abu Dhabi Grand Prix",
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Number": 26,
+   "Grid": 7,
+   "Result": 11,
+   "Laps": 54,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1035,
+   "Round": 17,
+   "Race": "Abu Dhabi Grand Prix",
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Number": 7,
+   "Grid": 15,
+   "Result": 12,
+   "Laps": 54,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1035,
+   "Round": 17,
+   "Race": "Abu Dhabi Grand Prix",
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Number": 16,
+   "Grid": 12,
+   "Result": 13,
+   "Laps": 54,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1035,
+   "Round": 17,
+   "Race": "Abu Dhabi Grand Prix",
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Number": 5,
+   "Grid": 13,
+   "Result": 14,
+   "Laps": 54,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1035,
+   "Round": 17,
+   "Race": "Abu Dhabi Grand Prix",
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Number": 63,
+   "Grid": 16,
+   "Result": 15,
+   "Laps": 54,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1035,
+   "Round": 17,
+   "Race": "Abu Dhabi Grand Prix",
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Number": 99,
+   "Grid": 14,
+   "Result": 16,
+   "Laps": 54,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1035,
+   "Round": 17,
+   "Race": "Abu Dhabi Grand Prix",
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Number": 6,
+   "Grid": 18,
+   "Result": 17,
+   "Laps": 54,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1035,
+   "Round": 17,
+   "Race": "Abu Dhabi Grand Prix",
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Number": 20,
+   "Grid": 20,
+   "Result": 18,
+   "Laps": 54,
+   "Points": 0,
+   "Time": "+1 lap",
+   "Penalty": null
+  },
+  {
+   "race": 1035,
+   "Round": 17,
+   "Race": "Abu Dhabi Grand Prix",
+   "Driver": "Pietro Fittipaldi",
+   "Team": "Haas",
+   "Number": 51,
+   "Grid": 17,
+   "Result": 19,
+   "Laps": 53,
+   "Points": 0,
+   "Time": "+2 laps",
+   "Penalty": null
+  },
+  {
+   "race": 1035,
+   "Round": 17,
+   "Race": "Abu Dhabi Grand Prix",
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Number": 11,
+   "Grid": 19,
+   "Result": "DNF",
+   "Laps": 8,
+   "Points": 0,
+   "Time": "Power unit",
+   "Penalty": null
+  }
+ ],
+ "drivers": [
+  {
+   "Driver": "Valtteri Bottas",
+   "Numbers": "77",
+   "Teams": "Mercedes",
+   "Nationality": "Finland",
+   "Entries": 17,
+   "Starts": 17,
+   "Wins": 2
+  },
+  {
+   "Driver": "Charles Leclerc",
+   "Numbers": "16",
+   "Teams": "Ferrari",
+   "Nationality": "Monaco",
+   "Entries": 17,
+   "Starts": 17,
+   "Wins": 0
+  },
+  {
+   "Driver": "Lando Norris",
+   "Numbers": "4",
+   "Teams": "McLaren",
+   "Nationality": "United Kingdom",
+   "Entries": 17,
+   "Starts": 17,
+   "Wins": 0
+  },
+  {
+   "Driver": "Lewis Hamilton",
+   "Numbers": "44",
+   "Teams": "Mercedes",
+   "Nationality": "United Kingdom",
+   "Entries": 16,
+   "Starts": 16,
+   "Wins": 11
+  },
+  {
+   "Driver": "Carlos Sainz Jr.",
+   "Numbers": "55",
+   "Teams": "McLaren",
+   "Nationality": "Spain",
+   "Entries": 17,
+   "Starts": 16,
+   "Wins": 0
+  },
+  {
+   "Driver": "Sergio Pérez",
+   "Numbers": "11",
+   "Teams": "Racing Point",
+   "Nationality": "Mexico",
+   "Entries": 15,
+   "Starts": 15,
+   "Wins": 1
+  },
+  {
+   "Driver": "Pierre Gasly",
+   "Numbers": "10",
+   "Teams": "AlphaTauri",
+   "Nationality": "France",
+   "Entries": 17,
+   "Starts": 17,
+   "Wins": 1
+  },
+  {
+   "Driver": "Esteban Ocon",
+   "Numbers": "31",
+   "Teams": "Renault",
+   "Nationality": "France",
+   "Entries": 17,
+   "Starts": 17,
+   "Wins": 0
+  },
+  {
+   "Driver": "Antonio Giovinazzi",
+   "Numbers": "99",
+   "Teams": "Alfa Romeo",
+   "Nationality": "Italy",
+   "Entries": 17,
+   "Starts": 17,
+   "Wins": 0
+  },
+  {
+   "Driver": "Sebastian Vettel",
+   "Numbers": "5",
+   "Teams": "Ferrari",
+   "Nationality": "Germany",
+   "Entries": 17,
+   "Starts": 17,
+   "Wins": 0
+  },
+  {
+   "Driver": "Nicholas Latifi",
+   "Numbers": "6",
+   "Teams": "Williams",
+   "Nationality": "Canada",
+   "Entries": 17,
+   "Starts": 17,
+   "Wins": 0
+  },
+  {
+   "Driver": "Daniil Kvyat",
+   "Numbers": "26",
+   "Teams": "AlphaTauri",
+   "Nationality": "Russia",
+   "Entries": 17,
+   "Starts": 17,
+   "Wins": 0
+  },
+  {
+   "Driver": "Alexander Albon",
+   "Numbers": "23",
+   "Teams": "Red Bull",
+   "Nationality": "Thailand",
+   "Entries": 17,
+   "Starts": 17,
+   "Wins": 0
+  },
+  {
+   "Driver": "Kimi Räikkönen",
+   "Numbers": "7",
+   "Teams": "Alfa Romeo",
+   "Nationality": "Finland",
+   "Entries": 17,
+   "Starts": 17,
+   "Wins": 0
+  },
+  {
+   "Driver": "George Russell",
+   "Numbers": "63",
+   "Teams": "Williams / Mercedes",
+   "Nationality": "United Kingdom",
+   "Entries": 17,
+   "Starts": 17,
+   "Wins": 0
+  },
+  {
+   "Driver": "Romain Grosjean",
+   "Numbers": "8",
+   "Teams": "Haas",
+   "Nationality": "France",
+   "Entries": 15,
+   "Starts": 15,
+   "Wins": 0
+  },
+  {
+   "Driver": "Kevin Magnussen",
+   "Numbers": "20",
+   "Teams": "Haas",
+   "Nationality": "Denmark",
+   "Entries": 17,
+   "Starts": 17,
+   "Wins": 0
+  },
+  {
+   "Driver": "Lance Stroll",
+   "Numbers": "18",
+   "Teams": "Racing Point",
+   "Nationality": "Canada",
+   "Entries": 16,
+   "Starts": 16,
+   "Wins": 0
+  },
+  {
+   "Driver": "Daniel Ricciardo",
+   "Numbers": "3",
+   "Teams": "Renault",
+   "Nationality": "Australia",
+   "Entries": 17,
+   "Starts": 17,
+   "Wins": 0
+  },
+  {
+   "Driver": "Max Verstappen",
+   "Numbers": "33",
+   "Teams": "Red Bull",
+   "Nationality": "Netherlands",
+   "Entries": 17,
+   "Starts": 17,
+   "Wins": 2
+  },
+  {
+   "Driver": "Nico Hülkenberg",
+   "Numbers": "27",
+   "Teams": "Racing Point",
+   "Nationality": "Germany",
+   "Entries": 3,
+   "Starts": 2,
+   "Wins": 0
+  },
+  {
+   "Driver": "Jack Aitken",
+   "Numbers": "89",
+   "Teams": "Williams",
+   "Nationality": "United Kingdom",
+   "Entries": 1,
+   "Starts": 1,
+   "Wins": 0
+  },
+  {
+   "Driver": "Pietro Fittipaldi",
+   "Numbers": "51",
+   "Teams": "Haas",
+   "Nationality": "Brazil",
+   "Entries": 2,
+   "Starts": 2,
+   "Wins": 0
+  }
+ ],
+ "standings": [
+  {
+   "Rank": 1,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Points": 347,
+   "Starts": 16,
+   "Wins": 11
+  },
+  {
+   "Rank": 2,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Points": 223,
+   "Starts": 17,
+   "Wins": 2
+  },
+  {
+   "Rank": 3,
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Points": 214,
+   "Starts": 17,
+   "Wins": 2
+  },
+  {
+   "Rank": 4,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Points": 125,
+   "Starts": 15,
+   "Wins": 1
+  },
+  {
+   "Rank": 5,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Points": 119,
+   "Starts": 17,
+   "Wins": 0
+  },
+  {
+   "Rank": 6,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Points": 105,
+   "Starts": 16,
+   "Wins": 0
+  },
+  {
+   "Rank": 7,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Points": 105,
+   "Starts": 17,
+   "Wins": 0
+  },
+  {
+   "Rank": 8,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Points": 98,
+   "Starts": 17,
+   "Wins": 0
+  },
+  {
+   "Rank": 9,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Points": 97,
+   "Starts": 17,
+   "Wins": 0
+  },
+  {
+   "Rank": 10,
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Points": 75,
+   "Starts": 17,
+   "Wins": 1
+  },
+  {
+   "Rank": 11,
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Points": 75,
+   "Starts": 16,
+   "Wins": 0
+  },
+  {
+   "Rank": 12,
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Points": 62,
+   "Starts": 17,
+   "Wins": 0
+  },
+  {
+   "Rank": 13,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Points": 33,
+   "Starts": 17,
+   "Wins": 0
+  },
+  {
+   "Rank": 14,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Points": 32,
+   "Starts": 17,
+   "Wins": 0
+  },
+  {
+   "Rank": 15,
+   "Driver": "Nico Hülkenberg",
+   "Team": "Racing Point",
+   "Points": 10,
+   "Starts": 2,
+   "Wins": 0
+  },
+  {
+   "Rank": 16,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Points": 4,
+   "Starts": 17,
+   "Wins": 0
+  },
+  {
+   "Rank": 17,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Points": 4,
+   "Starts": 17,
+   "Wins": 0
+  },
+  {
+   "Rank": 18,
+   "Driver": "George Russell",
+   "Team": "Williams / Mercedes",
+   "Points": 3,
+   "Starts": 17,
+   "Wins": 0
+  },
+  {
+   "Rank": 19,
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Points": 2,
+   "Starts": 15,
+   "Wins": 0
+  },
+  {
+   "Rank": 20,
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Points": 1,
+   "Starts": 17,
+   "Wins": 0
+  },
+  {
+   "Rank": 21,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Points": 0,
+   "Starts": 17,
+   "Wins": 0
+  },
+  {
+   "Rank": 22,
+   "Driver": "Jack Aitken",
+   "Team": "Williams",
+   "Points": 0,
+   "Starts": 1,
+   "Wins": 0
+  },
+  {
+   "Rank": 23,
+   "Driver": "Pietro Fittipaldi",
+   "Team": "Haas",
+   "Points": 0,
+   "Starts": 2,
+   "Wins": 0
+  }
+ ],
+ "teams": [
+  {
+   "Team": "Mercedes",
+   "Entrant": "Mercedes-AMG Petronas F1 Team",
+   "Country": "Germany",
+   "Drivers": 3,
+   "Cars": 2,
+   "Chassis": "F1 W11"
+  },
+  {
+   "Team": "Red Bull",
+   "Entrant": "Aston Martin Red Bull Racing",
+   "Country": "Austria",
+   "Drivers": 2,
+   "Cars": 2,
+   "Chassis": "RB16"
+  },
+  {
+   "Team": "McLaren",
+   "Entrant": "McLaren F1 Team",
+   "Country": "United Kingdom",
+   "Drivers": 2,
+   "Cars": 2,
+   "Chassis": "MCL35"
+  },
+  {
+   "Team": "Racing Point",
+   "Entrant": "BWT Racing Point F1 Team",
+   "Country": "United Kingdom",
+   "Drivers": 3,
+   "Cars": 2,
+   "Chassis": "RP20"
+  },
+  {
+   "Team": "Renault",
+   "Entrant": "Renault DP World F1 Team",
+   "Country": "France",
+   "Drivers": 2,
+   "Cars": 2,
+   "Chassis": "R.S.20"
+  },
+  {
+   "Team": "Ferrari",
+   "Entrant": "Scuderia Ferrari",
+   "Country": "Italy",
+   "Drivers": 2,
+   "Cars": 2,
+   "Chassis": "SF1000"
+  },
+  {
+   "Team": "AlphaTauri",
+   "Entrant": "Scuderia AlphaTauri Honda",
+   "Country": "Italy",
+   "Drivers": 2,
+   "Cars": 2,
+   "Chassis": "AT01"
+  },
+  {
+   "Team": "Alfa Romeo",
+   "Entrant": "Alfa Romeo Racing Orlen",
+   "Country": "Italy",
+   "Drivers": 2,
+   "Cars": 2,
+   "Chassis": "C39"
+  },
+  {
+   "Team": "Haas",
+   "Entrant": "Haas F1 Team",
+   "Country": "United States of America",
+   "Drivers": 3,
+   "Cars": 2,
+   "Chassis": "VF-20"
+  },
+  {
+   "Team": "Williams",
+   "Entrant": "Williams Racing",
+   "Country": "United Kingdom",
+   "Drivers": 3,
+   "Cars": 2,
+   "Chassis": "FW43"
+  }
+ ],
+ "constructors": [
+  {
+   "Rank": 1,
+   "Team": "Mercedes",
+   "Points": 573,
+   "Starts": 34,
+   "Wins": 13
+  },
+  {
+   "Rank": 2,
+   "Team": "Red Bull",
+   "Points": 319,
+   "Starts": 34,
+   "Wins": 2
+  },
+  {
+   "Rank": 3,
+   "Team": "McLaren",
+   "Points": 202,
+   "Starts": 33,
+   "Wins": 0
+  },
+  {
+   "Rank": 4,
+   "Team": "Racing Point",
+   "Points": 195,
+   "Starts": 33,
+   "Wins": 1
+  },
+  {
+   "Rank": 5,
+   "Team": "Renault",
+   "Points": 181,
+   "Starts": 34,
+   "Wins": 0
+  },
+  {
+   "Rank": 6,
+   "Team": "Ferrari",
+   "Points": 131,
+   "Starts": 34,
+   "Wins": 0
+  },
+  {
+   "Rank": 7,
+   "Team": "AlphaTauri",
+   "Points": 107,
+   "Starts": 34,
+   "Wins": 1
+  },
+  {
+   "Rank": 8,
+   "Team": "Alfa Romeo",
+   "Points": 8,
+   "Starts": 34,
+   "Wins": 0
+  },
+  {
+   "Rank": 9,
+   "Team": "Haas",
+   "Points": 3,
+   "Starts": 34,
+   "Wins": 0
+  },
+  {
+   "Rank": 10,
+   "Team": "Williams",
+   "Points": 0,
+   "Starts": 34,
+   "Wins": 0
+  }
+ ],
+ "cars": [
+  {
+   "Team": "Mercedes",
+   "Entrant": "Mercedes-AMG Petronas F1 Team",
+   "Chassis": "F1 W11",
+   "Engine": "Mercedes-AMG F1 M11 1.6 V6 T H",
+   "Cars": 2,
+   "Drivers": "Valtteri Bottas / Lewis Hamilton / George Russell"
+  },
+  {
+   "Team": "Red Bull",
+   "Entrant": "Aston Martin Red Bull Racing",
+   "Chassis": "RB16",
+   "Engine": "Honda RA620H 1.6 V6 T H",
+   "Cars": 2,
+   "Drivers": "Alexander Albon / Max Verstappen"
+  },
+  {
+   "Team": "McLaren",
+   "Entrant": "McLaren F1 Team",
+   "Chassis": "MCL35",
+   "Engine": "Renault E-Tech 20 1.6 V6 T H",
+   "Cars": 2,
+   "Drivers": "Lando Norris / Carlos Sainz Jr."
+  },
+  {
+   "Team": "Racing Point",
+   "Entrant": "BWT Racing Point F1 Team",
+   "Chassis": "RP20",
+   "Engine": "BWT Mercedes 1.6 V6 T H",
+   "Cars": 2,
+   "Drivers": "Sergio Pérez / Lance Stroll / Nico Hülkenberg"
+  },
+  {
+   "Team": "Renault",
+   "Entrant": "Renault DP World F1 Team",
+   "Chassis": "R.S.20",
+   "Engine": "Renault E-Tech 20 1.6 V6 T H",
+   "Cars": 2,
+   "Drivers": "Esteban Ocon / Daniel Ricciardo"
+  },
+  {
+   "Team": "Ferrari",
+   "Entrant": "Scuderia Ferrari",
+   "Chassis": "SF1000",
+   "Engine": "Ferrari 065 1.6 V6 T H",
+   "Cars": 2,
+   "Drivers": "Charles Leclerc / Sebastian Vettel"
+  },
+  {
+   "Team": "AlphaTauri",
+   "Entrant": "Scuderia AlphaTauri Honda",
+   "Chassis": "AT01",
+   "Engine": "Honda RA620H 1.6 V6 T H",
+   "Cars": 2,
+   "Drivers": "Pierre Gasly / Daniil Kvyat"
+  },
+  {
+   "Team": "Alfa Romeo",
+   "Entrant": "Alfa Romeo Racing Orlen",
+   "Chassis": "C39",
+   "Engine": "Ferrari 065 1.6 V6 T H",
+   "Cars": 2,
+   "Drivers": "Antonio Giovinazzi / Kimi Räikkönen"
+  },
+  {
+   "Team": "Haas",
+   "Entrant": "Haas F1 Team",
+   "Chassis": "VF-20",
+   "Engine": "Ferrari 065 1.6 V6 T H",
+   "Cars": 2,
+   "Drivers": "Romain Grosjean / Kevin Magnussen / Pietro Fittipaldi"
+  },
+  {
+   "Team": "Williams",
+   "Entrant": "Williams Racing",
+   "Chassis": "FW43",
+   "Engine": "Mercedes-AMG F1 M11 1.6 V6 T H",
+   "Cars": 2,
+   "Drivers": "Nicholas Latifi / George Russell / Jack Aitken"
+  }
+ ],
+ "stops": [
+  {
+   "race": 1019,
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 20,
+   "Milliseconds": 23280
+  },
+  {
+   "race": 1019,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 24,
+   "Milliseconds": 23229
+  },
+  {
+   "race": 1019,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 25,
+   "Milliseconds": 23659
+  },
+  {
+   "race": 1019,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 25,
+   "Milliseconds": 21417
+  },
+  {
+   "race": 1019,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 26,
+   "Milliseconds": 21937
+  },
+  {
+   "race": 1019,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 26,
+   "Milliseconds": 21850
+  },
+  {
+   "race": 1019,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 26,
+   "Milliseconds": 21279
+  },
+  {
+   "race": 1019,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 26,
+   "Milliseconds": 23637
+  },
+  {
+   "race": 1019,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 26,
+   "Milliseconds": 22383
+  },
+  {
+   "race": 1019,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 26,
+   "Milliseconds": 22756
+  },
+  {
+   "race": 1019,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 26,
+   "Milliseconds": 23827
+  },
+  {
+   "race": 1019,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 26,
+   "Milliseconds": 22231
+  },
+  {
+   "race": 1019,
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 26,
+   "Milliseconds": 22466
+  },
+  {
+   "race": 1019,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 26,
+   "Milliseconds": 22769
+  },
+  {
+   "race": 1019,
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 26,
+   "Milliseconds": 21683
+  },
+  {
+   "race": 1019,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 26,
+   "Milliseconds": 22058
+  },
+  {
+   "race": 1019,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 2,
+   "Lap": 51,
+   "Milliseconds": 21842
+  },
+  {
+   "race": 1019,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 2,
+   "Lap": 51,
+   "Milliseconds": 21921
+  },
+  {
+   "race": 1019,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 2,
+   "Lap": 51,
+   "Milliseconds": 21972
+  },
+  {
+   "race": 1019,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 2,
+   "Lap": 51,
+   "Milliseconds": 21622
+  },
+  {
+   "race": 1019,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 2,
+   "Lap": 51,
+   "Milliseconds": 21569
+  },
+  {
+   "race": 1019,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 2,
+   "Lap": 51,
+   "Milliseconds": 22738
+  },
+  {
+   "race": 1019,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 2,
+   "Lap": 51,
+   "Milliseconds": 21918
+  },
+  {
+   "race": 1019,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 2,
+   "Lap": 52,
+   "Milliseconds": 21805
+  },
+  {
+   "race": 1019,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Stop": 2,
+   "Lap": 55,
+   "Milliseconds": 22800
+  },
+  {
+   "race": 1019,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 2,
+   "Lap": 56,
+   "Milliseconds": 16407
+  },
+  {
+   "race": 1019,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 2,
+   "Lap": 56,
+   "Milliseconds": 16365
+  },
+  {
+   "race": 1019,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Stop": 2,
+   "Lap": 56,
+   "Milliseconds": 16546
+  },
+  {
+   "race": 1019,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 3,
+   "Lap": 56,
+   "Milliseconds": 17035
+  },
+  {
+   "race": 1019,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 3,
+   "Lap": 56,
+   "Milliseconds": 18163
+  },
+  {
+   "race": 1019,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 3,
+   "Lap": 56,
+   "Milliseconds": 18748
+  },
+  {
+   "race": 1019,
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Stop": 2,
+   "Lap": 56,
+   "Milliseconds": 19911
+  },
+  {
+   "race": 1019,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 3,
+   "Lap": 56,
+   "Milliseconds": 20064
+  },
+  {
+   "race": 1019,
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Stop": 2,
+   "Lap": 56,
+   "Milliseconds": 19626
+  },
+  {
+   "race": 1019,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 3,
+   "Lap": 56,
+   "Milliseconds": 19656
+  },
+  {
+   "race": 1019,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 3,
+   "Lap": 56,
+   "Milliseconds": 19330
+  },
+  {
+   "race": 1019,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 3,
+   "Lap": 56,
+   "Milliseconds": 19488
+  },
+  {
+   "race": 1019,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Stop": 3,
+   "Lap": 56,
+   "Milliseconds": 19678
+  },
+  {
+   "race": 1020,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 39715
+  },
+  {
+   "race": 1020,
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 24,
+   "Milliseconds": 20937
+  },
+  {
+   "race": 1020,
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 24,
+   "Milliseconds": 21950
+  },
+  {
+   "race": 1020,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 27,
+   "Milliseconds": 21729
+  },
+  {
+   "race": 1020,
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 31,
+   "Milliseconds": 21977
+  },
+  {
+   "race": 1020,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 32,
+   "Milliseconds": 25983
+  },
+  {
+   "race": 1020,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 32,
+   "Milliseconds": 22745
+  },
+  {
+   "race": 1020,
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 33,
+   "Milliseconds": 22118
+  },
+  {
+   "race": 1020,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 34,
+   "Milliseconds": 21376
+  },
+  {
+   "race": 1020,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 34,
+   "Milliseconds": 21697
+  },
+  {
+   "race": 1020,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 35,
+   "Milliseconds": 21505
+  },
+  {
+   "race": 1020,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 36,
+   "Milliseconds": 22197
+  },
+  {
+   "race": 1020,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 37,
+   "Milliseconds": 21603
+  },
+  {
+   "race": 1020,
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 37,
+   "Milliseconds": 22444
+  },
+  {
+   "race": 1020,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 38,
+   "Milliseconds": 22761
+  },
+  {
+   "race": 1020,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 39,
+   "Milliseconds": 22406
+  },
+  {
+   "race": 1020,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 39,
+   "Milliseconds": 21667
+  },
+  {
+   "race": 1020,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 44,
+   "Milliseconds": 21459
+  },
+  {
+   "race": 1020,
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Stop": 2,
+   "Lap": 49,
+   "Milliseconds": 22280
+  },
+  {
+   "race": 1020,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 2,
+   "Lap": 66,
+   "Milliseconds": 21873
+  },
+  {
+   "race": 1020,
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Stop": 2,
+   "Lap": 68,
+   "Milliseconds": 21091
+  },
+  {
+   "race": 1021,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 23568
+  },
+  {
+   "race": 1021,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 2,
+   "Milliseconds": 22266
+  },
+  {
+   "race": 1021,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 2,
+   "Milliseconds": 21906
+  },
+  {
+   "race": 1021,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 3,
+   "Milliseconds": 22320
+  },
+  {
+   "race": 1021,
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 3,
+   "Milliseconds": 23081
+  },
+  {
+   "race": 1021,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 3,
+   "Milliseconds": 28286
+  },
+  {
+   "race": 1021,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 3,
+   "Milliseconds": 23263
+  },
+  {
+   "race": 1021,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 3,
+   "Milliseconds": 27131
+  },
+  {
+   "race": 1021,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 3,
+   "Milliseconds": 23046
+  },
+  {
+   "race": 1021,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 3,
+   "Milliseconds": 21596
+  },
+  {
+   "race": 1021,
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 3,
+   "Milliseconds": 22740
+  },
+  {
+   "race": 1021,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 3,
+   "Milliseconds": 22299
+  },
+  {
+   "race": 1021,
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 4,
+   "Milliseconds": 21529
+  },
+  {
+   "race": 1021,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 4,
+   "Milliseconds": 21920
+  },
+  {
+   "race": 1021,
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 4,
+   "Milliseconds": 24281
+  },
+  {
+   "race": 1021,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 4,
+   "Milliseconds": 23012
+  },
+  {
+   "race": 1021,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 4,
+   "Milliseconds": 21184
+  },
+  {
+   "race": 1021,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 4,
+   "Milliseconds": 22283
+  },
+  {
+   "race": 1021,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 2,
+   "Lap": 4,
+   "Milliseconds": 36335
+  },
+  {
+   "race": 1021,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 2,
+   "Lap": 18,
+   "Milliseconds": 22685
+  },
+  {
+   "race": 1021,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 2,
+   "Lap": 19,
+   "Milliseconds": 21367
+  },
+  {
+   "race": 1021,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 2,
+   "Lap": 20,
+   "Milliseconds": 22564
+  },
+  {
+   "race": 1021,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Stop": 2,
+   "Lap": 20,
+   "Milliseconds": 23082
+  },
+  {
+   "race": 1021,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 2,
+   "Lap": 29,
+   "Milliseconds": 21880
+  },
+  {
+   "race": 1021,
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Stop": 2,
+   "Lap": 31,
+   "Milliseconds": 21860
+  },
+  {
+   "race": 1021,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 2,
+   "Lap": 33,
+   "Milliseconds": 21644
+  },
+  {
+   "race": 1021,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 3,
+   "Lap": 31,
+   "Milliseconds": 28367
+  },
+  {
+   "race": 1021,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 2,
+   "Lap": 33,
+   "Milliseconds": 27128
+  },
+  {
+   "race": 1021,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 2,
+   "Lap": 34,
+   "Milliseconds": 22174
+  },
+  {
+   "race": 1021,
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 34,
+   "Milliseconds": 22591
+  },
+  {
+   "race": 1021,
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Stop": 2,
+   "Lap": 35,
+   "Milliseconds": 22534
+  },
+  {
+   "race": 1021,
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 35,
+   "Milliseconds": 23621
+  },
+  {
+   "race": 1021,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Stop": 2,
+   "Lap": 35,
+   "Milliseconds": 22051
+  },
+  {
+   "race": 1021,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 2,
+   "Lap": 35,
+   "Milliseconds": 22742
+  },
+  {
+   "race": 1021,
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Stop": 2,
+   "Lap": 36,
+   "Milliseconds": 21268
+  },
+  {
+   "race": 1021,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 2,
+   "Lap": 37,
+   "Milliseconds": 22264
+  },
+  {
+   "race": 1021,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 2,
+   "Lap": 40,
+   "Milliseconds": 22438
+  },
+  {
+   "race": 1021,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Stop": 3,
+   "Lap": 40,
+   "Milliseconds": 21831
+  },
+  {
+   "race": 1021,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 4,
+   "Lap": 39,
+   "Milliseconds": 21802
+  },
+  {
+   "race": 1021,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 2,
+   "Lap": 43,
+   "Milliseconds": 22073
+  },
+  {
+   "race": 1021,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 3,
+   "Lap": 49,
+   "Milliseconds": 21572
+  },
+  {
+   "race": 1021,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 3,
+   "Lap": 50,
+   "Milliseconds": 22048
+  },
+  {
+   "race": 1021,
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Stop": 3,
+   "Lap": 52,
+   "Milliseconds": 22057
+  },
+  {
+   "race": 1021,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 5,
+   "Lap": 52,
+   "Milliseconds": 25767
+  },
+  {
+   "race": 1021,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 3,
+   "Lap": 66,
+   "Milliseconds": 22426
+  },
+  {
+   "race": 1022,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 6,
+   "Milliseconds": 28834
+  },
+  {
+   "race": 1022,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 12,
+   "Milliseconds": 29559
+  },
+  {
+   "race": 1022,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 12,
+   "Milliseconds": 30289
+  },
+  {
+   "race": 1022,
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 12,
+   "Milliseconds": 30768
+  },
+  {
+   "race": 1022,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 12,
+   "Milliseconds": 29439
+  },
+  {
+   "race": 1022,
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 12,
+   "Milliseconds": 29414
+  },
+  {
+   "race": 1022,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 12,
+   "Milliseconds": 28355
+  },
+  {
+   "race": 1022,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 12,
+   "Milliseconds": 36590
+  },
+  {
+   "race": 1022,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 12,
+   "Milliseconds": 29302
+  },
+  {
+   "race": 1022,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 12,
+   "Milliseconds": 31371
+  },
+  {
+   "race": 1022,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 13,
+   "Milliseconds": 28805
+  },
+  {
+   "race": 1022,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 13,
+   "Milliseconds": 30571
+  },
+  {
+   "race": 1022,
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 13,
+   "Milliseconds": 28208
+  },
+  {
+   "race": 1022,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 13,
+   "Milliseconds": 29520
+  },
+  {
+   "race": 1022,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 13,
+   "Milliseconds": 28487
+  },
+  {
+   "race": 1022,
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 13,
+   "Milliseconds": 28716
+  },
+  {
+   "race": 1022,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 2,
+   "Lap": 30,
+   "Milliseconds": 33308
+  },
+  {
+   "race": 1022,
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 36,
+   "Milliseconds": 33816
+  },
+  {
+   "race": 1022,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 2,
+   "Lap": 47,
+   "Milliseconds": 44085
+  },
+  {
+   "race": 1022,
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Stop": 2,
+   "Lap": 50,
+   "Milliseconds": 28273
+  },
+  {
+   "race": 1022,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 2,
+   "Lap": 50,
+   "Milliseconds": 33602
+  },
+  {
+   "race": 1022,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 2,
+   "Lap": 51,
+   "Milliseconds": 36278
+  },
+  {
+   "race": 1023,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 6,
+   "Milliseconds": 28417
+  },
+  {
+   "race": 1023,
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 7,
+   "Milliseconds": 28356
+  },
+  {
+   "race": 1023,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 7,
+   "Milliseconds": 27892
+  },
+  {
+   "race": 1023,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 8,
+   "Milliseconds": 28391
+  },
+  {
+   "race": 1023,
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 9,
+   "Milliseconds": 28934
+  },
+  {
+   "race": 1023,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 9,
+   "Milliseconds": 28696
+  },
+  {
+   "race": 1023,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 12,
+   "Milliseconds": 27949
+  },
+  {
+   "race": 1023,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 13,
+   "Milliseconds": 28408
+  },
+  {
+   "race": 1023,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 14,
+   "Milliseconds": 28406
+  },
+  {
+   "race": 1023,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 14,
+   "Milliseconds": 28587
+  },
+  {
+   "race": 1023,
+   "Driver": "Nico Hülkenberg",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 15,
+   "Milliseconds": 28981
+  },
+  {
+   "race": 1023,
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 17,
+   "Milliseconds": 29377
+  },
+  {
+   "race": 1023,
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 18,
+   "Milliseconds": 28235
+  },
+  {
+   "race": 1023,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 18,
+   "Milliseconds": 29419
+  },
+  {
+   "race": 1023,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 19,
+   "Milliseconds": 28036
+  },
+  {
+   "race": 1023,
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Stop": 2,
+   "Lap": 20,
+   "Milliseconds": 29389
+  },
+  {
+   "race": 1023,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 22,
+   "Milliseconds": 35864
+  },
+  {
+   "race": 1023,
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 22,
+   "Milliseconds": 28093
+  },
+  {
+   "race": 1023,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 22,
+   "Milliseconds": 28167
+  },
+  {
+   "race": 1023,
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Stop": 2,
+   "Lap": 23,
+   "Milliseconds": 28306
+  },
+  {
+   "race": 1023,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 2,
+   "Lap": 24,
+   "Milliseconds": 28331
+  },
+  {
+   "race": 1023,
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 26,
+   "Milliseconds": 29115
+  },
+  {
+   "race": 1023,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 2,
+   "Lap": 26,
+   "Milliseconds": 28167
+  },
+  {
+   "race": 1023,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 26,
+   "Milliseconds": 29296
+  },
+  {
+   "race": 1023,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 2,
+   "Lap": 26,
+   "Milliseconds": 28086
+  },
+  {
+   "race": 1023,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 2,
+   "Lap": 29,
+   "Milliseconds": 28874
+  },
+  {
+   "race": 1023,
+   "Driver": "Nico Hülkenberg",
+   "Team": "Racing Point",
+   "Stop": 2,
+   "Lap": 30,
+   "Milliseconds": 28386
+  },
+  {
+   "race": 1023,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 2,
+   "Lap": 30,
+   "Milliseconds": 27858
+  },
+  {
+   "race": 1023,
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Stop": 2,
+   "Lap": 31,
+   "Milliseconds": 27974
+  },
+  {
+   "race": 1023,
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Stop": 2,
+   "Lap": 32,
+   "Milliseconds": 28986
+  },
+  {
+   "race": 1023,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 2,
+   "Lap": 32,
+   "Milliseconds": 28188
+  },
+  {
+   "race": 1023,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 2,
+   "Lap": 33,
+   "Milliseconds": 28352
+  },
+  {
+   "race": 1023,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Stop": 2,
+   "Lap": 33,
+   "Milliseconds": 27693
+  },
+  {
+   "race": 1023,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 2,
+   "Lap": 34,
+   "Milliseconds": 28772
+  },
+  {
+   "race": 1023,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 2,
+   "Lap": 35,
+   "Milliseconds": 28365
+  },
+  {
+   "race": 1023,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 3,
+   "Lap": 35,
+   "Milliseconds": 28057
+  },
+  {
+   "race": 1023,
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Stop": 2,
+   "Lap": 38,
+   "Milliseconds": 29803
+  },
+  {
+   "race": 1023,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 3,
+   "Lap": 39,
+   "Milliseconds": 28692
+  },
+  {
+   "race": 1023,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 2,
+   "Lap": 41,
+   "Milliseconds": 29402
+  },
+  {
+   "race": 1023,
+   "Driver": "Nico Hülkenberg",
+   "Team": "Racing Point",
+   "Stop": 3,
+   "Lap": 44,
+   "Milliseconds": 28736
+  },
+  {
+   "race": 1023,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 3,
+   "Lap": 46,
+   "Milliseconds": 29049
+  },
+  {
+   "race": 1024,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 17,
+   "Milliseconds": 21663
+  },
+  {
+   "race": 1024,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 19,
+   "Milliseconds": 22708
+  },
+  {
+   "race": 1024,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 20,
+   "Milliseconds": 22314
+  },
+  {
+   "race": 1024,
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 21,
+   "Milliseconds": 21532
+  },
+  {
+   "race": 1024,
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 21,
+   "Milliseconds": 22241
+  },
+  {
+   "race": 1024,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 21,
+   "Milliseconds": 22099
+  },
+  {
+   "race": 1024,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 21,
+   "Milliseconds": 23036
+  },
+  {
+   "race": 1024,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 21,
+   "Milliseconds": 22243
+  },
+  {
+   "race": 1024,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 22,
+   "Milliseconds": 22078
+  },
+  {
+   "race": 1024,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 23,
+   "Milliseconds": 23377
+  },
+  {
+   "race": 1024,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 23,
+   "Milliseconds": 22310
+  },
+  {
+   "race": 1024,
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 27,
+   "Milliseconds": 22351
+  },
+  {
+   "race": 1024,
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 28,
+   "Milliseconds": 24148
+  },
+  {
+   "race": 1024,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 28,
+   "Milliseconds": 22322
+  },
+  {
+   "race": 1024,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 29,
+   "Milliseconds": 22641
+  },
+  {
+   "race": 1024,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 29,
+   "Milliseconds": 22274
+  },
+  {
+   "race": 1024,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 29,
+   "Milliseconds": 21820
+  },
+  {
+   "race": 1024,
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 32,
+   "Milliseconds": 23212
+  },
+  {
+   "race": 1024,
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 34,
+   "Milliseconds": 22366
+  },
+  {
+   "race": 1024,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 35,
+   "Milliseconds": 21837
+  },
+  {
+   "race": 1024,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 2,
+   "Lap": 35,
+   "Milliseconds": 21889
+  },
+  {
+   "race": 1024,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 2,
+   "Lap": 39,
+   "Milliseconds": 21804
+  },
+  {
+   "race": 1024,
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Stop": 2,
+   "Lap": 41,
+   "Milliseconds": 21601
+  },
+  {
+   "race": 1024,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 2,
+   "Lap": 41,
+   "Milliseconds": 22166
+  },
+  {
+   "race": 1024,
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Stop": 2,
+   "Lap": 42,
+   "Milliseconds": 22388
+  },
+  {
+   "race": 1024,
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Stop": 2,
+   "Lap": 42,
+   "Milliseconds": 22394
+  },
+  {
+   "race": 1024,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 2,
+   "Lap": 44,
+   "Milliseconds": 21761
+  },
+  {
+   "race": 1024,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 2,
+   "Lap": 44,
+   "Milliseconds": 22197
+  },
+  {
+   "race": 1024,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 2,
+   "Lap": 45,
+   "Milliseconds": 22079
+  },
+  {
+   "race": 1024,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Stop": 2,
+   "Lap": 45,
+   "Milliseconds": 21794
+  },
+  {
+   "race": 1024,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 2,
+   "Lap": 48,
+   "Milliseconds": 22143
+  },
+  {
+   "race": 1024,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 2,
+   "Lap": 50,
+   "Milliseconds": 21853
+  },
+  {
+   "race": 1024,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 2,
+   "Lap": 49,
+   "Milliseconds": 22475
+  },
+  {
+   "race": 1024,
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Stop": 2,
+   "Lap": 62,
+   "Milliseconds": 24010
+  },
+  {
+   "race": 1024,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 3,
+   "Lap": 64,
+   "Milliseconds": 22607
+  },
+  {
+   "race": 1025,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 10,
+   "Milliseconds": 30678
+  },
+  {
+   "race": 1025,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 10,
+   "Milliseconds": 22960
+  },
+  {
+   "race": 1025,
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 10,
+   "Milliseconds": 23636
+  },
+  {
+   "race": 1025,
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 10,
+   "Milliseconds": 26156
+  },
+  {
+   "race": 1025,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 10,
+   "Milliseconds": 23532
+  },
+  {
+   "race": 1025,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 11,
+   "Milliseconds": 23298
+  },
+  {
+   "race": 1025,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 11,
+   "Milliseconds": 25548
+  },
+  {
+   "race": 1025,
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 11,
+   "Milliseconds": 23314
+  },
+  {
+   "race": 1025,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 11,
+   "Milliseconds": 23586
+  },
+  {
+   "race": 1025,
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 11,
+   "Milliseconds": 24305
+  },
+  {
+   "race": 1025,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 11,
+   "Milliseconds": 22738
+  },
+  {
+   "race": 1025,
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 11,
+   "Milliseconds": 23689
+  },
+  {
+   "race": 1025,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 11,
+   "Milliseconds": 23046
+  },
+  {
+   "race": 1025,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 11,
+   "Milliseconds": 23769
+  },
+  {
+   "race": 1025,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 11,
+   "Milliseconds": 22982
+  },
+  {
+   "race": 1025,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 18,
+   "Milliseconds": 23175
+  },
+  {
+   "race": 1025,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 2,
+   "Lap": 24,
+   "Milliseconds": 25100
+  },
+  {
+   "race": 1025,
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 26,
+   "Milliseconds": 22681
+  },
+  {
+   "race": 1025,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 2,
+   "Lap": 30,
+   "Milliseconds": 23477
+  },
+  {
+   "race": 1025,
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Stop": 2,
+   "Lap": 35,
+   "Milliseconds": 24339
+  },
+  {
+   "race": 1026,
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 40078
+  },
+  {
+   "race": 1026,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 16,
+   "Milliseconds": 26335
+  },
+  {
+   "race": 1026,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 17,
+   "Milliseconds": 24344
+  },
+  {
+   "race": 1026,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 18,
+   "Milliseconds": 24454
+  },
+  {
+   "race": 1026,
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 19,
+   "Milliseconds": 24096
+  },
+  {
+   "race": 1026,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 20,
+   "Milliseconds": 24671
+  },
+  {
+   "race": 1026,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 20,
+   "Milliseconds": 23998
+  },
+  {
+   "race": 1026,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 22,
+   "Milliseconds": 24398
+  },
+  {
+   "race": 1026,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 22,
+   "Milliseconds": 24612
+  },
+  {
+   "race": 1026,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 22,
+   "Milliseconds": 25498
+  },
+  {
+   "race": 1026,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 22,
+   "Milliseconds": 26693
+  },
+  {
+   "race": 1026,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 22,
+   "Milliseconds": 24410
+  },
+  {
+   "race": 1026,
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 22,
+   "Milliseconds": 26149
+  },
+  {
+   "race": 1026,
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 22,
+   "Milliseconds": 25290
+  },
+  {
+   "race": 1026,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 22,
+   "Milliseconds": 25920
+  },
+  {
+   "race": 1026,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 22,
+   "Milliseconds": 29661
+  },
+  {
+   "race": 1026,
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 22,
+   "Milliseconds": 25936
+  },
+  {
+   "race": 1026,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 22,
+   "Milliseconds": 25249
+  },
+  {
+   "race": 1026,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 2,
+   "Lap": 26,
+   "Milliseconds": 1516864
+  },
+  {
+   "race": 1026,
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 26,
+   "Milliseconds": 1517308
+  },
+  {
+   "race": 1026,
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Stop": 2,
+   "Lap": 26,
+   "Milliseconds": 1519879
+  },
+  {
+   "race": 1026,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 2,
+   "Lap": 26,
+   "Milliseconds": 1520985
+  },
+  {
+   "race": 1026,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Stop": 2,
+   "Lap": 26,
+   "Milliseconds": 1521825
+  },
+  {
+   "race": 1026,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 2,
+   "Lap": 26,
+   "Milliseconds": 1522369
+  },
+  {
+   "race": 1026,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 2,
+   "Lap": 26,
+   "Milliseconds": 1522009
+  },
+  {
+   "race": 1026,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 2,
+   "Lap": 26,
+   "Milliseconds": 1522264
+  },
+  {
+   "race": 1026,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 2,
+   "Lap": 26,
+   "Milliseconds": 1523130
+  },
+  {
+   "race": 1026,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 2,
+   "Lap": 26,
+   "Milliseconds": 1523637
+  },
+  {
+   "race": 1026,
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Stop": 2,
+   "Lap": 26,
+   "Milliseconds": 1522796
+  },
+  {
+   "race": 1026,
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Stop": 2,
+   "Lap": 26,
+   "Milliseconds": 1523223
+  },
+  {
+   "race": 1026,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 2,
+   "Lap": 26,
+   "Milliseconds": 1524139
+  },
+  {
+   "race": 1026,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Stop": 2,
+   "Lap": 26,
+   "Milliseconds": 1524989
+  },
+  {
+   "race": 1026,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 2,
+   "Lap": 26,
+   "Milliseconds": 1527938
+  },
+  {
+   "race": 1026,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 2,
+   "Lap": 26,
+   "Milliseconds": 1528247
+  },
+  {
+   "race": 1026,
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Stop": 2,
+   "Lap": 26,
+   "Milliseconds": 1530188
+  },
+  {
+   "race": 1026,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 3,
+   "Lap": 28,
+   "Milliseconds": 31643
+  },
+  {
+   "race": 1026,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Stop": 3,
+   "Lap": 30,
+   "Milliseconds": 31480
+  },
+  {
+   "race": 1027,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 30623
+  },
+  {
+   "race": 1027,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 33583
+  },
+  {
+   "race": 1027,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 7,
+   "Milliseconds": 17560
+  },
+  {
+   "race": 1027,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 7,
+   "Milliseconds": 17536
+  },
+  {
+   "race": 1027,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 7,
+   "Milliseconds": 17516
+  },
+  {
+   "race": 1027,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 7,
+   "Milliseconds": 17591
+  },
+  {
+   "race": 1027,
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 7,
+   "Milliseconds": 17625
+  },
+  {
+   "race": 1027,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 7,
+   "Milliseconds": 17464
+  },
+  {
+   "race": 1027,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 7,
+   "Milliseconds": 17531
+  },
+  {
+   "race": 1027,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 7,
+   "Milliseconds": 17845
+  },
+  {
+   "race": 1027,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 7,
+   "Milliseconds": 17522
+  },
+  {
+   "race": 1027,
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 7,
+   "Milliseconds": 17455
+  },
+  {
+   "race": 1027,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 7,
+   "Milliseconds": 18399
+  },
+  {
+   "race": 1027,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 2,
+   "Lap": 7,
+   "Milliseconds": 17594
+  },
+  {
+   "race": 1027,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 2,
+   "Lap": 7,
+   "Milliseconds": 17516
+  },
+  {
+   "race": 1027,
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 7,
+   "Milliseconds": 24781
+  },
+  {
+   "race": 1027,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 2,
+   "Lap": 8,
+   "Milliseconds": 1436402
+  },
+  {
+   "race": 1027,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 2,
+   "Lap": 8,
+   "Milliseconds": 1436696
+  },
+  {
+   "race": 1027,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 2,
+   "Lap": 8,
+   "Milliseconds": 1436871
+  },
+  {
+   "race": 1027,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 2,
+   "Lap": 8,
+   "Milliseconds": 1438719
+  },
+  {
+   "race": 1027,
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Stop": 2,
+   "Lap": 8,
+   "Milliseconds": 1439578
+  },
+  {
+   "race": 1027,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 2,
+   "Lap": 8,
+   "Milliseconds": 1441000
+  },
+  {
+   "race": 1027,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Stop": 2,
+   "Lap": 8,
+   "Milliseconds": 1441547
+  },
+  {
+   "race": 1027,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 2,
+   "Lap": 8,
+   "Milliseconds": 1445614
+  },
+  {
+   "race": 1027,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 2,
+   "Lap": 8,
+   "Milliseconds": 1445955
+  },
+  {
+   "race": 1027,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 2,
+   "Lap": 8,
+   "Milliseconds": 1447186
+  },
+  {
+   "race": 1027,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 3,
+   "Lap": 8,
+   "Milliseconds": 1450186
+  },
+  {
+   "race": 1027,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 3,
+   "Lap": 8,
+   "Milliseconds": 1449513
+  },
+  {
+   "race": 1027,
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Stop": 2,
+   "Lap": 8,
+   "Milliseconds": 1450651
+  },
+  {
+   "race": 1027,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 3,
+   "Lap": 21,
+   "Milliseconds": 23469
+  },
+  {
+   "race": 1027,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 3,
+   "Lap": 27,
+   "Milliseconds": 22777
+  },
+  {
+   "race": 1027,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 4,
+   "Lap": 27,
+   "Milliseconds": 33281
+  },
+  {
+   "race": 1027,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Stop": 3,
+   "Lap": 28,
+   "Milliseconds": 23088
+  },
+  {
+   "race": 1027,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 4,
+   "Lap": 28,
+   "Milliseconds": 22995
+  },
+  {
+   "race": 1027,
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Stop": 3,
+   "Lap": 28,
+   "Milliseconds": 23720
+  },
+  {
+   "race": 1027,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 3,
+   "Lap": 29,
+   "Milliseconds": 24137
+  },
+  {
+   "race": 1027,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 3,
+   "Lap": 29,
+   "Milliseconds": 23113
+  },
+  {
+   "race": 1027,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 3,
+   "Lap": 29,
+   "Milliseconds": 23638
+  },
+  {
+   "race": 1027,
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Stop": 3,
+   "Lap": 30,
+   "Milliseconds": 22846
+  },
+  {
+   "race": 1027,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 3,
+   "Lap": 31,
+   "Milliseconds": 23111
+  },
+  {
+   "race": 1027,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 3,
+   "Lap": 32,
+   "Milliseconds": 22445
+  },
+  {
+   "race": 1027,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 3,
+   "Lap": 32,
+   "Milliseconds": 22387
+  },
+  {
+   "race": 1027,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 4,
+   "Lap": 37,
+   "Milliseconds": 23367
+  },
+  {
+   "race": 1027,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 5,
+   "Lap": 42,
+   "Milliseconds": 28960
+  },
+  {
+   "race": 1027,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 4,
+   "Lap": 43,
+   "Milliseconds": 23199
+  },
+  {
+   "race": 1027,
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Stop": 4,
+   "Lap": 42,
+   "Milliseconds": 24002
+  },
+  {
+   "race": 1027,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 4,
+   "Lap": 43,
+   "Milliseconds": 22963
+  },
+  {
+   "race": 1027,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 4,
+   "Lap": 43,
+   "Milliseconds": 22822
+  },
+  {
+   "race": 1027,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Stop": 4,
+   "Lap": 43,
+   "Milliseconds": 23002
+  },
+  {
+   "race": 1027,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 4,
+   "Lap": 43,
+   "Milliseconds": 24820
+  },
+  {
+   "race": 1027,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 4,
+   "Lap": 43,
+   "Milliseconds": 22745
+  },
+  {
+   "race": 1027,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 4,
+   "Lap": 43,
+   "Milliseconds": 23367
+  },
+  {
+   "race": 1027,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 5,
+   "Lap": 43,
+   "Milliseconds": 22489
+  },
+  {
+   "race": 1027,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 4,
+   "Lap": 44,
+   "Milliseconds": 22800
+  },
+  {
+   "race": 1027,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 5,
+   "Lap": 45,
+   "Milliseconds": 1300911
+  },
+  {
+   "race": 1027,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 5,
+   "Lap": 45,
+   "Milliseconds": 1302010
+  },
+  {
+   "race": 1027,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 6,
+   "Lap": 44,
+   "Milliseconds": 1180725
+  },
+  {
+   "race": 1027,
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Stop": 5,
+   "Lap": 44,
+   "Milliseconds": 1181863
+  },
+  {
+   "race": 1027,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 5,
+   "Lap": 45,
+   "Milliseconds": 1299801
+  },
+  {
+   "race": 1027,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 5,
+   "Lap": 45,
+   "Milliseconds": 1302435
+  },
+  {
+   "race": 1027,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Stop": 5,
+   "Lap": 45,
+   "Milliseconds": 1299712
+  },
+  {
+   "race": 1027,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 5,
+   "Lap": 45,
+   "Milliseconds": 1292871
+  },
+  {
+   "race": 1027,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 5,
+   "Lap": 45,
+   "Milliseconds": 1290227
+  },
+  {
+   "race": 1027,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 5,
+   "Lap": 45,
+   "Milliseconds": 1285145
+  },
+  {
+   "race": 1027,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 5,
+   "Lap": 45,
+   "Milliseconds": 1269095
+  },
+  {
+   "race": 1027,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 6,
+   "Lap": 45,
+   "Milliseconds": 1266590
+  },
+  {
+   "race": 1028,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 30165
+  },
+  {
+   "race": 1028,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 30211
+  },
+  {
+   "race": 1028,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 37108
+  },
+  {
+   "race": 1028,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 2,
+   "Lap": 14,
+   "Milliseconds": 29433
+  },
+  {
+   "race": 1028,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 15,
+   "Milliseconds": 30112
+  },
+  {
+   "race": 1028,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 16,
+   "Milliseconds": 41352
+  },
+  {
+   "race": 1028,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 16,
+   "Milliseconds": 29767
+  },
+  {
+   "race": 1028,
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 17,
+   "Milliseconds": 30054
+  },
+  {
+   "race": 1028,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 17,
+   "Milliseconds": 29862
+  },
+  {
+   "race": 1028,
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 18,
+   "Milliseconds": 30068
+  },
+  {
+   "race": 1028,
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 18,
+   "Milliseconds": 29770
+  },
+  {
+   "race": 1028,
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 19,
+   "Milliseconds": 30188
+  },
+  {
+   "race": 1028,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 20,
+   "Milliseconds": 29602
+  },
+  {
+   "race": 1028,
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 25,
+   "Milliseconds": 28748
+  },
+  {
+   "race": 1028,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 26,
+   "Milliseconds": 29750
+  },
+  {
+   "race": 1028,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 2,
+   "Lap": 27,
+   "Milliseconds": 30111
+  },
+  {
+   "race": 1028,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 28,
+   "Milliseconds": 30261
+  },
+  {
+   "race": 1028,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 30,
+   "Milliseconds": 29662
+  },
+  {
+   "race": 1028,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 30,
+   "Milliseconds": 29395
+  },
+  {
+   "race": 1028,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 35,
+   "Milliseconds": 33317
+  },
+  {
+   "race": 1028,
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Stop": 2,
+   "Lap": 42,
+   "Milliseconds": 29409
+  },
+  {
+   "race": 1028,
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Stop": 2,
+   "Lap": 42,
+   "Milliseconds": 29988
+  },
+  {
+   "race": 1028,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 2,
+   "Lap": 47,
+   "Milliseconds": 31368
+  },
+  {
+   "race": 1028,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 3,
+   "Lap": 50,
+   "Milliseconds": 29675
+  },
+  {
+   "race": 1029,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 7,
+   "Milliseconds": 23562
+  },
+  {
+   "race": 1029,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 10,
+   "Milliseconds": 22560
+  },
+  {
+   "race": 1029,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 10,
+   "Milliseconds": 22865
+  },
+  {
+   "race": 1029,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 11,
+   "Milliseconds": 22496
+  },
+  {
+   "race": 1029,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 11,
+   "Milliseconds": 22616
+  },
+  {
+   "race": 1029,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 13,
+   "Milliseconds": 22625
+  },
+  {
+   "race": 1029,
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 14,
+   "Milliseconds": 23016
+  },
+  {
+   "race": 1029,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 14,
+   "Milliseconds": 24737
+  },
+  {
+   "race": 1029,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 15,
+   "Milliseconds": 22482
+  },
+  {
+   "race": 1029,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 16,
+   "Milliseconds": 23983
+  },
+  {
+   "race": 1029,
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 16,
+   "Milliseconds": 22106
+  },
+  {
+   "race": 1029,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 16,
+   "Milliseconds": 22159
+  },
+  {
+   "race": 1029,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 17,
+   "Milliseconds": 30826
+  },
+  {
+   "race": 1029,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 28,
+   "Milliseconds": 22880
+  },
+  {
+   "race": 1029,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 28,
+   "Milliseconds": 22641
+  },
+  {
+   "race": 1029,
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 28,
+   "Milliseconds": 23635
+  },
+  {
+   "race": 1029,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 29,
+   "Milliseconds": 21991
+  },
+  {
+   "race": 1029,
+   "Driver": "Nico Hülkenberg",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 29,
+   "Milliseconds": 22700
+  },
+  {
+   "race": 1029,
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 30,
+   "Milliseconds": 22625
+  },
+  {
+   "race": 1029,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 2,
+   "Lap": 33,
+   "Milliseconds": 24063
+  },
+  {
+   "race": 1029,
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Stop": 2,
+   "Lap": 34,
+   "Milliseconds": 23114
+  },
+  {
+   "race": 1029,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 2,
+   "Lap": 35,
+   "Milliseconds": 23111
+  },
+  {
+   "race": 1029,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Stop": 2,
+   "Lap": 36,
+   "Milliseconds": 22772
+  },
+  {
+   "race": 1029,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 2,
+   "Lap": 41,
+   "Milliseconds": 24366
+  },
+  {
+   "race": 1029,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 2,
+   "Lap": 44,
+   "Milliseconds": 22530
+  },
+  {
+   "race": 1029,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 2,
+   "Lap": 44,
+   "Milliseconds": 22503
+  },
+  {
+   "race": 1029,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 2,
+   "Lap": 45,
+   "Milliseconds": 23180
+  },
+  {
+   "race": 1029,
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Stop": 2,
+   "Lap": 45,
+   "Milliseconds": 22568
+  },
+  {
+   "race": 1029,
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Stop": 2,
+   "Lap": 44,
+   "Milliseconds": 22917
+  },
+  {
+   "race": 1029,
+   "Driver": "Nico Hülkenberg",
+   "Team": "Racing Point",
+   "Stop": 2,
+   "Lap": 44,
+   "Milliseconds": 22686
+  },
+  {
+   "race": 1029,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 2,
+   "Lap": 44,
+   "Milliseconds": 33016
+  },
+  {
+   "race": 1029,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 2,
+   "Lap": 44,
+   "Milliseconds": 22527
+  },
+  {
+   "race": 1029,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Stop": 2,
+   "Lap": 45,
+   "Milliseconds": 22612
+  },
+  {
+   "race": 1030,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 26177
+  },
+  {
+   "race": 1030,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 11,
+   "Milliseconds": 29061
+  },
+  {
+   "race": 1030,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 14,
+   "Milliseconds": 26999
+  },
+  {
+   "race": 1030,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 18,
+   "Milliseconds": 34807
+  },
+  {
+   "race": 1030,
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 18,
+   "Milliseconds": 36314
+  },
+  {
+   "race": 1030,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 19,
+   "Milliseconds": 26287
+  },
+  {
+   "race": 1030,
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 23,
+   "Milliseconds": 26394
+  },
+  {
+   "race": 1030,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 24,
+   "Milliseconds": 26739
+  },
+  {
+   "race": 1030,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 25,
+   "Milliseconds": 27211
+  },
+  {
+   "race": 1030,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 26,
+   "Milliseconds": 27299
+  },
+  {
+   "race": 1030,
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 26,
+   "Milliseconds": 26985
+  },
+  {
+   "race": 1030,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 27,
+   "Milliseconds": 26666
+  },
+  {
+   "race": 1030,
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 28,
+   "Milliseconds": 27204
+  },
+  {
+   "race": 1030,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 28,
+   "Milliseconds": 26473
+  },
+  {
+   "race": 1030,
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 31,
+   "Milliseconds": 27300
+  },
+  {
+   "race": 1030,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 34,
+   "Milliseconds": 26940
+  },
+  {
+   "race": 1030,
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Stop": 2,
+   "Lap": 34,
+   "Milliseconds": 37483
+  },
+  {
+   "race": 1030,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 36,
+   "Milliseconds": 32991
+  },
+  {
+   "race": 1030,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 40,
+   "Milliseconds": 27162
+  },
+  {
+   "race": 1030,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 41,
+   "Milliseconds": 26512
+  },
+  {
+   "race": 1030,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 2,
+   "Lap": 43,
+   "Milliseconds": 27750
+  },
+  {
+   "race": 1030,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Stop": 2,
+   "Lap": 45,
+   "Milliseconds": 26635
+  },
+  {
+   "race": 1030,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 2,
+   "Lap": 46,
+   "Milliseconds": 25882
+  },
+  {
+   "race": 1030,
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 53,
+   "Milliseconds": 28535
+  },
+  {
+   "race": 1030,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 2,
+   "Lap": 55,
+   "Milliseconds": 32943
+  },
+  {
+   "race": 1031,
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 36189
+  },
+  {
+   "race": 1031,
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 9,
+   "Milliseconds": 30422
+  },
+  {
+   "race": 1031,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 10,
+   "Milliseconds": 29745
+  },
+  {
+   "race": 1031,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 11,
+   "Milliseconds": 29707
+  },
+  {
+   "race": 1031,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 13,
+   "Milliseconds": 30243
+  },
+  {
+   "race": 1031,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 13,
+   "Milliseconds": 29683
+  },
+  {
+   "race": 1031,
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 13,
+   "Milliseconds": 30559
+  },
+  {
+   "race": 1031,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 14,
+   "Milliseconds": 30204
+  },
+  {
+   "race": 1031,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 14,
+   "Milliseconds": 30277
+  },
+  {
+   "race": 1031,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 14,
+   "Milliseconds": 29770
+  },
+  {
+   "race": 1031,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 17,
+   "Milliseconds": 29950
+  },
+  {
+   "race": 1031,
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 18,
+   "Milliseconds": 29427
+  },
+  {
+   "race": 1031,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 19,
+   "Milliseconds": 29600
+  },
+  {
+   "race": 1031,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 27,
+   "Milliseconds": 29985
+  },
+  {
+   "race": 1031,
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 27,
+   "Milliseconds": 30708
+  },
+  {
+   "race": 1031,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 30,
+   "Milliseconds": 30382
+  },
+  {
+   "race": 1031,
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Stop": 2,
+   "Lap": 29,
+   "Milliseconds": 30566
+  },
+  {
+   "race": 1031,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 34,
+   "Milliseconds": 29892
+  },
+  {
+   "race": 1031,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 39,
+   "Milliseconds": 40497
+  },
+  {
+   "race": 1031,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 48,
+   "Milliseconds": 29863
+  },
+  {
+   "race": 1031,
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Stop": 2,
+   "Lap": 50,
+   "Milliseconds": 31199
+  },
+  {
+   "race": 1031,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 2,
+   "Lap": 51,
+   "Milliseconds": 30129
+  },
+  {
+   "race": 1031,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Stop": 2,
+   "Lap": 51,
+   "Milliseconds": 30555
+  },
+  {
+   "race": 1031,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 2,
+   "Lap": 51,
+   "Milliseconds": 29809
+  },
+  {
+   "race": 1031,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 2,
+   "Lap": 51,
+   "Milliseconds": 30614
+  },
+  {
+   "race": 1031,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 2,
+   "Lap": 52,
+   "Milliseconds": 30925
+  },
+  {
+   "race": 1031,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 2,
+   "Lap": 51,
+   "Milliseconds": 29934
+  },
+  {
+   "race": 1031,
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Stop": 3,
+   "Lap": 52,
+   "Milliseconds": 36630
+  },
+  {
+   "race": 1031,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 2,
+   "Lap": 53,
+   "Milliseconds": 30203
+  },
+  {
+   "race": 1031,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 2,
+   "Lap": 59,
+   "Milliseconds": 29552
+  },
+  {
+   "race": 1032,
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 25719
+  },
+  {
+   "race": 1032,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 6,
+   "Milliseconds": 24275
+  },
+  {
+   "race": 1032,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 7,
+   "Milliseconds": 23398
+  },
+  {
+   "race": 1032,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 8,
+   "Milliseconds": 24022
+  },
+  {
+   "race": 1032,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 8,
+   "Milliseconds": 23860
+  },
+  {
+   "race": 1032,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 8,
+   "Milliseconds": 30765
+  },
+  {
+   "race": 1032,
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 8,
+   "Milliseconds": 24552
+  },
+  {
+   "race": 1032,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 8,
+   "Milliseconds": 25432
+  },
+  {
+   "race": 1032,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 8,
+   "Milliseconds": 23417
+  },
+  {
+   "race": 1032,
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 8,
+   "Milliseconds": 26686
+  },
+  {
+   "race": 1032,
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 9,
+   "Milliseconds": 23730
+  },
+  {
+   "race": 1032,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 8,
+   "Milliseconds": 24738
+  },
+  {
+   "race": 1032,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 9,
+   "Milliseconds": 22684
+  },
+  {
+   "race": 1032,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 10,
+   "Milliseconds": 25163
+  },
+  {
+   "race": 1032,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 10,
+   "Milliseconds": 23470
+  },
+  {
+   "race": 1032,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 10,
+   "Milliseconds": 23910
+  },
+  {
+   "race": 1032,
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 10,
+   "Milliseconds": 23669
+  },
+  {
+   "race": 1032,
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Stop": 2,
+   "Lap": 10,
+   "Milliseconds": 23475
+  },
+  {
+   "race": 1032,
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 11,
+   "Milliseconds": 24256
+  },
+  {
+   "race": 1032,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 12,
+   "Milliseconds": 22602
+  },
+  {
+   "race": 1032,
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Stop": 2,
+   "Lap": 18,
+   "Milliseconds": 22518
+  },
+  {
+   "race": 1032,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 2,
+   "Lap": 30,
+   "Milliseconds": 23687
+  },
+  {
+   "race": 1032,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 2,
+   "Lap": 30,
+   "Milliseconds": 31356
+  },
+  {
+   "race": 1032,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 2,
+   "Lap": 32,
+   "Milliseconds": 23208
+  },
+  {
+   "race": 1032,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 32,
+   "Milliseconds": 22692
+  },
+  {
+   "race": 1032,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 2,
+   "Lap": 33,
+   "Milliseconds": 25401
+  },
+  {
+   "race": 1032,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 2,
+   "Lap": 33,
+   "Milliseconds": 23537
+  },
+  {
+   "race": 1032,
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Stop": 2,
+   "Lap": 33,
+   "Milliseconds": 23288
+  },
+  {
+   "race": 1032,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 2,
+   "Lap": 34,
+   "Milliseconds": 22490
+  },
+  {
+   "race": 1032,
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Stop": 2,
+   "Lap": 34,
+   "Milliseconds": 153964
+  },
+  {
+   "race": 1032,
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Stop": 2,
+   "Lap": 36,
+   "Milliseconds": 23650
+  },
+  {
+   "race": 1032,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 2,
+   "Lap": 36,
+   "Milliseconds": 23686
+  },
+  {
+   "race": 1032,
+   "Driver": "Romain Grosjean",
+   "Team": "Haas",
+   "Stop": 2,
+   "Lap": 36,
+   "Milliseconds": 31422
+  },
+  {
+   "race": 1032,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 2,
+   "Lap": 38,
+   "Milliseconds": 36599
+  },
+  {
+   "race": 1032,
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Stop": 3,
+   "Lap": 43,
+   "Milliseconds": 22787
+  },
+  {
+   "race": 1032,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 2,
+   "Lap": 42,
+   "Milliseconds": 22888
+  },
+  {
+   "race": 1032,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 2,
+   "Lap": 46,
+   "Milliseconds": 22853
+  },
+  {
+   "race": 1032,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 3,
+   "Lap": 50,
+   "Milliseconds": 23180
+  },
+  {
+   "race": 1033,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 1163979
+  },
+  {
+   "race": 1033,
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 1164529
+  },
+  {
+   "race": 1033,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 1163442
+  },
+  {
+   "race": 1033,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 1161607
+  },
+  {
+   "race": 1033,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 1159722
+  },
+  {
+   "race": 1033,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 1159205
+  },
+  {
+   "race": 1033,
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 1160469
+  },
+  {
+   "race": 1033,
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 1160946
+  },
+  {
+   "race": 1033,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 1153898
+  },
+  {
+   "race": 1033,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 1154255
+  },
+  {
+   "race": 1033,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 1154906
+  },
+  {
+   "race": 1033,
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 1154123
+  },
+  {
+   "race": 1033,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 1157291
+  },
+  {
+   "race": 1033,
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 1156990
+  },
+  {
+   "race": 1033,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 1157042
+  },
+  {
+   "race": 1033,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 1157995
+  },
+  {
+   "race": 1033,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 1161539
+  },
+  {
+   "race": 1033,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 1163297
+  },
+  {
+   "race": 1033,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 1163014
+  },
+  {
+   "race": 1033,
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Stop": 2,
+   "Lap": 3,
+   "Milliseconds": 38297
+  },
+  {
+   "race": 1033,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 2,
+   "Lap": 4,
+   "Milliseconds": 24936
+  },
+  {
+   "race": 1033,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 2,
+   "Lap": 16,
+   "Milliseconds": 24617
+  },
+  {
+   "race": 1033,
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Stop": 2,
+   "Lap": 17,
+   "Milliseconds": 24076
+  },
+  {
+   "race": 1033,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 2,
+   "Lap": 17,
+   "Milliseconds": 37317
+  },
+  {
+   "race": 1033,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 2,
+   "Lap": 17,
+   "Milliseconds": 32278
+  },
+  {
+   "race": 1033,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 2,
+   "Lap": 18,
+   "Milliseconds": 24679
+  },
+  {
+   "race": 1033,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 2,
+   "Lap": 19,
+   "Milliseconds": 24061
+  },
+  {
+   "race": 1033,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 2,
+   "Lap": 19,
+   "Milliseconds": 24172
+  },
+  {
+   "race": 1033,
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Stop": 2,
+   "Lap": 20,
+   "Milliseconds": 24622
+  },
+  {
+   "race": 1033,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Stop": 2,
+   "Lap": 20,
+   "Milliseconds": 24317
+  },
+  {
+   "race": 1033,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 2,
+   "Lap": 20,
+   "Milliseconds": 24029
+  },
+  {
+   "race": 1033,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Stop": 2,
+   "Lap": 20,
+   "Milliseconds": 24145
+  },
+  {
+   "race": 1033,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 2,
+   "Lap": 20,
+   "Milliseconds": 24774
+  },
+  {
+   "race": 1033,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 2,
+   "Lap": 21,
+   "Milliseconds": 24511
+  },
+  {
+   "race": 1033,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 2,
+   "Lap": 21,
+   "Milliseconds": 24248
+  },
+  {
+   "race": 1033,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 2,
+   "Lap": 23,
+   "Milliseconds": 25199
+  },
+  {
+   "race": 1033,
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Stop": 2,
+   "Lap": 25,
+   "Milliseconds": 24398
+  },
+  {
+   "race": 1033,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 3,
+   "Lap": 25,
+   "Milliseconds": 24734
+  },
+  {
+   "race": 1033,
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Stop": 3,
+   "Lap": 27,
+   "Milliseconds": 25924
+  },
+  {
+   "race": 1033,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 3,
+   "Lap": 33,
+   "Milliseconds": 24135
+  },
+  {
+   "race": 1033,
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Stop": 3,
+   "Lap": 34,
+   "Milliseconds": 26950
+  },
+  {
+   "race": 1033,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 3,
+   "Lap": 34,
+   "Milliseconds": 23848
+  },
+  {
+   "race": 1033,
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Stop": 3,
+   "Lap": 34,
+   "Milliseconds": 25254
+  },
+  {
+   "race": 1033,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 3,
+   "Lap": 35,
+   "Milliseconds": 24345
+  },
+  {
+   "race": 1033,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Stop": 3,
+   "Lap": 36,
+   "Milliseconds": 24589
+  },
+  {
+   "race": 1033,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 3,
+   "Lap": 36,
+   "Milliseconds": 24817
+  },
+  {
+   "race": 1033,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 3,
+   "Lap": 37,
+   "Milliseconds": 24024
+  },
+  {
+   "race": 1033,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 3,
+   "Lap": 38,
+   "Milliseconds": 24666
+  },
+  {
+   "race": 1033,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 4,
+   "Lap": 38,
+   "Milliseconds": 24675
+  },
+  {
+   "race": 1033,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 3,
+   "Lap": 39,
+   "Milliseconds": 25502
+  },
+  {
+   "race": 1033,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 3,
+   "Lap": 39,
+   "Milliseconds": 27146
+  },
+  {
+   "race": 1033,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 3,
+   "Lap": 39,
+   "Milliseconds": 25444
+  },
+  {
+   "race": 1033,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 3,
+   "Lap": 40,
+   "Milliseconds": 24855
+  },
+  {
+   "race": 1033,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 3,
+   "Lap": 40,
+   "Milliseconds": 25270
+  },
+  {
+   "race": 1033,
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Stop": 4,
+   "Lap": 46,
+   "Milliseconds": 23906
+  },
+  {
+   "race": 1033,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Stop": 3,
+   "Lap": 53,
+   "Milliseconds": 24836
+  },
+  {
+   "race": 1033,
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Stop": 4,
+   "Lap": 53,
+   "Milliseconds": 25793
+  },
+  {
+   "race": 1034,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 1,
+   "Milliseconds": 24214
+  },
+  {
+   "race": 1034,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 20,
+   "Milliseconds": 24885
+  },
+  {
+   "race": 1034,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 23,
+   "Milliseconds": 28518
+  },
+  {
+   "race": 1034,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 26,
+   "Milliseconds": 24810
+  },
+  {
+   "race": 1034,
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 26,
+   "Milliseconds": 25474
+  },
+  {
+   "race": 1034,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 27,
+   "Milliseconds": 24101
+  },
+  {
+   "race": 1034,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 27,
+   "Milliseconds": 24297
+  },
+  {
+   "race": 1034,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 28,
+   "Milliseconds": 24162
+  },
+  {
+   "race": 1034,
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 28,
+   "Milliseconds": 25077
+  },
+  {
+   "race": 1034,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 29,
+   "Milliseconds": 24474
+  },
+  {
+   "race": 1034,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 31,
+   "Milliseconds": 26216
+  },
+  {
+   "race": 1034,
+   "Driver": "Jack Aitken",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 31,
+   "Milliseconds": 24863
+  },
+  {
+   "race": 1034,
+   "Driver": "Pietro Fittipaldi",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 31,
+   "Milliseconds": 27681
+  },
+  {
+   "race": 1034,
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 41,
+   "Milliseconds": 24414
+  },
+  {
+   "race": 1034,
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 42,
+   "Milliseconds": 24684
+  },
+  {
+   "race": 1034,
+   "Driver": "George Russell",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 45,
+   "Milliseconds": 24708
+  },
+  {
+   "race": 1034,
+   "Driver": "Sergio Pérez",
+   "Team": "Racing Point",
+   "Stop": 2,
+   "Lap": 47,
+   "Milliseconds": 24507
+  },
+  {
+   "race": 1034,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 47,
+   "Milliseconds": 23874
+  },
+  {
+   "race": 1034,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 49,
+   "Milliseconds": 24552
+  },
+  {
+   "race": 1034,
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Stop": 2,
+   "Lap": 51,
+   "Milliseconds": 24577
+  },
+  {
+   "race": 1034,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 2,
+   "Lap": 53,
+   "Milliseconds": 24232
+  },
+  {
+   "race": 1034,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 2,
+   "Lap": 54,
+   "Milliseconds": 24245
+  },
+  {
+   "race": 1034,
+   "Driver": "Pietro Fittipaldi",
+   "Team": "Haas",
+   "Stop": 2,
+   "Lap": 53,
+   "Milliseconds": 26393
+  },
+  {
+   "race": 1034,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 2,
+   "Lap": 54,
+   "Milliseconds": 28080
+  },
+  {
+   "race": 1034,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Stop": 2,
+   "Lap": 54,
+   "Milliseconds": 24551
+  },
+  {
+   "race": 1034,
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Stop": 2,
+   "Lap": 54,
+   "Milliseconds": 25466
+  },
+  {
+   "race": 1034,
+   "Driver": "Jack Aitken",
+   "Team": "Williams",
+   "Stop": 2,
+   "Lap": 54,
+   "Milliseconds": 25688
+  },
+  {
+   "race": 1034,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 2,
+   "Lap": 54,
+   "Milliseconds": 24401
+  },
+  {
+   "race": 1034,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 2,
+   "Lap": 55,
+   "Milliseconds": 24853
+  },
+  {
+   "race": 1034,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 2,
+   "Lap": 55,
+   "Milliseconds": 24695
+  },
+  {
+   "race": 1034,
+   "Driver": "Jack Aitken",
+   "Team": "Williams",
+   "Stop": 3,
+   "Lap": 59,
+   "Milliseconds": 40028
+  },
+  {
+   "race": 1034,
+   "Driver": "George Russell",
+   "Team": "Mercedes",
+   "Stop": 2,
+   "Lap": 62,
+   "Milliseconds": 28765
+  },
+  {
+   "race": 1034,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 2,
+   "Lap": 62,
+   "Milliseconds": 52874
+  },
+  {
+   "race": 1034,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 2,
+   "Lap": 62,
+   "Milliseconds": 23645
+  },
+  {
+   "race": 1034,
+   "Driver": "George Russell",
+   "Team": "Mercedes",
+   "Stop": 3,
+   "Lap": 63,
+   "Milliseconds": 24724
+  },
+  {
+   "race": 1034,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 3,
+   "Lap": 62,
+   "Milliseconds": 24686
+  },
+  {
+   "race": 1034,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 3,
+   "Lap": 63,
+   "Milliseconds": 24809
+  },
+  {
+   "race": 1034,
+   "Driver": "Pietro Fittipaldi",
+   "Team": "Haas",
+   "Stop": 3,
+   "Lap": 63,
+   "Milliseconds": 25780
+  },
+  {
+   "race": 1034,
+   "Driver": "George Russell",
+   "Team": "Mercedes",
+   "Stop": 4,
+   "Lap": 78,
+   "Milliseconds": 24235
+  },
+  {
+   "race": 1035,
+   "Driver": "Max Verstappen",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 10,
+   "Milliseconds": 21289
+  },
+  {
+   "race": 1035,
+   "Driver": "Valtteri Bottas",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 10,
+   "Milliseconds": 21587
+  },
+  {
+   "race": 1035,
+   "Driver": "Lewis Hamilton",
+   "Team": "Mercedes",
+   "Stop": 1,
+   "Lap": 10,
+   "Milliseconds": 22406
+  },
+  {
+   "race": 1035,
+   "Driver": "Alexander Albon",
+   "Team": "Red Bull",
+   "Stop": 1,
+   "Lap": 10,
+   "Milliseconds": 21508
+  },
+  {
+   "race": 1035,
+   "Driver": "Lando Norris",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 10,
+   "Milliseconds": 21840
+  },
+  {
+   "race": 1035,
+   "Driver": "Carlos Sainz Jr.",
+   "Team": "McLaren",
+   "Stop": 1,
+   "Lap": 10,
+   "Milliseconds": 22140
+  },
+  {
+   "race": 1035,
+   "Driver": "Lance Stroll",
+   "Team": "Racing Point",
+   "Stop": 1,
+   "Lap": 10,
+   "Milliseconds": 22036
+  },
+  {
+   "race": 1035,
+   "Driver": "Pierre Gasly",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 10,
+   "Milliseconds": 22000
+  },
+  {
+   "race": 1035,
+   "Driver": "Daniil Kvyat",
+   "Team": "AlphaTauri",
+   "Stop": 1,
+   "Lap": 10,
+   "Milliseconds": 25724
+  },
+  {
+   "race": 1035,
+   "Driver": "Esteban Ocon",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 10,
+   "Milliseconds": 21615
+  },
+  {
+   "race": 1035,
+   "Driver": "Kimi Räikkönen",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 10,
+   "Milliseconds": 22012
+  },
+  {
+   "race": 1035,
+   "Driver": "George Russell",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 10,
+   "Milliseconds": 22085
+  },
+  {
+   "race": 1035,
+   "Driver": "Pietro Fittipaldi",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 10,
+   "Milliseconds": 26329
+  },
+  {
+   "race": 1035,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 1,
+   "Lap": 11,
+   "Milliseconds": 21357
+  },
+  {
+   "race": 1035,
+   "Driver": "Charles Leclerc",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 22,
+   "Milliseconds": 22178
+  },
+  {
+   "race": 1035,
+   "Driver": "Antonio Giovinazzi",
+   "Team": "Alfa Romeo",
+   "Stop": 1,
+   "Lap": 27,
+   "Milliseconds": 21480
+  },
+  {
+   "race": 1035,
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Stop": 1,
+   "Lap": 31,
+   "Milliseconds": 22714
+  },
+  {
+   "race": 1035,
+   "Driver": "Pietro Fittipaldi",
+   "Team": "Haas",
+   "Stop": 2,
+   "Lap": 34,
+   "Milliseconds": 28501
+  },
+  {
+   "race": 1035,
+   "Driver": "Sebastian Vettel",
+   "Team": "Ferrari",
+   "Stop": 1,
+   "Lap": 35,
+   "Milliseconds": 22040
+  },
+  {
+   "race": 1035,
+   "Driver": "Nicholas Latifi",
+   "Team": "Williams",
+   "Stop": 2,
+   "Lap": 35,
+   "Milliseconds": 22384
+  },
+  {
+   "race": 1035,
+   "Driver": "Daniel Ricciardo",
+   "Team": "Renault",
+   "Stop": 1,
+   "Lap": 39,
+   "Milliseconds": 22123
+  },
+  {
+   "race": 1035,
+   "Driver": "Kevin Magnussen",
+   "Team": "Haas",
+   "Stop": 2,
+   "Lap": 47,
+   "Milliseconds": 23098
+  },
+  {
+   "race": 1035,
+   "Driver": "Pietro Fittipaldi",
+   "Team": "Haas",
+   "Stop": 3,
+   "Lap": 48,
+   "Milliseconds": 23217
+  }
+ ],
+ "pits": [
+  {
+   "Team": "Haas",
+   "Stops": 53,
+   "Mean": 127487.58,
+   "Fastest": 21977
+  },
+  {
+   "Team": "Williams",
+   "Stops": 65,
+   "Mean": 147670.23,
+   "Fastest": 18399
+  },
+  {
+   "Team": "McLaren",
+   "Stops": 62,
+   "Mean": 153447.52,
+   "Fastest": 17845
+  },
+  {
+   "Team": "Ferrari",
+   "Stops": 59,
+   "Mean": 154110.19,
+   "Fastest": 17516
+  },
+  {
+   "Team": "Alfa Romeo",
+   "Stops": 61,
+   "Mean": 154487.54,
+   "Fastest": 17594
+  },
+  {
+   "Team": "Red Bull",
+   "Stops": 61,
+   "Mean": 155203.03,
+   "Fastest": 17035
+  },
+  {
+   "Team": "AlphaTauri",
+   "Stops": 57,
+   "Mean": 164468.68,
+   "Fastest": 17522
+  },
+  {
+   "Team": "Mercedes",
+   "Stops": 70,
+   "Mean": 177119.04,
+   "Fastest": 16365
+  },
+  {
+   "Team": "Renault",
+   "Stops": 50,
+   "Mean": 183825.4,
+   "Fastest": 17455
+  },
+  {
+   "Team": "Racing Point",
+   "Stops": 56,
+   "Mean": 192525.96,
+   "Fastest": 16546
+  }
+ ]
+}

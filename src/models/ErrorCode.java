@@ -1,0 +1,13 @@
+package models;
+
+public enum ErrorCode {
+    VALIDATION,
+    AUTHENTICATION,
+    FORBIDDEN,
+    NOT_FOUND,
+    DUPLICATE,
+    REFERENCED,
+    CONFLICT,
+    DATABASE,
+    ANALYTICS_UNAVAILABLE
+}
