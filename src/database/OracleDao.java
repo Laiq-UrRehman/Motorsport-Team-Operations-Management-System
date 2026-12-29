@@ -51,6 +51,7 @@ public final class OracleDao {
     private void bind(PreparedStatement statement, Object... params) throws SQLException {
         for (int i = 0; i < params.length; i++) {
             Object value = params[i];
+            if (value instanceof java.io.Reader reader) { statement.setCharacterStream(i+1,reader); continue; }
             if (value instanceof Instant instant) {
                 value = LocalDateTime.ofInstant(Instant.ofEpochMilli(instant.toEpochMilli()), ZoneOffset.UTC);
             }

@@ -14,6 +14,7 @@ public interface ChampionshipSession extends AutoCloseable {
     GarageService garage();
 
     AccountService accounts();
+    FormulaOne formulaOne();
 
     ReportService reports();
 

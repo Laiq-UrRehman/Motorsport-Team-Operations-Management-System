@@ -19,6 +19,7 @@ final class Session implements ChampionshipSession {
     @Override public UserAccount currentUser() { return user; }
     @Override public CatalogService catalog() { return new Catalog(this); }
     @Override public AccountService accounts() { return new Accounts(this); }
+    @Override public FormulaOne formulaOne() { return new FormulaOne(this,backend.config); }
     @Override public GarageService garage() { return new Garage(this); }
     @Override public RosterService roster() { return new Roster(this); }
     @Override public RaceService races() { return new Races(this); }

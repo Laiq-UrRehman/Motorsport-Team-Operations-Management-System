@@ -59,12 +59,29 @@ final class SeasonData {
         return d;
     }
 
+    boolean hasF1;
+    static SeasonData signed(ChampionshipSession session,Long selected,boolean f1,boolean available) throws Exception {
+        if(!f1){
+            var d=live(session,selected);
+            d.hasF1=available;
+            return d;
+        }
+        var d=years(selected);
+        d.hasF1=true;
+        d.history=session.formulaOne().load(d.season.seasonYear());
+        return d;
+    }
     static SeasonData archive(Long selected) throws IOException {
+        var d=years(selected);
+        d.history=new History(d.season.seasonYear());
+        return d;
+    }
+    private static SeasonData years(Long selected) {
         var d = new SeasonData();
         d.seasons = new ArrayList<>();
         for (int year=History.LAST; year>=History.FIRST; year--) d.seasons.add(new Season((long)year,year));
         d.choose(selected);
-        d.history = new History(d.season.seasonYear());
+
         return d;
     }
 }

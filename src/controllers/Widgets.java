@@ -76,8 +76,9 @@ final class Widgets {
             table.setRowFactory(t -> {
                 TableRow<T> r = new TableRow<>();
                 r.setOnMouseClicked(e -> {
-                    if (!r.isEmpty() && e.getClickCount()==2 && !actions.isEmpty()
-                        && actions.getFirst().getText().matches("Open|View race|Details|History|Driver stops|Incidents")) actions.getFirst().fire();
+                    if (!r.isEmpty() && e.getClickCount()==2)
+                        actions.stream().filter(b->b.getText().matches("Open|View race|Details|History|Driver stops|Incidents"))
+                                .findFirst().ifPresent(Button::fire);
                 });
                 return r;
             });

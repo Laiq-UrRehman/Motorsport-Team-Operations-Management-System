@@ -9,6 +9,7 @@ import javafx.scene.layout.*;
 import javafx.scene.shape.Rectangle;
 import org.bson.Document;
 import services.History;
+import services.FormulaOne;
 import static controllers.Widgets.*;
 
 final class ArchiveViews {
@@ -36,7 +37,61 @@ final class ArchiveViews {
             for(var column:grid.table.getColumns())
                 if(column.getText().equals("Circuit"))circuitFlags(column);
         }
+        if(app.is(models.Role.ADMIN)&&book.year==app.data.season.seasonYear()&&!rows.isEmpty()){
+            String table=switch(name){case "cars"->"fleet";case "personnel"->"crew";default->name;};
+            if(!FormulaOne.fields(table).isEmpty() && book.rows(table).stream().anyMatch(r->r==rows.getFirst()))
+                grid.action("Edit",record->edit(table,record));
+        }
         return grid;
+    }
+
+    private void edit(String table,Document record){
+        var dialog=new Dialog<ButtonType>();
+        style(dialog,app.window());
+        dialog.setTitle("Edit F1 record · "+book.year);
+        var inputs=new LinkedHashMap<String,TextField>();
+        var body=new VBox(8);
+        for(String key:FormulaOne.fields(table)){
+            var field=new TextField(Objects.toString(record.get(key),""));
+            field.setPrefWidth(350);
+            inputs.put(key,field);
+            body.getChildren().addAll(label(key,"muted"),field);
+        }
+        dialog.getDialogPane().setContent(body);
+        dialog.getDialogPane().getButtonTypes().addAll(ButtonType.CANCEL,ButtonType.APPLY);
+        if(dialog.showAndWait().orElse(ButtonType.CANCEL)!=ButtonType.APPLY)return;
+        var changes=new LinkedHashMap<String,String>();
+        inputs.forEach((key,input)->{
+            if(!input.getText().equals(Objects.toString(record.get(key),"")))changes.put(key,input.getText());
+        });
+        if(changes.isEmpty())return;
+        int index=java.util.stream.IntStream.range(0,book.rows(table).size()).filter(i->book.rows(table).get(i)==record).findFirst().orElseThrow();
+        app.run(()->{app.session.formulaOne().edit(book,table,index,changes);return true;},ok->app.reload());
+    }
+
+    private void pits(boolean refresh){
+        var grid=grid("teams",book.rows("pits"),"Team:240 Stops:100 Mean:180:Mean_(ms) Fastest:180:Fastest_(ms)");
+        if(!app.live()){app.content(grid);return;}
+        var status=label("Checking MongoDB…","muted");
+        var tools=row(10,status,gap());
+        if(app.is(models.Role.ADMIN))tools.getChildren().add(button("Refresh from Oracle","primary",()->pits(true)));
+        var panel=new VBox(12,tools,grid);
+        VBox.setVgrow(grid,Priority.ALWAYS);
+        app.content(panel);
+        app.run(()->{
+            var f1=app.session.formulaOne();
+            if(refresh)f1.refreshAll();
+            return f1.pitReport(book.year);
+        },snapshot->{
+            if(snapshot.revision()!=book.revision()){
+                status.setText("Oracle · MongoDB refresh needed");
+                return;
+            }
+            var report=grid("teams",snapshot.rows(),"Team:240 Stops:100 Mean:180:Mean_(ms) Fastest:180:Fastest_(ms)");
+            VBox.setVgrow(report,Priority.ALWAYS);
+            panel.getChildren().set(1,report);
+            status.setText("MongoDB · "+book.year+" · revision "+snapshot.revision());
+        },message->status.setText("Oracle · "+message));
     }
 
     private String country(String circuit) {
@@ -87,8 +142,7 @@ final class ArchiveViews {
             case "Garage" -> garage();
             case "Personnel" -> personnel();
             case "Circuits" -> circuits();
-            case "Pit analysis" -> app.content(grid("teams",book.rows("pits"),
-                    "Team:240 Stops:100 Mean:180:Mean_(ms) Fastest:180:Fastest_(ms)"));
+            case "Pit analysis" -> pits(false);
         }
     }
 
@@ -223,7 +277,7 @@ final class ArchiveViews {
     private void circuits() {
         var list=grid("circuits",book.rows("circuits"),
                 "Circuit:290 Location:180 Country:170 Metres:120:Lap_(m) Turns:80");
-        list.action("History",venue->app.run(()->History.circuitHistory(venue.getString("Circuit")),
+        list.action("History",venue->app.run(()->app.live()?app.session.formulaOne().circuitHistory(venue.getString("Circuit")):History.circuitHistory(venue.getString("Circuit")),
                 events->circuit(venue,events,()->app.content(list))));
         app.content(list);
     }
@@ -241,7 +295,7 @@ final class ArchiveViews {
         var races=grid("races",events,"Date:120 Race:220 Driver:195:Winner Team:170 Laps:75 Km:110:Race_km");
         var page=new VBox(12,header,label("Race history   ·   "+History.FIRST+"–"+History.LAST,"panelTitle"),races);
         VBox.setVgrow(races,Priority.ALWAYS);
-        races.action("View race",event->app.run(()->new History(event.getInteger("Year")),
+        races.action("View race",event->app.run(()->app.live()?app.session.formulaOne().load(event.getInteger("Year")):new History(event.getInteger("Year")),
                 season->new ArchiveViews(app,season).race(event,()->app.content(page))));
         app.content(page);
     }

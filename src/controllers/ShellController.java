@@ -94,7 +94,7 @@ public final class ShellController {
     }
     void reload() {load(data.season==null?null:data.season.seasonId());}
     private void load(Long id) {
-        run(() -> live()?SeasonData.live(session,id):SeasonData.archive(id), this::render);
+        run(() -> live()?SeasonData.signed(session,id,data.history!=null,data.hasF1):SeasonData.archive(id), this::render);
     }
     private void render(SeasonData result) {
         data=result;
@@ -104,6 +104,12 @@ public final class ShellController {
         scope.setText(live()?session.currentUser().roleCode().name().replace('_',' '):"F1DB   ·   CC BY 4.0");
         login.setText(live()?"Sign out":"Sign in to database");
         nav.getChildren().clear(); links.clear();
+        if(data.hasF1){
+            boolean f1=data.history!=null;
+            scope.setText(scope.getText()+(f1?"   ·   F1":"   ·   League"));
+            nav.getChildren().add(button(f1?"Switch to league":"Switch to F1","secondary",()->
+                run(()->SeasonData.signed(session,null,!f1,true),next->{section="Overview";render(next);})));
+        }
         group("CHAMPIONSHIP");
         link("Overview","M1 1H8V8H1Z M12 1H19V8H12Z M1 12H8V19H1Z M12 12H19V19H12Z");
         link("Calendar","M2 4H18V19H2Z M6 1V6 M14 1V6 M2 9H18 M6 13H7 M11 13H12");
@@ -111,11 +117,11 @@ public final class ShellController {
         link("Pit analysis","M10 4A7.5 7.5 0 1 0 10.01 4 M8 1H12 M10 1V4 M15 6L18 3 M10 11L13 8");
         group("OPERATIONS");
         link("Teams","M10 1L18 4V10Q18 16 10 20Q2 16 2 10V4Z M6 10L9 13L14 7");
-        link(live()?"Personnel":"Drivers","M8 2A4 4 0 1 0 8.01 2 M1 18Q1 12 8 12Q15 12 15 18 M15 3Q21 6 15 9 M16 12Q20 13 20 18");
-        if (!live()) link("Personnel","M2 6H18V18H2Z M7 6V2H13V6 M2 11H18 M9 11V13H11V11");
+        link(data.history==null?"Personnel":"Drivers","M8 2A4 4 0 1 0 8.01 2 M1 18Q1 12 8 12Q15 12 15 18 M15 3Q21 6 15 9 M16 12Q20 13 20 18");
+        if (data.history!=null) link("Personnel","M2 6H18V18H2Z M7 6V2H13V6 M2 11H18 M9 11V13H11V11");
         link("Garage","M2 19V7L10 2L18 7V19Z M6 19V10H14V19 M6 13H14 M6 16H14");
         link("Circuits","M4 1V20 M4 3C10 -1 13 7 19 3V12C13 16 10 8 4 12");
-        if (is(ADMIN)) link("Accounts","M4 9H17V19H4Z M6 9V5A4.5 4.5 0 0 1 15 5V9 M10 13V15");
+        if (is(ADMIN)&&data.history==null) link("Accounts","M4 9H17V19H4Z M6 9V5A4.5 4.5 0 0 1 15 5V9 M10 13V15");
         go(links.containsKey(section)?section:"Overview");
     }
     private void group(String name) {nav.getChildren().add(label(name,"group"));}
@@ -134,7 +140,10 @@ public final class ShellController {
                 if (backend==null) backend=new MotorsportBackend();
                 if (setup) backend.initializeAdmin(password.clone());
                 var signed=backend.login(user,password);
-                try {return Map.entry(signed, SeasonData.live(signed,null));}
+                try {
+                    boolean available=signed.formulaOne().ready();
+                    return Map.entry(signed,SeasonData.signed(signed,null,available,available));
+                }
                 catch (Exception e) {signed.close();throw e;}
             } finally {Arrays.fill(password,'\0');}
         }, result -> {session=result.getKey();section="Overview";render(result.getValue());});
@@ -153,7 +162,7 @@ public final class ShellController {
             content(is(ADMIN)?button("Create season","primary",()->edit.season(null)):label("No seasons available","muted"));
             return;
         }
-        if (!live()) {new ArchiveViews(this,data.history).open(name);return;}
+        if (data.history!=null) {new ArchiveViews(this,data.history).open(name);return;}
         switch(name) {
             case "Overview" -> overview();
             case "Calendar" -> calendar();
