@@ -1,0 +1,18 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Pitwall GUI",
+            "request": "launch",
+            "mainClass": "GUIMain"
+        },
+        {
+            "type": "java",
+            "name": "Pitwall Console",
+            "request": "launch",
+            "mainClass": "ConsoleMain",
+            "console": "integratedTerminal"
+        }
+    ]
+}

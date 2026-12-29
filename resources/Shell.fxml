@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.shape.SVGPath?>
+<?import javafx.geometry.Insets?>
+<StackPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.ShellController">
+    <BorderPane fx:id="shell">
+        <left>
+            <VBox styleClass="sidebar" prefWidth="206" spacing="6">
+                <HBox alignment="CENTER_LEFT" spacing="10" styleClass="brand">
+                    <SVGPath fill="#dec389" content="M0 20 L9 0 H15 L6 20 Z M10 20 L19 0 H25 L16 20 Z M20 20 L29 0 H35 L26 20 Z"/>
+                    <Label text="Pitwall" styleClass="wordmark"/>
+                </HBox>
+                <VBox fx:id="nav" spacing="4" />
+                <Region VBox.vgrow="ALWAYS"/>
+                <VBox styleClass="account" spacing="7">
+                    <Label fx:id="identity" styleClass="identity"/>
+                    <Label fx:id="scope" styleClass="scope"/>
+                    <Button fx:id="login" onAction="#connection" maxWidth="Infinity" styleClass="sideButton"/>
+                </VBox>
+            </VBox>
+        </left>
+        <center>
+            <BorderPane>
+                <top>
+                    <HBox alignment="CENTER_LEFT" spacing="12" styleClass="pageHeader">
+                        <Label fx:id="heading" styleClass="title"/>
+                        <Region HBox.hgrow="ALWAYS"/>
+                        <Label text="Season" styleClass="muted"/>
+                        <ComboBox fx:id="years" prefWidth="104" visibleRowCount="7"/>
+                    </HBox>
+                </top>
+                <center><StackPane fx:id="page" styleClass="page"/></center>
+            </BorderPane>
+        </center>
+    </BorderPane>
+    <StackPane fx:id="busy" visible="false" style="-fx-background-color: rgba(245,245,242,.5)">
+        <ProgressIndicator maxHeight="36" maxWidth="36"/>
+    </StackPane>
+</StackPane>
