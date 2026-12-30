@@ -53,7 +53,7 @@ public final class History {
         revision=version;
         data=source;
         var starts=new HashMap<String,Map<String,Integer>>();
-        for(var entry:rows("entries")) {
+        for(var entry:F1Records.published(this,"entries")) {
             var counts=starts.computeIfAbsent(entry.getString("Driver"),k->new LinkedHashMap<>());
             int started=Set.of("DNS","DNP","DNQ").contains(entry.get("Result"))?0:1;
             counts.merge(entry.getString("Team"),started,Integer::sum);
@@ -66,7 +66,22 @@ public final class History {
                 data.put(key,workshop.rows(key));
         }
     }
-    public String mainTeam(String driver) { return mainTeams.get(driver); }
+    public String mainTeam(String driver) { return mainTeams.getOrDefault(driver,"Unassigned"); }
+    public String assignment(long id) {
+        return data.get("managerTeams",new Document()).getString("u"+id);
+    }
+    void assign(long id,String team) throws models.ServiceException {
+        if(!data.containsKey("managerTeams"))data.put("managerTeams",new Document());
+        var links=data.get("managerTeams",Document.class);
+        if("Unassigned".equals(team))links.remove("u"+id);
+        else {
+            F1Records.find(this,"teams","Team",team);
+            links.put("u"+id,team);
+        }
+    }
+    boolean assigned(String team){return data.get("managerTeams",new Document()).containsValue(team);}
+    void replace(String table,List<Document> rows){data.put(table,new ArrayList<>(rows));}
+
     public String credit() {
         return data.getString("credit")+"\n"+data.getString("source")+"\n"+data.getString("license")+"\n\nWeather and tyre stints · OpenF1, FastF1 via Kaggle (akashrane2609 and quantumkaze)\nWeather estimates · Open-Meteo historical data, CC BY 4.0 · https://open-meteo.com · start times via Jolpica F1\nUnmatched tyre changes are simulated.";
     }

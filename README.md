@@ -2,9 +2,11 @@
 
 Database Systems semester project
 
-Pitwall combines a JavaFX dashboard, a Java console, Oracle league management and MongoDB pit reports. The bundled 2012–2026 archive also works offline.
+Pitwall combines a JavaFX dashboard, a Java console, Oracle-backed F1 management and MongoDB pit reports. Both interfaces require a Pitwall login. The packaged 2012–2026 files supply initial data only.
 
-## Upgrade an existing Oracle league
+## Set up Oracle
+
+For a new schema, run `database/oracle/install.sql` once before the steps below. Skip installation and migration on an already populated F1 schema.
 
 1. Close Pitwall and back up your database. Run [11_f1.sql](database/oracle/11_f1.sql) with F5 in SQL Developer as the Motorsport schema owner. Leave the original installation and seed scripts alone.
 2. Run `src/GUIMain.java` and sign in with the existing administrator account. The first admin sign-in imports the seasons into an empty F1_SEASON table. Leave initialization unchecked.
@@ -15,7 +17,15 @@ Pitwall combines a JavaFX dashboard, a Java console, Oracle league management an
 
 Keep the season JSON files, operational records, accounts and backups. The migration preserves the original league and creates PRE_F1_ copies in the same schema. Protect these copies like the live database because they include account hashes. The original season payload remains available alongside each edited season.
 
-Use **Switch to league** for account management and the full league operations. The fictional league data, its MongoDB snapshots and the offline demo are candidates for later removal only after the migration has been verified and the remaining operations have been ported. The upgrade deletes none of them.
+## Manage F1 in JavaFX
+
+Run `src/GUIMain.java` and choose **Sign in**. Existing accounts and passwords still work. The previous league tables stay in Oracle for account compatibility and recovery. The interface reads versioned F1 seasons.
+
+- Administrators manage season records and accounts. In **Accounts**, select an existing manager and use **Assign team** for each season they manage. Old team IDs do not grant F1 access.
+- Team managers can update personnel and garage records for their assigned team. Other teams are read-only.
+- Officials and administrators can add races and manage their entries, penalties and stops. Select a race in **Calendar** and choose **Open**. New races are drafts. **Approve** publishes a draft with one winner and locks the results.
+- Imported races support corrections. Enter official points explicitly, including any bonuses. Scoring updates apply differences to the imported totals, preserving adjustments outside the recorded races. Ties use wins and prior order.
+- Refresh **Pit analysis** after editing. The MongoDB snapshot excludes drafts. When a snapshot is unavailable or stale, the screen shows the Oracle report.
 
 ## Run the console
 
@@ -28,7 +38,7 @@ java -jar target/motorsport-console.jar
 
 In VS Code, open the project folder, let the Java extension import Maven dependencies and select **Run Java** in `src/ConsoleMain.java`.
 
-Choose **1** to browse the archive without a database. Choose **4** to check which connection settings are present.
+Choose **1** to sign in and browse F1 records, **2** for first-time administrator setup or **3** to check connection settings. Use JavaFX to edit records.
 
 ## Project files
 
@@ -53,7 +63,7 @@ The Oracle and MongoDB setup scripts are under `database/`. Use a prepared proje
 | `MONGODB_URI` | `mongodb://localhost:27017` for pit reports |
 | `MONGODB_DATABASE` | `motorsport` by default |
 
-Choose **3** once on a fresh installation to initialize `league.admin`. Choose **2** for subsequent sign-ins using your application credentials. MongoDB reports use the latest published snapshot of Oracle data.
+Initialize `league.admin` only once on a fresh installation. Use your application credentials for subsequent sign-ins. MongoDB reports use the latest published snapshot of Oracle data.
 
 **Testing:** Leave `MC_INTEGRATION_TESTS` unset unless you have disposable seeded databases. Enabling these tests commits changes to accounts and races.
 

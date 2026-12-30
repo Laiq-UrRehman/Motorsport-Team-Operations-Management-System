@@ -100,8 +100,13 @@ final class Widgets {
             return this;
         }
         Grid<T> action(String text,Consumer<T> fn) {
+            return action(text,item->true,fn);
+        }
+        Grid<T> action(String text,Predicate<T> permitted,Consumer<T> fn) {
             var b=button(text,text.equals("Delete")?"danger":"secondary",() -> fn.accept(table.getSelectionModel().getSelectedItem()));
-            b.disableProperty().bind(table.getSelectionModel().selectedItemProperty().isNull());
+            var selected=table.getSelectionModel().selectedItemProperty();
+            b.disableProperty().bind(javafx.beans.binding.Bindings.createBooleanBinding(
+                    ()->selected.get()==null||!permitted.test(selected.get()),selected));
             actions.add(b);
             tools.getChildren().add(b);
             return this;

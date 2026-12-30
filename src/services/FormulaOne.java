@@ -5,7 +5,6 @@ import models.*;
 import org.bson.Document;
 import java.io.*;
 import java.util.*;
-import java.time.LocalDate;
 import com.mongodb.client.model.ReplaceOptions;
 import static services.Checks.require;
 import static models.Role.ADMIN;
@@ -57,71 +56,53 @@ public final class FormulaOne {
         });
     }
 
-    private static final Map<String,String> EDITABLE=Map.ofEntries(
-        Map.entry("drivers","Nationality"),Map.entry("teams","Entrant Country"),
-        Map.entry("circuits","Location Country Turns"),Map.entry("races","Race Date Weather"),
-        Map.entry("entries","Time"),Map.entry("stops","Milliseconds Off On"),
-        Map.entry("fleet","Chassis Engine"),Map.entry("components","Status"),
-        Map.entry("crew","Specialty"),Map.entry("maintenance","Work")
-    );
-    public static List<String> fields(String table){
-        return EDITABLE.containsKey(table)?List.of(EDITABLE.get(table).split(" ")):List.of();
+    @FunctionalInterface private interface Change {
+        void run(History data,database.OracleDao db) throws java.sql.SQLException,ServiceException;
     }
-
-    public void edit(History book,String table,int index,Map<String,String> values) throws ServiceException {
+    private void update(History book,Change change,Role... roles) throws ServiceException {
         session.write(db->{
             var current=db.one("select payload,revision from f1_season where season_year=? for update",
                 r->History.stored(r.getString(1),r.getLong(2)),book.year);
             if(current.revision!=book.revision)
-                throw new ServiceException(ErrorCode.CONFLICT,"Season changed. Switch seasons and try again.");
-            apply(current,table,index,values);
+                throw new ServiceException(ErrorCode.CONFLICT,"Season changed. Reload before editing.");
+            change.run(current,db);
             db.change("update f1_season set payload=?,revision=revision+1 where season_year=? and revision=?",
                 new StringReader(current.json()),book.year,current.revision);
             return null;
+        },roles);
+    }
+    public void assign(History book,UserAccount user,String team) throws ServiceException {
+        update(book,(h,db)->{
+            var account=new database.AccountDao(db).find(user.accountId());
+            require(account.roleCode()==Role.TEAM_MANAGER,"Select a manager.");
+            h.assign(user.accountId(),team);
         },ADMIN);
     }
-
-    static void apply(History book,String table,int index,Map<String,String> values) throws ServiceException {
-        require(!values.isEmpty()&&fields(table).containsAll(values.keySet()),"Invalid field.");
-        require(index>=0&&index<book.rows(table).size(),"Record unavailable.");
-        var row=book.rows(table).get(index);
-        for(var change:values.entrySet()){
-            String key=change.getKey(),value=change.getValue().strip();
-            require(!value.isEmpty()&&value.length()<=120,"Enter 1–120 characters for "+key+".");
-            switch(key){
-                case "Milliseconds","Turns" -> {
-                    int number;
-                    try {number=Integer.parseInt(value);}
-                    catch(NumberFormatException ex){number=0;}
-                    require(number>0&&number<=(key.equals("Turns")?200:86400000),"Invalid "+key+".");
-                    row.put(key,number);
-                }
-                case "Date" -> {
-                    try {require(LocalDate.parse(value).getYear()==book.year,"Choose a date within this season.");}
-                    catch(java.time.DateTimeException e){throw new ServiceException(ErrorCode.VALIDATION,"Use YYYY-MM-DD.");}
-                    row.put(key,value);
-                }
-                case "Off","On" -> {
-                    require(Set.of("Soft","Medium","Hard","Intermediate","Wet","Supersoft","Ultrasoft","Hypersoft").contains(value),"Unknown tyre compound.");
-                    row.put(key,value);
-                    row.put("Simulated",false);
-                }
-                default -> row.put(key,value);
-            }
-            if(key.equals("Weather"))row.put("WeatherSource","Administrator update");
-        }
-        if(table.equals("races"))
-            for(var e:book.event("entries",row))e.put("Race",row.get("Race"));
-        if(table.equals("teams")&&values.containsKey("Entrant"))
-            for(var car:book.rows("cars"))if(car.get("Team").equals(row.get("Team")))car.put("Entrant",row.get("Entrant"));
-        if(table.equals("stops")){
-            var stats=book.rows("stops").stream().filter(s->s.get("Team").equals(row.get("Team")))
-                    .mapToInt(s->s.getInteger("Milliseconds")).summaryStatistics();
-            for(var p:book.rows("pits"))if(p.get("Team").equals(row.get("Team")))
-                p.append("Mean",Math.round(stats.getAverage()*100)/100.0).append("Fastest",stats.getMin());
-        }
+    public void createManager(History book,String username,String team,char[] password) throws ServiceException {
+        try {
+            update(book,(h,db)->{
+                String name=Checks.text(username,60).toLowerCase(Locale.ROOT);
+                require(name.matches("[a-z0-9][a-z0-9._-]*"),"Invalid username.");
+                var owner=F1Records.find(h,"teams","Team",team);
+                String code="F1"+UUID.nameUUIDFromBytes(team.getBytes(java.nio.charset.StandardCharsets.UTF_8))
+                    .toString().replace("-","").substring(0,10).toUpperCase(Locale.ROOT);
+                var ids=db.list("select team_id from team where team_code=? and team_name=?",r->r.getLong(1),code,team);
+                long key=ids.isEmpty()?db.insert("insert into team(team_code,team_name,country) values(?,?,?)",
+                    "TEAM_ID",code,team,owner.getString("Country")):ids.getFirst();
+                var user=new database.AccountDao(db).create(name,Role.TEAM_MANAGER,key,true,Passwords.hash(password));
+                h.assign(user.accountId(),team);
+            },ADMIN);
+        } finally { Passwords.clear(password); }
     }
-
+    public void approve(History book,int race) throws ServiceException {
+        update(book,(h,db)->F1Records.approve(h,race,session.currentUser()),ADMIN,Role.RACE_OFFICIAL);
+    }
+    public void save(History book,String table,int index,Map<String,String> fields) throws ServiceException {
+        update(book,(h,db)->F1Records.change(h,session.currentUser(),table,index,fields,false));
+    }
+    public void delete(History book,String table,int index) throws ServiceException {
+        update(book,(h,db)->F1Records.change(h,session.currentUser(),table,index,Map.of(),true));
+    }
     public record Snapshot(long revision,List<Document> rows){}
     public void refreshAll() throws ServiceException {
         session.permit(ADMIN);
@@ -133,7 +114,7 @@ public final class FormulaOne {
     private void publish(History season) throws ServiceException {
         try {
             var key=new Document("_id",season.year);
-            var next=new Document(key).append("revision",season.revision).append("stops",season.rows("stops"));
+            var next=new Document(key).append("revision",season.revision).append("stops",F1Records.published(season,"stops"));
             config.mongo().getCollection("f1_pit_snapshots").replaceOne(
                     new Document(key).append("revision",new Document("$lte",season.revision)),
                     next,new ReplaceOptions().upsert(true));

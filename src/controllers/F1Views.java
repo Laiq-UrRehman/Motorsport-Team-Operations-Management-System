@@ -9,15 +9,15 @@ import javafx.scene.layout.*;
 import javafx.scene.shape.Rectangle;
 import org.bson.Document;
 import services.History;
-import services.FormulaOne;
+import services.F1Records;
 import static controllers.Widgets.*;
 
-final class ArchiveViews {
+final class F1Views {
     private final ShellController app;
     private final History book;
     private static final DateTimeFormatter DATE=DateTimeFormatter.ofPattern("dd MMM yyyy",Locale.ENGLISH);
 
-    ArchiveViews(ShellController app,History book) {this.app=app;this.book=book;}
+    F1Views(ShellController app,History book) {this.app=app;this.book=book;}
 
     private Grid<Document> grid(String name,List<Document> rows,String fields) {
         Grid<Document> grid=new Grid<>(rows,name);
@@ -37,41 +37,32 @@ final class ArchiveViews {
             for(var column:grid.table.getColumns())
                 if(column.getText().equals("Circuit"))circuitFlags(column);
         }
-        if(app.is(models.Role.ADMIN)&&book.year==app.data.season.seasonYear()&&!rows.isEmpty()){
-            String table=switch(name){case "cars"->"fleet";case "personnel"->"crew";default->name;};
-            if(!FormulaOne.fields(table).isEmpty() && book.rows(table).stream().anyMatch(r->r==rows.getFirst()))
-                grid.action("Edit",record->edit(table,record));
-        }
+        if(!name.equals("cars")&&rows==book.rows(name))controls(grid,name,null);
+        if(name.equals("cars")&&rows==book.rows("fleet"))controls(grid,"fleet",null);
+        if(name.equals("personnel")&&rows==book.rows("crew"))controls(grid,"crew",null);
         return grid;
     }
 
-    private void edit(String table,Document record){
-        var dialog=new Dialog<ButtonType>();
-        style(dialog,app.window());
-        dialog.setTitle("Edit F1 record · "+book.year);
-        var inputs=new LinkedHashMap<String,TextField>();
-        var body=new VBox(8);
-        for(String key:FormulaOne.fields(table)){
-            var field=new TextField(Objects.toString(record.get(key),""));
-            field.setPrefWidth(350);
-            inputs.put(key,field);
-            body.getChildren().addAll(label(key,"muted"),field);
-        }
-        dialog.getDialogPane().setContent(body);
-        dialog.getDialogPane().getButtonTypes().addAll(ButtonType.CANCEL,ButtonType.APPLY);
-        if(dialog.showAndWait().orElse(ButtonType.CANCEL)!=ButtonType.APPLY)return;
-        var changes=new LinkedHashMap<String,String>();
-        inputs.forEach((key,input)->{
-            if(!input.getText().equals(Objects.toString(record.get(key),"")))changes.put(key,input.getText());
+    private void controls(Grid<Document> grid,String table,Document event){
+        var user=app.session.currentUser();
+        if(book!=app.data.history||!F1Records.allowed(book,user,table))return;
+        var editor=new Editors(app);
+        if(event!=null&&"Approved".equals(event.get("State")))return;
+        grid.add("Add",()->editor.record(book,table,null,event));
+        java.util.function.Predicate<Document> writable=r->
+            (!app.is(models.Role.TEAM_MANAGER)||Objects.equals(book.assignment(user.accountId()),r.get("Team")))
+            &&!"Approved".equals(r.get("State"));
+        grid.action("Edit",writable,r->editor.record(book,table,r,event));
+        grid.action("Delete",writable,r->{
+            int index=java.util.stream.IntStream.range(0,book.rows(table).size())
+                .filter(i->book.rows(table).get(i)==r).findFirst().orElseThrow();
+            if(app.confirm("Delete this record from "+book.year+" "+table+"?"))
+                app.commit(()->app.session.formulaOne().delete(book,table,index));
         });
-        if(changes.isEmpty())return;
-        int index=java.util.stream.IntStream.range(0,book.rows(table).size()).filter(i->book.rows(table).get(i)==record).findFirst().orElseThrow();
-        app.run(()->{app.session.formulaOne().edit(book,table,index,changes);return true;},ok->app.reload());
     }
 
     private void pits(boolean refresh){
         var grid=grid("teams",book.rows("pits"),"Team:240 Stops:100 Mean:180:Mean_(ms) Fastest:180:Fastest_(ms)");
-        if(!app.live()){app.content(grid);return;}
         var status=label("Checking MongoDB…","muted");
         var tools=row(10,status,gap());
         if(app.is(models.Role.ADMIN))tools.getChildren().add(button("Refresh from Oracle","primary",()->pits(true)));
@@ -146,7 +137,7 @@ final class ArchiveViews {
         }
     }
 
-    private static final String PARTS="Component:150 Serial:180 Team:155 Car:125 Status:105";
+    private static final String PARTS="Component:150 Serial:180 Team:155 Car:125 Status:105 Notes:140";
     private static final String FITMENTS="Component:140 Serial:165 Team:150 Car:120 Installed:115 Removed:115";
     private static final String JOBS="Date:115 Team:135 Car:115 Serial:155 Mechanic:145 Work:210";
 
@@ -277,7 +268,7 @@ final class ArchiveViews {
     private void circuits() {
         var list=grid("circuits",book.rows("circuits"),
                 "Circuit:290 Location:180 Country:170 Metres:120:Lap_(m) Turns:80");
-        list.action("History",venue->app.run(()->app.live()?app.session.formulaOne().circuitHistory(venue.getString("Circuit")):History.circuitHistory(venue.getString("Circuit")),
+        list.action("History",venue->app.run(()->app.session.formulaOne().circuitHistory(venue.getString("Circuit")),
                 events->circuit(venue,events,()->app.content(list))));
         app.content(list);
     }
@@ -295,8 +286,8 @@ final class ArchiveViews {
         var races=grid("races",events,"Date:120 Race:220 Driver:195:Winner Team:170 Laps:75 Km:110:Race_km");
         var page=new VBox(12,header,label("Race history   ·   "+History.FIRST+"–"+History.LAST,"panelTitle"),races);
         VBox.setVgrow(races,Priority.ALWAYS);
-        races.action("View race",event->app.run(()->app.live()?app.session.formulaOne().load(event.getInteger("Year")):new History(event.getInteger("Year")),
-                season->new ArchiveViews(app,season).race(event,()->app.content(page))));
+        races.action("View race",event->app.run(()->app.session.formulaOne().load(event.getInteger("Year")),
+                season->new F1Views(app,season).race(event,()->app.content(page))));
         app.content(page);
     }
 
@@ -316,16 +307,24 @@ final class ArchiveViews {
 
     private void calendar() {
         var calendar=grid("races",book.rows("races"),"Round:75 Date:114 Race:210 Circuit:255 Laps:65 Km:105:Race_km");
+        calendar.col("State",100,r->Objects.toString(r.get("State"),"Imported"));
+        if(app.is(models.Role.ADMIN)||app.is(models.Role.RACE_OFFICIAL))
+            calendar.action("Approve",r->"Draft".equals(r.get("State")),r->{
+                if(app.confirm("Publish "+r.get("Race")+" and lock the results?"))
+                    app.commit(()->app.session.formulaOne().approve(book,r.getInteger("id")));
+            });
         calendar.action("Open",event->race(event,()->app.content(calendar)));
         app.content(calendar);
     }
 
     private void race(Document race,Runnable back) {
         var results=grid("entries",book.event("entries",race),
-                "Result:75 Driver:195 Team:155 Number:60:No. Grid:65 Laps:65 Time:145:Time_/_reason Points:80");
+                "Result:75 Driver:195 Team:155 Number:60:No. Grid:65 Laps:65 Time:145:Time_/_reason Penalty:75 Points:80");
+        controls(results,"entries",race);
         var allStops=book.event("stops",race);
         String compounds=" Off:156:Tyre_off On:156:Tyre_on";
         var visits=grid("stops",allStops,"Lap:65 Driver:170 Team:140 Stop:65 Milliseconds:130:Duration_(ms)"+compounds);
+        controls(visits,"stops",race);
         var page=new VBox(12);
         java.util.function.Consumer<Document> showDriver=entry->{
             String name=entry.getString("Driver"), team=entry.getString("Team");
@@ -365,8 +364,9 @@ final class ArchiveViews {
 
     private void overview() {
         List<Document> races=book.rows("races");
+        if(races.isEmpty()){app.content(button("Open calendar","primary",()->app.go("Calendar")));return;}
         Document featured=races.stream().filter(r->"Singapore Grand Prix".equals(r.get("Race"))).findFirst().orElse(races.getLast());
-        var kicker=label("ROUND %02d     /     RACE RESULTS".formatted(featured.get("Round")),"kicker");
+        var kicker=label("ROUND %02d     /     %s".formatted(featured.get("Round"),"Draft".equals(featured.get("State"))?"DRAFT":"RACE RESULTS"),"kicker");
         String date=DATE.format(LocalDate.parse(featured.getString("Date")));
         if(featured.get("UTC")!=null) date+="   ·   "+featured.get("UTC")+" UTC";
         var open=button("View results    →","primary",()->race(featured,this::overview));

@@ -125,6 +125,7 @@ final class Identity {
     static final int HEADSHOT_SIZE=136;
 
     static ImageView face(String driver) {
+        if(!faces.containsKey(driver))return new ImageView();
         String path="drivers/"+driver;
         String suffix=Identity.class.getResource("/images/"+path+".png")==null?".jpg":".png";
         var view=image(path+suffix,driver,credits.getProperty(driver));
@@ -185,6 +186,7 @@ final class Identity {
 
     static ImageView logo(int year,String team,int size) {
         String file=sources.getProperty("badge-"+year+"-"+team);
+        if(file==null)return new ImageView();
         var logo=new ImageView(badges.computeIfAbsent(file,Identity::badge));
         logo.setPreserveRatio(true);
         logo.setAccessibleText(team+" logo");
@@ -222,6 +224,7 @@ final class Identity {
     }
 
     static Region circuitArt(String circuit) {
+        if(!tracks.containsKey(circuit))return new StackPane();
         var track=outline(circuit);
         track.setStrokeWidth(3);
         var art=new StackPane(new javafx.scene.Group(track));

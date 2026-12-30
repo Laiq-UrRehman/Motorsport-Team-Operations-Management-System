@@ -6,6 +6,11 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
 class FormulaOneTest {
+    static void apply(History book,String table,int index,Map<String,String> fields) throws ServiceException {
+        F1Records.change(book,new models.UserAccount(1L,"admin",models.Role.ADMIN,null,true),table,index,fields,false);
+    }
+
+
     @Test void allSeasonsRoundTrip() throws Exception {
         int races=0,entries=0,stops=0;
         for(int year=History.FIRST;year<=History.LAST;year++){
@@ -26,8 +31,8 @@ class FormulaOneTest {
     @Test void editsPersistWithoutChangingArchive() throws Exception {
         var source=new History(2026);
         var h=History.stored(source.json(),1);
-        FormulaOne.apply(h,"races",0,Map.of("Race","Test race","Weather","Rain"));
-        FormulaOne.apply(h,"stops",0,Map.of("Milliseconds","1111","On","Wet"));
+        apply(h,"races",0,Map.of("Race","Test race","Weather","Rain"));
+        apply(h,"stops",0,Map.of("Milliseconds","1111","On","Wet"));
         var saved=History.stored(h.json(),2);
         assertEquals("Rain",saved.rows("races").getFirst().getString("Weather"));
         assertTrue(saved.event("entries",saved.rows("races").getFirst()).stream().allMatch(e->"Test race".equals(e.get("Race"))));
@@ -36,8 +41,8 @@ class FormulaOneTest {
         var team=saved.rows("pits").stream().filter(t->t.get("Team").equals(stop.get("Team"))).findFirst().orElseThrow();
         assertEquals(1111,team.getInteger("Fastest"));
         assertNotEquals("Test race",source.rows("races").getFirst().get("Race"));
-        assertThrows(ServiceException.class,()->FormulaOne.apply(h,"stops",0,Map.of("Milliseconds","-1")));
-        assertThrows(ServiceException.class,()->FormulaOne.apply(h,"races",0,Map.of("Date","2024-01-01")));
-        assertThrows(ServiceException.class,()->FormulaOne.apply(h,"entries",0,Map.of("Team","Unknown")));
+        assertThrows(ServiceException.class,()->apply(h,"stops",0,Map.of("Milliseconds","-1")));
+        assertThrows(ServiceException.class,()->apply(h,"races",0,Map.of("Date","2024-01-01")));
+        assertThrows(ServiceException.class,()->apply(h,"entries",0,Map.of("Team","Unknown")));
     }
 }
