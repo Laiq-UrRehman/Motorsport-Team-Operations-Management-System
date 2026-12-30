@@ -1,8 +1,21 @@
 # Pitwall | Motorsport Championship and Team Operations
 
-Database Systems semester project · Laiq Ur Rehman · Member 1
+Database Systems semester project
 
-This repository contains the database design, Java backend and console application. You can explore 2012–2026 Formula 1 seasons offline or sign in to manage a separate league in Oracle. Editing league records leaves the historical archive unchanged.
+Pitwall combines a JavaFX dashboard, a Java console, Oracle league management and MongoDB pit reports. The bundled 2012–2026 archive also works offline.
+
+## Upgrade an existing Oracle league
+
+1. Close Pitwall and back up your database. Run [11_f1.sql](database/oracle/11_f1.sql) with F5 in SQL Developer as the Motorsport schema owner. Leave the original installation and seed scripts alone.
+2. Run `src/GUIMain.java` and sign in with the existing administrator account. The first admin sign-in imports the seasons into an empty F1_SEASON table. Leave initialization unchecked.
+3. Open **Pit analysis** and select **Refresh from Oracle**. This updates all F1 seasons in MongoDB.
+4. Check for 15 rows in F1_SEASON, 314 in F1_RACE, 6,512 in F1_ENTRY and 11,832 in F1_STOP before making edits.
+
+## Data retention
+
+Keep the season JSON files, operational records, accounts and backups. The migration preserves the original league and creates PRE_F1_ copies in the same schema. Protect these copies like the live database because they include account hashes. The original season payload remains available alongside each edited season.
+
+Use **Switch to league** for account management and the full league operations. The fictional league data, its MongoDB snapshots and the offline demo are candidates for later removal only after the migration has been verified and the remaining operations have been ported. The upgrade deletes none of them.
 
 ## Run the console
 
@@ -30,7 +43,7 @@ Choose **1** to browse the archive without a database. Choose **4** to check whi
 
 ## Live mode
 
-Member 2 supplies the Oracle installation and MongoDB setup scripts separately. Use a prepared project schema for live mode. Set these environment variables before launching the console. Keep credentials outside the repository.
+The Oracle and MongoDB setup scripts are under `database/`. Use a prepared project schema for live mode. Set these environment variables before launching the console. Keep credentials outside the repository.
 
 | Variable | Local example or value |
 | --- | --- |
@@ -46,7 +59,7 @@ Choose **3** once on a fresh installation to initialize `league.admin`. Choose *
 
 ## Team integration
 
-Extract the other members’ packages into the project root, preserving their paths. Member 3 supplies the JavaFX interface. Maven builds the desktop JAR automatically when `src/GUIMain.java` is present.
+Maven builds the JavaFX interface and backend together. Run `java -jar target/motorsport-desktop.jar` after packaging.
 
 ## Data credits
 
